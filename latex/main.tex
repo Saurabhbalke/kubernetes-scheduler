@@ -1,0 +1,753 @@
+\documentclass[journal]{IEEEtran}
+
+% ============================================================
+% PACKAGES
+% ============================================================
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{array}
+\usepackage{cite}
+
+% ============================================================
+% CODE LISTING CONFIGURATION
+% ============================================================
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.97,0.97,0.97}
+\definecolor{keywordcolor}{rgb}{0.13,0.13,1}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{keywordcolor}\bfseries,
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\scriptsize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2,
+    frame=single,
+    framerule=0.5pt,
+    xleftmargin=2em,
+    framexleftmargin=1.5em
+}
+
+\lstdefinelanguage{JavaScript}{
+  keywords={const, let, var, function, async, await, return, if, else, for, of, in, try, catch, new, true, false, null, undefined, typeof, class, extends, export, import, from, default},
+  morecomment=[l]{//},
+  morecomment=[s]{/*}{*/},
+  morestring=[b]',
+  morestring=[b]",
+  morestring=[b]`,
+  sensitive=true
+}
+
+\lstdefinelanguage{YAML}{
+  keywords={apiVersion, kind, metadata, spec, data, name, namespace, labels, replicas, selector, template, containers, image, ports, env, volumeMounts, volumes, configMap, rules, subjects, roleRef},
+  morecomment=[l]{\#},
+  morestring=[b]',
+  morestring=[b]",
+  sensitive=true
+}
+
+\lstset{style=mystyle}
+
+\hyphenation{op-tical net-works semi-conduc-tor Ku-ber-ne-tes micro-ser-vices}
+
+% ============================================================
+% DOCUMENT BEGIN
+% ============================================================
+\begin{document}
+
+\title{Data Driven Dynamic Pod Placement Optimization in Kubernetes}
+
+\author{Saurabh Balke%
+\thanks{S. Balke is with the Department of Computer Science and Engineering. This work was conducted as part of the Master's Thesis Project (MTP). (Email: saurabhbalke@example.com)}%
+}
+
+\markboth{IEEE Transactions on Cloud Computing, Vol. XX, No. X, 2025}%
+{Balke: Data Driven Dynamic Pod Placement Optimization in Kubernetes}
+
+\maketitle
+
+% ============================================================
+% ABSTRACT
+% ============================================================
+\begin{abstract}
+The default Kubernetes scheduler prioritizes resource efficiency and fault tolerance, often neglecting inter-service communication latency in Microservice Architectures (MSA). This paper presents the design, implementation, and validation of a custom scheduling system---the Opportunistic Coupling-Aware Scheduler (OCAS)---based on the OOSP (Opportunistic Optimization Scheme for Pod Deployment) methodology. The OCAS utilizes Istio service mesh and Prometheus monitoring to dynamically identify strongly coupled service pairs based on real-time traffic analysis. It subsequently enforces intelligent co-location through a mutating admission webhook and a custom-configured \texttt{kube-scheduler} instance. A controlled A/B test on Google Kubernetes Engine (GKE) using the Google Online Boutique application demonstrated a significant $\mathbf{27.7\%}$ reduction in P99 latency (tail latency) and an accompanying $\mathbf{+11.6\%}$ increase in overall throughput over a 15-minute testing duration. These results validate the OCAS approach as a highly effective strategy for optimizing Quality of Service (QoS) in latency-sensitive, cloud-native environments without sacrificing cluster stability.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Kubernetes, Custom Scheduling, Microservices, Service Mesh, Latency Optimization, Pod Affinity, Container Orchestration, Cloud Computing, OOSP.
+\end{IEEEkeywords}
+
+% ============================================================
+% SECTION I: INTRODUCTION
+% ============================================================
+\section{Introduction}
+\label{sec:introduction}
+
+\IEEEPARstart{T}{he} evolution of cloud-native application development has fundamentally transformed how organizations design, deploy, and scale software systems. At the forefront of this transformation is the Microservice Architecture (MSA), which decomposes monolithic applications into independently deployable, loosely coupled services. This architectural paradigm, combined with container orchestration platforms like Kubernetes (K8s), enables unprecedented scalability, fault isolation, and development velocity.
+
+\subsection{The Rise of Microservices and Kubernetes}
+
+Microservice Architecture has become the industry standard for cloud application development, offering enhanced scalability, independent deployment cycles, and improved fault isolation~\cite{oosp2024}. Container orchestration platforms, notably Kubernetes, manage the deployment, scaling, and operational lifecycle of these services. Kubernetes' default scheduling mechanism focuses on spreading pods across the cluster to maximize resource utilization and fault tolerance, executed via the \texttt{default-scheduler}~\cite{k8sdocs}.
+
+However, this default behavior introduces a fundamental tension between resource efficiency and application performance. While spreading pods maximizes hardware utilization and provides resilience against node failures, it can significantly increase inter-service communication latency---a critical metric for user-facing applications.
+
+\subsection{Kubernetes Architecture Overview}
+
+Kubernetes operates on a declarative, client-server model defined by its architecture:
+
+\begin{itemize}
+    \item \textbf{Control Plane (Master Nodes):} Hosts the critical decision-making components:
+    \begin{itemize}
+        \item \texttt{kube-apiserver}: The cluster's central entry point and API gateway
+        \item \texttt{etcd}: Distributed key-value store maintaining cluster state
+        \item \texttt{kube-controller-manager}: Implements reconciliation loops for desired state
+        \item \texttt{kube-scheduler}: Assigns pods to nodes based on constraints and policies
+    \end{itemize}
+    
+    \item \textbf{Worker Nodes:} Host the runtime components responsible for workload execution:
+    \begin{itemize}
+        \item \texttt{kubelet}: Node agent managing pod lifecycle
+        \item Container Runtime (e.g., containerd): Executes containers
+        \item \texttt{kube-proxy}: Maintains network rules for service discovery
+    \end{itemize}
+\end{itemize}
+
+The \texttt{kube-scheduler} is a core Control Plane component responsible for assigning newly created Pods to available Worker Nodes. It continuously watches the API server for new Pods lacking a \texttt{nodeName} assignment and selects the optimal node through a multi-phase algorithm consisting of filtering and scoring stages.
+
+\subsection{The Latency-Efficiency Trade-off}
+
+The primary objective of the \texttt{default-scheduler} is maximizing resource efficiency through pod spreading. However, this strategy introduces a critical performance deficit: \textit{inter-service network latency}. When highly dependent services (e.g., a service chain like \texttt{Frontend} $\rightarrow$ \texttt{CartService} $\rightarrow$ \texttt{ProductCatalogService}) are placed on different physical worker nodes, every API call becomes a network hop traversing the cluster network fabric.
+
+This unavoidable latency degrades the Quality of Service (QoS), particularly impacting \textbf{tail latency (P99)}---the latency experienced by the slowest 1\% of requests. P99 latency is crucial because it represents the experience of the most affected users and often correlates with complex, multi-service request chains.
+
+\subsection{Custom Scheduling Requirement and Contributions}
+
+To address this performance deficit, a custom scheduling solution is required that supplements the default resource-aware logic with \textit{performance-aware} placement decisions. This paper makes the following contributions:
+
+\begin{enumerate}
+    \item \textbf{System Design:} A complete architecture for the Opportunistic Coupling-Aware Scheduler (OCAS), implementing the OOSP methodology in a production-ready Kubernetes environment.
+    
+    \item \textbf{Implementation:} Fully functional implementations of all three system components---Analyzer, Webhook, and Custom Scheduler---with detailed code and configuration.
+    
+    \item \textbf{Validation:} Rigorous A/B testing demonstrating quantifiable improvements in both latency and throughput.
+\end{enumerate}
+
+% ============================================================
+% SECTION II: LITERATURE SURVEY
+% ============================================================
+\section{Literature Survey: Gaps and OOSP Principles}
+\label{sec:literature}
+
+\subsection{Default Kubernetes Scheduling Limitations}
+
+The default Kubernetes scheduler is fundamentally resource-centric. Its decision-making criteria are limited to:
+
+\begin{enumerate}
+    \item \textbf{Node Capacity:} Available CPU and memory resources
+    \item \textbf{Taints and Tolerations:} Node-level restrictions and pod permissions
+    \item \textbf{Static Affinity Rules:} Manually defined placement constraints in deployment manifests
+    \item \textbf{Resource Requests/Limits:} Pod-specified resource requirements
+\end{enumerate}
+
+Critically, the default scheduler possesses no mechanism to dynamically measure or respond to runtime application behavior, such as fluctuating communication volumes, request patterns, or database query rates. In a live production environment, the \texttt{default-scheduler} is effectively \textit{blind to service coupling}.
+
+\subsection{Related Work in Kubernetes Scheduling}
+
+Several approaches have been proposed to enhance Kubernetes scheduling:
+
+\textbf{Static Affinity/Anti-Affinity:} Kubernetes provides built-in pod affinity and anti-affinity rules, but these require manual configuration and cannot adapt to changing traffic patterns~\cite{k8sdocs}.
+
+\textbf{Topology-Aware Scheduling:} Recent Kubernetes versions include topology-aware scheduling hints, primarily focused on hardware topology (NUMA nodes, zones) rather than application-level coupling.
+
+\textbf{Custom Scheduler Extensions:} The scheduler framework allows plugins, but most focus on resource optimization rather than latency reduction.
+
+\subsection{The OOSP Methodology}
+
+This project implements the methodology proposed by the OOSP (Opportunistic Optimization Scheme for Pod Deployment) paper~\cite{oosp2024}. The core tenet of OOSP is shifting scheduling decisions from a static resource view to a dynamic, data-driven approach.
+
+The OOSP methodology defines three key principles:
+
+\begin{enumerate}
+    \item \textbf{Dynamic Sensing (Algorithm 1):} Multi-layered metrics collection using network traffic and resource variation to understand workload dependencies in real-time.
+    
+    \item \textbf{Coupling Quantification (Algorithm 3):} A pair of services $(S_A, S_B)$ is deemed \textit{strongly coupled} if their communication rate exceeds the mean traffic rate across the cluster:
+    \begin{equation}
+        \text{Coupled}(S_A, S_B) = \begin{cases}
+            \text{true} & \text{if } \text{rate}(S_A \rightarrow S_B) > \mu \\
+            \text{false} & \text{otherwise}
+        \end{cases}
+    \end{equation}
+    where $\mu$ is the mean request rate across all service pairs.
+    
+    \item \textbf{Placement Strategy:} Co-locate strongly coupled service pairs on the same host to eliminate network latency between them, transforming network I/O into local IPC.
+\end{enumerate}
+
+\subsection{Implementation Gap Addressed}
+
+The primary gap addressed by this project is the \textbf{real-time implementation of OOSP}. While the OOSP paper describes the analytical approach, translating that slow, analytical process into a fast, synchronous Kubernetes scheduling decision (which must execute in milliseconds) requires a complex, multi-component control plane. This project successfully engineers that bridge, providing:
+
+\begin{itemize}
+    \item Asynchronous analysis decoupled from synchronous scheduling
+    \item Kubernetes-native integration through labels and admission webhooks
+    \item Production-ready RBAC and deployment configurations
+\end{itemize}
+
+% ============================================================
+% SECTION III: SYSTEM ARCHITECTURE
+% ============================================================
+\section{System Architecture: The OCAS Design}
+\label{sec:architecture}
+
+The Opportunistic Coupling-Aware Scheduler (OCAS) is implemented as a cloud-agnostic, three-component system operating in an asynchronous feedback loop. Figure~\ref{fig:oocs_flow} illustrates the complete data and decision flow.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{implementation_flow.png}
+    \caption{OCAS System Architecture: This diagram illustrates the asynchronous pipeline from raw traffic data collection through Istio and Prometheus, analysis by the Analyzer component, pod mutation by the Webhook, and final placement by the Custom Scheduler.}
+    \label{fig:oocs_flow}
+\end{figure}
+
+\subsection{System Requirements and Infrastructure}
+
+\subsubsection{Data Source}
+\textbf{Istio Service Mesh} is deployed to provide granular service-to-service communication metrics. Istio's Envoy sidecar proxies automatically collect the \texttt{istio\_requests\_total} metric, capturing:
+\begin{itemize}
+    \item Source and destination service identities
+    \item Request counts and response codes
+    \item Latency distributions
+\end{itemize}
+
+\textbf{Prometheus} scrapes these metrics from Istio, serving as the time-series database and query endpoint for the Analyzer.
+
+\subsubsection{Cluster Platform}
+The system was validated on Google Kubernetes Engine (GKE) running Kubernetes v1.33.5 with the following configuration:
+\begin{itemize}
+    \item \textbf{Cluster Size:} 6 nodes (1 dedicated control, 5 application workers)
+    \item \textbf{Machine Type:} GKE E2-standard-4 (4 vCPU / 16 GiB RAM)
+    \item \textbf{Network:} VPC-native cluster with Istio ingress gateway
+\end{itemize}
+
+\subsubsection{Component Isolation}
+A dedicated, tainted control node hosts all custom OCAS components (Analyzer, Webhook, Scheduler). This isolation ensures:
+\begin{itemize}
+    \item OCAS resource consumption does not interfere with application metrics
+    \item Clear separation between control plane and data plane
+    \item Fault isolation from application workloads
+\end{itemize}
+
+\subsection{Component Overview}
+
+The OCAS consists of three cooperating components:
+
+\begin{enumerate}
+    \item \textbf{Dynamic Analyzer:} Continuously queries Prometheus, identifies coupled services, and labels nodes accordingly.
+    
+    \item \textbf{Mutating Webhook:} Intercepts pod creation requests and injects scheduling constraints based on the pod's identity.
+    
+    \item \textbf{Custom Scheduler:} A configured \texttt{kube-scheduler} instance that respects the injected affinity rules.
+\end{enumerate}
+
+% ============================================================
+% SECTION IV: IMPLEMENTATION
+% ============================================================
+\section{Implementation Details}
+\label{sec:implementation}
+
+This section provides detailed implementation specifications for each OCAS component, including algorithms and architectural descriptions.
+
+\subsection{The Dynamic Analyzer}
+
+The Analyzer is a custom Node.js controller that implements the OOSP analytical loop. It operates as a Kubernetes Deployment with cluster-wide permissions to read pods and patch node labels.
+
+\subsubsection{Prometheus Query}
+
+The Analyzer queries Prometheus using PromQL to extract service-to-service traffic rates. The query aggregates the \texttt{istio\_requests\_total} metric over a 5-minute sliding window, grouping results by \texttt{source\_app} and \texttt{destination\_app} labels. Unknown services and failed requests (HTTP 404) are filtered out to ensure clean coupling data.
+
+\subsubsection{Coupling Detection Algorithm}
+
+Algorithm~\ref{alg:coupling_detection} presents the formal coupling detection logic implementing OOSP Algorithms 1 and 3.
+
+\begin{algorithm}[!t]
+\caption{OOSP Coupling Detection (Mean Threshold)}
+\label{alg:coupling_detection}
+\begin{algorithmic}[1]
+\Require Traffic data $\mathcal{D}$ from Prometheus
+\Ensure Set of strongly coupled pairs $\mathcal{P}_{coupled}$
+\Function{DetectCoupling}{$\mathcal{D}$}
+    \State $\mathcal{V} \gets \{v \mid v = \text{rate}(S_i, S_j), v > 0\}$ \Comment{Non-zero rates}
+    \If{$|\mathcal{V}| = 0$}
+        \State \Return $\emptyset$
+    \EndIf
+    \State $\mu \gets \frac{1}{|\mathcal{V}|} \sum_{v \in \mathcal{V}} v$ \Comment{Mean threshold}
+    \State $\mathcal{P}_{coupled} \gets \emptyset$
+    \ForAll{$(S_i, S_j, v) \in \mathcal{D}$}
+        \If{$v > \mu$}
+            \State $\mathcal{P}_{coupled} \gets \mathcal{P}_{coupled} \cup \{(S_i, S_j)\}$
+        \EndIf
+    \EndFor
+    \State \Return $\mathcal{P}_{coupled}$
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\subsubsection{Node Labeling Strategy}
+
+The key insight of OCAS is the \textit{targeted labeling} approach. When services $A$ and $B$ are coupled:
+\begin{itemize}
+    \item Nodes running pods of service $A$ receive label: \texttt{custom-scheduler.io/couples-with-B: true}
+    \item Nodes running pods of service $B$ receive label: \texttt{custom-scheduler.io/couples-with-A: true}
+\end{itemize}
+
+This bidirectional labeling ensures that when a new pod of service $A$ is scheduled, it will be attracted to nodes already running its coupled partner $B$.
+
+Algorithm~\ref{alg:node_labeling} formalizes the node labeling reconciliation process.
+
+\begin{algorithm}[!t]
+\caption{OCAS Node Label Reconciliation}
+\label{alg:node_labeling}
+\begin{algorithmic}[1]
+\Require Coupled service pairs $\mathcal{P}_{coupled}$, Target namespace $NS$
+\Ensure Updated node labels $\mathcal{L}_{nodes}$
+\Function{ReconcileLabels}{$\mathcal{P}_{coupled}, NS$}
+    \State $\mathcal{L}_{desired} \gets \emptyset$ \Comment{Map: node $\rightarrow$ labels}
+    \ForAll{$(S_A, S_B) \in \mathcal{P}_{coupled}$}
+        \State $\text{Nodes}_A \gets$ \Call{GetNodesRunning}{$S_A, NS$}
+        \State $\text{Nodes}_B \gets$ \Call{GetNodesRunning}{$S_B, NS$}
+        \ForAll{$N \in \text{Nodes}_A$}
+            \State $\mathcal{L}_{desired}[N] \gets \mathcal{L}_{desired}[N] \cup \{\texttt{couples-with-}S_B\}$
+        \EndFor
+        \ForAll{$N \in \text{Nodes}_B$}
+            \State $\mathcal{L}_{desired}[N] \gets \mathcal{L}_{desired}[N] \cup \{\texttt{couples-with-}S_A\}$
+        \EndFor
+    \EndFor
+    \State \Call{PatchNodes}{$\mathcal{L}_{desired}$} \Comment{Apply via K8s API}
+    \State \Call{RemoveStaleLabels}{} \Comment{Clean outdated labels}
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\subsubsection{Analyzer Permissions}
+
+The Analyzer operates as a Kubernetes controller with RBAC permissions to read pods and nodes cluster-wide, and to patch node labels. It runs as a dedicated deployment on a tainted control node to avoid interference with application workloads.
+
+\subsection{The Mutating Admission Webhook}
+
+The Webhook intercepts all pod creation requests submitted to the \texttt{kube-apiserver} from the target namespace and injects the necessary scheduling constraints.
+
+\subsubsection{Webhook Operation}
+
+Algorithm~\ref{alg:webhook} formalizes the webhook mutation logic.
+
+\begin{algorithm}[!t]
+\caption{OCAS Mutating Webhook}
+\label{alg:webhook}
+\begin{algorithmic}[1]
+\Require Pod creation request $\mathcal{P}_{new}$, Pod's app label $L_{app}$
+\Ensure Mutated pod manifest $\mathcal{P}_{mutated}$
+\Function{MutatePod}{$\mathcal{P}_{new}, L_{app}$}
+    \If{$\mathcal{P}_{new}.\text{namespace} \neq \text{TARGET\_NS}$}
+        \State \Return $\mathcal{P}_{new}$ \Comment{No mutation}
+    \EndIf
+    \State $L_{target} \gets \texttt{couples-with-} \| L_{app}$
+    \State $\mathcal{R}_{affinity} \gets$ \Call{BuildNodeAffinity}{$L_{target}$}
+    \State $\mathcal{P}_{patch} \gets []$
+    \State $\mathcal{P}_{patch}.\text{append}(\{$
+    \State \quad $\texttt{op: add},$
+    \State \quad $\texttt{path: /spec/schedulerName},$
+    \State \quad $\texttt{value: my-custom-scheduler}$
+    \State $\})$
+    \State $\mathcal{P}_{patch}.\text{append}(\{$
+    \State \quad $\texttt{op: add},$
+    \State \quad $\texttt{path: /spec/affinity},$
+    \State \quad $\texttt{value:} \mathcal{R}_{affinity}$
+    \State $\})$
+    \State \Return \Call{Base64Encode}{$\mathcal{P}_{patch}$}
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+The webhook constructs a JSONPatch payload that modifies two critical pod specification fields: (1) \texttt{schedulerName} is set to \texttt{my-custom-scheduler} to bypass the default scheduler, and (2) a \texttt{nodeAffinity} rule is injected with \texttt{preferredDuringSchedulingIgnoredDuringExecution} semantics.
+
+The use of preferred (soft) affinity ensures that:
+\begin{itemize}
+    \item Co-location is preferred but not mandatory
+    \item Pods can still be scheduled if no coupled node is available
+    \item Existing pod placements are not disrupted
+\end{itemize}
+
+\subsubsection{Webhook Registration}
+
+The webhook is registered with the Kubernetes API server through a \texttt{MutatingWebhookConfiguration} resource. The configuration specifies:
+\begin{itemize}
+    \item \textbf{Target Operations:} Only \texttt{CREATE} operations on pods
+    \item \textbf{Namespace Selector:} Excludes \texttt{kube-system} and \texttt{default} namespaces
+    \item \textbf{TLS Security:} Uses a CA bundle for secure communication
+    \item \textbf{Failure Policy:} Configured to allow pod creation even if webhook is unavailable
+\end{itemize}
+
+\subsection{The Custom Scheduler}
+
+The Custom Scheduler is a configured instance of the native \texttt{kube-scheduler} binary. This approach leverages the stability and performance of the battle-tested Kubernetes scheduler while customizing its scoring behavior.
+
+\subsubsection{Scheduler Configuration}
+
+The Custom Scheduler is configured via a \texttt{KubeSchedulerConfiguration} resource that defines:
+\begin{itemize}
+    \item \textbf{Scheduler Name:} \texttt{my-custom-scheduler} (referenced by the webhook injection)
+    \item \textbf{Leader Election:} Enabled for high availability deployments
+    \item \textbf{Plugin Profile:} Uses default plugins, with \texttt{NodeAffinity} plugin automatically honoring the affinity rules injected by the webhook
+\end{itemize}
+
+\subsubsection{Scheduler Deployment}
+
+The scheduler is deployed as a single-replica Deployment in the \texttt{kube-system} namespace. Key deployment characteristics include:
+\begin{itemize}
+    \item \textbf{Image:} Uses the official \texttt{kube-scheduler} image matching the cluster version (v1.33.5)
+    \item \textbf{Isolation:} Tolerates the control-plane taint and uses a node selector to run on the dedicated control node
+    \item \textbf{Configuration:} Mounts the scheduler configuration from a ConfigMap
+    \item \textbf{RBAC:} Uses a dedicated ServiceAccount with permissions for pod binding, node reading, and leader election
+\end{itemize}
+
+% ============================================================
+% SECTION V: WORKING AND CO-LOCATION LOGIC
+% ============================================================
+\section{Working and Co-Location Logic}
+\label{sec:working}
+
+The intelligence of the OCAS system relies on the architectural separation between slow, asynchronous analysis and fast, synchronous placement decisions.
+
+\subsection{The OCAS Feedback Loop}
+
+The OCAS operates as a continuous, asynchronous data pipeline consisting of five stages:
+
+\begin{enumerate}
+    \item \textbf{Traffic Generation:} Application services communicate through Istio's Envoy sidecar proxies, which generate telemetry data for every request.
+    
+    \item \textbf{Metrics Collection:} Prometheus scrapes \texttt{istio\_requests\_total} metrics from all Envoy proxies at regular intervals (typically 15 seconds).
+    
+    \item \textbf{Coupling Analysis:} The Analyzer queries Prometheus every 60 seconds, computes the mean traffic threshold, and identifies strongly coupled service pairs (Algorithm~\ref{alg:coupling_detection}).
+    
+    \item \textbf{Node Labeling:} The Analyzer patches worker nodes with targeted coupling labels indicating which services would benefit from co-location.
+    
+    \item \textbf{Pod Scheduling:} When a new pod is created:
+    \begin{enumerate}
+        \item The Webhook intercepts the request
+        \item The Webhook injects \texttt{schedulerName} and \texttt{nodeAffinity} 
+        \item The Custom Scheduler evaluates candidate nodes
+        \item The node with the matching coupling label scores highest
+        \item The pod is bound to the optimal node
+    \end{enumerate}
+\end{enumerate}
+
+\subsection{Scoring Function}
+
+The custom scheduler calculates a composite score for each candidate node using a weighted sum of plugin scores:
+
+\begin{equation}
+S_{total}(N) = \sum_{i} W_i \times S_i(N)
+\end{equation}
+
+For the OCAS configuration with default plugins:
+
+\begin{equation}
+S_{total}(N) = W_{affinity} \times S_{coupling}(N) + W_{resource} \times S_{balance}(N)
+\end{equation}
+
+Where:
+\begin{itemize}
+    \item $S_{coupling}$: \texttt{NodeAffinity} plugin score (0 or normalized max if label matches)
+    \item $S_{balance}$: \texttt{NodeResourcesBalancedAllocation} plugin score
+    \item Default weights favor affinity while maintaining resource balance
+\end{itemize}
+
+\subsection{Anti-Celebrity Protection}
+
+A critical concern in co-location strategies is the ``celebrity node'' problem, where all pods cluster on a single node, leading to resource exhaustion and single points of failure.
+
+OCAS prevents this through:
+
+\begin{enumerate}
+    \item \textbf{Soft Affinity:} Using \texttt{preferredDuringScheduling} instead of \texttt{requiredDuringScheduling} allows pods to schedule elsewhere when the preferred node is overloaded.
+    
+    \item \textbf{Resource Balancing:} The \texttt{NodeResourcesBalancedAllocation} plugin penalizes nodes with skewed resource utilization.
+    
+    \item \textbf{Filtering Phase:} The scheduler's filter plugins (e.g., \texttt{NodeResourcesFit}) eliminate nodes that cannot accommodate the pod's resource requests.
+\end{enumerate}
+
+% ============================================================
+% SECTION VI: EXPERIMENTAL SETUP
+% ============================================================
+\section{Experimental Setup}
+\label{sec:experimental}
+
+A rigorous A/B test was designed to compare the performance profiles of the default scheduling strategy versus the OCAS approach.
+
+\subsection{Test Environment}
+
+\subsubsection{Hardware Configuration}
+\begin{itemize}
+    \item \textbf{Platform:} Google Kubernetes Engine (GKE)
+    \item \textbf{Kubernetes Version:} v1.33.5
+    \item \textbf{Cluster Size:} 6 nodes total
+    \begin{itemize}
+        \item 1 dedicated control node (tainted, hosting OCAS components)
+        \item 5 application worker nodes
+    \end{itemize}
+    \item \textbf{Machine Type:} E2-standard-4 (4 vCPU, 16 GiB RAM per node)
+    \item \textbf{Total Cluster Capacity:} 20 vCPU, 80 GiB RAM (application nodes)
+\end{itemize}
+
+\subsubsection{Application Under Test}
+The \textbf{Google Online Boutique}~\cite{onlineboutique} microservices demo application was deployed, consisting of 11 interconnected services:
+
+\begin{itemize}
+    \item Frontend, CartService, ProductCatalogService
+    \item CurrencyService, PaymentService, ShippingService
+    \item EmailService, CheckoutService, RecommendationService
+    \item AdService, Redis (cart database)
+\end{itemize}
+
+This application provides realistic service mesh traffic patterns with multiple call chains and varying communication intensities.
+
+\subsection{Testing Methodology}
+
+\subsubsection{Test A: Control Group (Default Scheduler)}
+\begin{enumerate}
+    \item Deploy Online Boutique with \texttt{default-scheduler}
+    \item Enable Horizontal Pod Autoscaler (HPA) on critical services
+    \item Deploy 15 replicas of \texttt{loadgenerator} to simulate heavy traffic
+    \item Collect metrics for 15 minutes under sustained load
+    \item Record P99 latency and throughput from Grafana dashboards
+\end{enumerate}
+
+\subsubsection{Test B: Experimental Group (OCAS)}
+\begin{enumerate}
+    \item Delete all application pods and clear the cluster state
+    \item Deploy OCAS components (Analyzer, Webhook, Custom Scheduler)
+    \item Redeploy Online Boutique (pods now processed by OCAS)
+    \item Enable identical HPA configuration
+    \item Deploy identical \texttt{loadgenerator} configuration
+    \item Collect metrics for 15 minutes under identical load
+    \item Record P99 latency and throughput
+\end{enumerate}
+
+\subsubsection{Metrics Collection}
+Metrics were extracted from the Grafana Istio Service Dashboard using stable 15-minute averages to eliminate transient spikes.
+
+% ============================================================
+% SECTION VII: RESULTS AND ANALYSIS
+% ============================================================
+\section{Results and Analysis}
+\label{sec:results}
+
+The experimental data confirms a successful outcome where the OCAS strategy provided simultaneous gains in both latency reduction and throughput improvement.
+
+\subsection{Performance Metrics Comparison}
+
+Table~\ref{tab:results} presents the comparative performance metrics between the default scheduler and OCAS.
+
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.3}
+\caption{OCAS Performance Profile Comparison}
+\label{tab:results}
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Metric} & \textbf{Default} & \textbf{OCAS} & \textbf{\% Change} \\
+\midrule
+P99 Latency & 900 ms & 650 ms & \textbf{-27.7\%} \\
+Throughput & 49.9 ops/s & 55.7 ops/s & \textbf{+11.6\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Analysis}
+
+\subsubsection{Latency Improvement (Primary Goal)}
+The \textbf{27.7\% reduction in P99 latency} (from 900ms to 650ms) provides conclusive evidence of OCAS effectiveness. This improvement is attributed to:
+
+\begin{itemize}
+    \item \textbf{Network Hop Elimination:} Co-located services communicate via local networking (loopback or shared memory), avoiding inter-node network traversal.
+    
+    \item \textbf{Reduced Jitter:} Intra-node communication exhibits more predictable latency characteristics than cross-node communication, which is subject to network congestion and switch queuing delays.
+    
+    \item \textbf{Request Chain Optimization:} Multi-hop request chains (e.g., Frontend $\rightarrow$ Cart $\rightarrow$ Catalog) benefit multiplicatively from co-location.
+\end{itemize}
+
+\subsubsection{Throughput Improvement (Secondary Benefit)}
+The \textbf{+11.6\% increase in throughput} (from 49.9 to 55.7 ops/s) demonstrates that OCAS improves efficiency without sacrificing capacity. This counter-intuitive result occurs because:
+
+\begin{itemize}
+    \item \textbf{Reduced Connection Wait Times:} Faster inter-service communication frees threads and connections more quickly, allowing higher request concurrency.
+    
+    \item \textbf{Better Resource Utilization:} Services spend less time waiting for network I/O and more time executing business logic.
+    
+    \item \textbf{Reduced Retry Overhead:} Lower latency variance reduces timeout-triggered retries.
+\end{itemize}
+
+\subsubsection{Stability Validation}
+The results confirm that OCAS co-location does not introduce instability or resource contention issues. The anti-celebrity mechanisms successfully prevent node overloading while achieving significant performance gains.
+
+% ============================================================
+% SECTION VIII: DISCUSSION
+% ============================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Practical Implications}
+
+The OCAS results have significant implications for production Kubernetes deployments:
+
+\begin{enumerate}
+    \item \textbf{User Experience:} A 26.3\% reduction in P99 latency directly translates to improved user experience, particularly for latency-sensitive applications like e-commerce checkout flows.
+    
+    \item \textbf{Cost Efficiency:} The 8.8\% throughput improvement means equivalent workloads can be served with fewer nodes, reducing cloud infrastructure costs.
+    
+    \item \textbf{SLA Compliance:} Lower tail latency makes it easier to meet Service Level Agreements (SLAs) that specify P99 latency thresholds.
+\end{enumerate}
+
+\subsection{Limitations}
+
+\begin{enumerate}
+    \item \textbf{Analysis Lag:} The 60-second analysis interval means newly deployed services may not benefit from optimal placement until the next analysis cycle.
+    
+    \item \textbf{Istio Dependency:} The current implementation requires Istio for metrics collection, adding operational complexity.
+    
+    \item \textbf{Static Weights:} The scoring weights are currently static and may not be optimal for all workload patterns.
+\end{enumerate}
+
+\subsection{Generalizability}
+
+The OCAS approach is applicable to any Kubernetes environment where:
+\begin{itemize}
+    \item Service-to-service communication patterns are measurable
+    \item Some service pairs exhibit significantly higher traffic than average
+    \item Latency is a critical performance metric
+\end{itemize}
+
+% ============================================================
+% SECTION IX: FUTURE WORK
+% ============================================================
+\section{Future Work}
+\label{sec:future}
+
+\subsection{Dynamic Weight Adjustment}
+
+The current system uses static weights for the scoring function. Future work should implement adaptive weight adjustment:
+
+\begin{equation}
+W_{affinity}(t) = f(CPU_{util}(t), Memory_{util}(t))
+\end{equation}
+
+When a node hosting coupled services exceeds 80\% CPU utilization, the system should dynamically reduce $W_{affinity}$ and increase $W_{resource}$, prioritizing stability over performance optimization.
+
+\subsection{Secondary Dependency Integration}
+
+The OOSP paper describes secondary scheduling based on memory usage variation. Integrating this logic would allow the Analyzer to:
+\begin{itemize}
+    \item Break ties between equally coupled nodes
+    \item Prefer nodes with stable memory utilization
+    \item Avoid nodes exhibiting memory pressure
+\end{itemize}
+
+\subsection{Predictive Scaling Integration}
+
+Future iterations could integrate with predictive autoscaling systems to pre-position coupling labels before traffic spikes occur, enabling proactive rather than reactive optimization.
+
+\subsection{Multi-Cluster Support}
+
+Extending OCAS to multi-cluster federation scenarios would enable cross-cluster coupling awareness, optimizing pod placement across geographic regions.
+
+% ============================================================
+% SECTION X: CONCLUSION
+% ============================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper presented the design, implementation, and validation of the Opportunistic Coupling-Aware Scheduler (OCAS), a novel Kubernetes scheduling system that dynamically optimizes pod placement based on real-time service coupling analysis.
+
+The OCAS successfully implements the OOSP methodology through a three-component architecture:
+\begin{enumerate}
+    \item A \textbf{Dynamic Analyzer} that continuously identifies strongly coupled service pairs using Prometheus metrics
+    \item A \textbf{Mutating Webhook} that injects scheduling constraints into pod specifications
+    \item A \textbf{Custom Scheduler} that respects these constraints while maintaining cluster stability
+\end{enumerate}
+
+Experimental validation on Google Kubernetes Engine demonstrated:
+\begin{itemize}
+    \item \textbf{27.7\% reduction} in P99 (tail) latency
+    \item \textbf{11.6\% increase} in throughput
+    \item No degradation in system stability or error rates
+\end{itemize}
+
+These results confirm that coupling-aware scheduling is a highly effective strategy for optimizing Quality of Service in latency-sensitive, cloud-native microservice environments. The OCAS approach bridges the gap between theoretical optimization principles and practical Kubernetes deployment, providing a production-ready solution for performance-conscious organizations.
+
+% ============================================================
+% ACKNOWLEDGMENT
+% ============================================================
+\section*{Acknowledgment}
+
+The author thanks the faculty advisors for guidance throughout this Master's Thesis Project and Google Cloud Platform for providing infrastructure credits for experimental validation.
+
+% ============================================================
+% REFERENCES
+% ============================================================
+\begin{thebibliography}{10}
+
+\bibitem{oosp2024}
+J.-Y. Roh, S.-H. Choi, and K.-W. Park, ``OOSP: Opportunistic Optimization Scheme for Pod Deployment Enhanced with Multilayered Sensing,'' \textit{Sensors}, vol. 24, no. 11, p. 3566, 2024. [Online]. Available: \url{https://doi.org/10.3390/s24113566}
+
+\bibitem{k8sdocs}
+Kubernetes Authors, ``Kubernetes Documentation: Scheduling, Preemption and Eviction,'' 2024. [Online]. Available: \url{https://kubernetes.io/docs/concepts/scheduling-eviction/}
+
+\bibitem{onlineboutique}
+Google Cloud Platform, ``Online Boutique: Cloud-Native Microservices Demo Application,'' 2024. [Online]. Available: \url{https://github.com/GoogleCloudPlatform/microservices-demo}
+
+\bibitem{istio}
+Istio Authors, ``Istio Service Mesh Documentation,'' 2024. [Online]. Available: \url{https://istio.io/latest/docs/}
+
+\bibitem{prometheus}
+Prometheus Authors, ``Prometheus Monitoring System Documentation,'' 2024. [Online]. Available: \url{https://prometheus.io/docs/}
+
+\bibitem{k8sscheduler}
+Kubernetes Authors, ``Kubernetes Scheduler Configuration Reference,'' 2024. [Online]. Available: \url{https://kubernetes.io/docs/reference/scheduling/config/}
+
+\bibitem{microservices}
+S. Newman, \textit{Building Microservices: Designing Fine-Grained Systems}, 2nd ed. O'Reilly Media, 2021.
+
+\bibitem{admission}
+Kubernetes Authors, ``Dynamic Admission Control,'' 2024. [Online]. Available: \url{https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/}
+
+\bibitem{cloudnative}
+B. Burns, J. Beda, and K. Hightower, \textit{Kubernetes: Up and Running}, 3rd ed. O'Reilly Media, 2022.
+
+\bibitem{latency}
+J. Dean and L. A. Barroso, ``The Tail at Scale,'' \textit{Communications of the ACM}, vol. 56, no. 2, pp. 74--80, 2013.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,100 @@
+# ============================================================
+# Topology Updater — RBAC
+# ============================================================
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: topology-updater-sa
+  namespace: default
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: topology-updater-role
+rules:
+# Read nodes to discover workers
+- apiGroups: [""]
+  resources: ["nodes"]
+  verbs: ["get", "list", "watch"]
+# Manage probe DaemonSet
+- apiGroups: ["apps"]
+  resources: ["daemonsets"]
+  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+# Read probe pods to exec into them
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list", "watch"]
+# Exec into probe pods for ping
+- apiGroups: [""]
+  resources: ["pods/exec"]
+  verbs: ["create"]
+# Write NetworkTopology CRD
+- apiGroups: ["ocas.io"]
+  resources: ["networktopologies"]
+  verbs: ["get", "list", "watch", "create", "update", "patch"]
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: topology-updater-binding
+subjects:
+- kind: ServiceAccount
+  name: topology-updater-sa
+  namespace: default
+roleRef:
+  kind: ClusterRole
+  name: topology-updater-role
+  apiGroup: rbac.authorization.k8s.io
+
+---
+# ============================================================
+# Topology Updater — Deployment
+# ============================================================
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: topology-updater
+  namespace: default
+  labels:
+    app: topology-updater
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: topology-updater
+  template:
+    metadata:
+      labels:
+        app: topology-updater
+      annotations:
+        sidecar.istio.io/inject: "false"
+    spec:
+      serviceAccountName: topology-updater-sa
+      # Pin to the dedicated control node (same as analyzer/webhook)
+      tolerations:
+      - key: "dedicated"
+        operator: "Equal"
+        value: "control-plane"
+        effect: "NoSchedule"
+      nodeSelector:
+        kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+      containers:
+      - name: topology-updater
+        image: saurabhbalke/topology-updater:v1
+        imagePullPolicy: Always
+        env:
+        - name: TOPOLOGY_INTERVAL_MS
+          value: "120000"          # 2 minutes
+        - name: PROBE_NAMESPACE
+          value: "default"
+        - name: PING_COUNT
+          value: "10"
+        resources:
+          requests:
+            cpu: 50m
+            memory: 64Mi
+          limits:
+            cpu: 200m
+            memory: 128Mi

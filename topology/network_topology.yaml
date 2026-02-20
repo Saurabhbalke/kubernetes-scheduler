@@ -1,0 +1,14 @@
+apiVersion: ocas.io/v1alpha1
+kind: NetworkTopology
+metadata:
+  name: cluster-topology
+spec:
+  nodeGroups:
+    zone-a:
+    - gke-ocas-prototype-default-pool-4982e1f8-5b72
+    - gke-ocas-prototype-default-pool-61f19869-4k1f
+    - gke-ocas-prototype-default-pool-c3f3a501-p72r
+  latencyMatrix:
+    zone-a:
+      zone-a: 1.0
+  zoneThresholdMs: 5

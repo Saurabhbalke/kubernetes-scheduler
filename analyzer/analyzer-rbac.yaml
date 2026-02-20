@@ -1,0 +1,72 @@
+# --- CLUSTER ROLE ---
+# Grants read-only access to pods and nodes
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: coupling-analyzer-reader
+rules:
+- apiGroups: [""]
+  resources: ["pods", "nodes"]
+  verbs: ["get", "list", "watch"]
+- apiGroups: ["apps"]
+  resources: ["replicasets"]
+  verbs: ["get", "list", "watch"]
+# Read NetworkTopology CRD for auto-threshold computation
+- apiGroups: ["ocas.io"]
+  resources: ["networktopologies"]
+  verbs: ["get", "list", "watch"]
+
+---
+# --- CLUSTER ROLE (Write Access) ---
+# Grants ability to update/patch node labels AND write OCAS CRDs
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: coupling-analyzer-labeler
+rules:
+- apiGroups: [""]
+  resources: ["nodes"]
+  verbs: ["update", "patch"]
+# Write CouplingMap CRD for descheduler to consume
+- apiGroups: ["ocas.io"]
+  resources: ["couplingmaps"]
+  verbs: ["get", "list", "watch", "create", "update", "patch"]
+
+---
+# --- SERVICE ACCOUNT ---
+# The "identity" our Analyzer pod will use
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: coupling-analyzer-sa
+  namespace: default # Assumes analyzer runs in default. 
+
+---
+# --- ROLE BINDINGS ---
+# Binds the roles to the service account
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: coupling-analyzer-reader-binding
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: coupling-analyzer-reader
+subjects:
+- kind: ServiceAccount
+  name: coupling-analyzer-sa
+  namespace: default
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: coupling-analyzer-labeler-binding
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: coupling-analyzer-labeler
+subjects:
+- kind: ServiceAccount
+  name: coupling-analyzer-sa
+  namespace: default 

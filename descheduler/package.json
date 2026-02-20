@@ -1,0 +1,13 @@
+{
+  "name": "ocas-descheduler",
+  "version": "1.0.0",
+  "description": "OCAS Kinitos-style descheduler — evicts pods when latency thresholds are violated and a better node exists.",
+  "main": "descheduler.js",
+  "scripts": {
+    "start": "node descheduler.js"
+  },
+  "dependencies": {
+    "@kubernetes/client-node": "^0.20.0",
+    "axios": "^1.6.8"
+  }
+}

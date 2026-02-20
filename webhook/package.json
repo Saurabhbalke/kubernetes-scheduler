@@ -1,0 +1,12 @@
+{
+    "name": "pod-mutation-webhook",
+    "version": "2.0.0",
+    "description": "Kubernetes mutating webhook — injects topology-ranked node affinity into pods.",
+    "main": "webhook_server.js",
+    "scripts": {
+        "start": "node webhook_server.js"
+    },
+    "dependencies": {
+        "@kubernetes/client-node": "^0.20.0"
+    }
+}

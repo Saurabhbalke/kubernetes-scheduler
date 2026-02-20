@@ -1,0 +1,91 @@
+# ============================================================
+# Descheduler — RBAC
+# ============================================================
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: ocas-descheduler-sa
+  namespace: default
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: ocas-descheduler-role
+rules:
+# List & delete pods in application namespace (eviction)
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list", "watch", "delete"]
+# Read nodes list (for feasibility check node enumeration)
+- apiGroups: [""]
+  resources: ["nodes"]
+  verbs: ["get", "list", "watch"]
+# Read NetworkTopology and CouplingMap CRDs
+- apiGroups: ["ocas.io"]
+  resources: ["networktopologies", "couplingmaps"]
+  verbs: ["get", "list", "watch"]
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: ocas-descheduler-binding
+subjects:
+- kind: ServiceAccount
+  name: ocas-descheduler-sa
+  namespace: default
+roleRef:
+  kind: ClusterRole
+  name: ocas-descheduler-role
+  apiGroup: rbac.authorization.k8s.io
+
+---
+# ============================================================
+# Descheduler — Deployment
+# ============================================================
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ocas-descheduler
+  namespace: default
+  labels:
+    app: ocas-descheduler
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ocas-descheduler
+  template:
+    metadata:
+      labels:
+        app: ocas-descheduler
+      annotations:
+        sidecar.istio.io/inject: "false"
+    spec:
+      serviceAccountName: ocas-descheduler-sa
+      tolerations:
+      - key: "dedicated"
+        operator: "Equal"
+        value: "control-plane"
+        effect: "NoSchedule"
+      nodeSelector:
+        kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+      containers:
+      - name: descheduler
+        image: saurabhbalke/ocas-descheduler:v1
+        imagePullPolicy: Always
+        env:
+        - name: DESCHEDULE_INTERVAL_MS
+          value: "120000"         # 2 minutes — runs AFTER topology updater
+        - name: TARGET_NAMESPACE
+          value: "application"
+        - name: DRYRUN
+          value: "false"          # set "true" to observe without evicting
+        resources:
+          requests:
+            cpu: 50m
+            memory: 64Mi
+          limits:
+            cpu: 200m
+            memory: 128Mi

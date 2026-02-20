@@ -1,0 +1,13 @@
+{
+  "name": "coupling-analyzer",
+  "version": "1.0.0",
+  "description": "Kubernetes controller to analyze pod coupling and label nodes.",
+  "main": "analyzer.js",
+  "scripts": {
+    "start": "node analyzer.js"
+  },
+  "dependencies": {
+    "@kubernetes/client-node": "^0.20.0",
+    "axios": "^1.6.8"
+  }
+}

@@ -1,0 +1,21 @@
+nodes:
+- gke-ocas-prototype-default-pool-4982e1f8-5b72
+- gke-ocas-prototype-default-pool-61f19869-4k1f
+- gke-ocas-prototype-default-pool-c3f3a501-p72r
+nodeIPs:
+  gke-ocas-prototype-default-pool-4982e1f8-5b72: 10.128.0.10
+  gke-ocas-prototype-default-pool-61f19869-4k1f: 10.128.0.11
+  gke-ocas-prototype-default-pool-c3f3a501-p72r: 10.128.0.12
+latencyMatrix:
+  gke-ocas-prototype-default-pool-4982e1f8-5b72:
+    gke-ocas-prototype-default-pool-4982e1f8-5b72: 0.0
+    gke-ocas-prototype-default-pool-61f19869-4k1f: 1.19
+    gke-ocas-prototype-default-pool-c3f3a501-p72r: 0.95
+  gke-ocas-prototype-default-pool-61f19869-4k1f:
+    gke-ocas-prototype-default-pool-4982e1f8-5b72: 4.46
+    gke-ocas-prototype-default-pool-61f19869-4k1f: 0.0
+    gke-ocas-prototype-default-pool-c3f3a501-p72r: 1.21
+  gke-ocas-prototype-default-pool-c3f3a501-p72r:
+    gke-ocas-prototype-default-pool-4982e1f8-5b72: 0.99
+    gke-ocas-prototype-default-pool-61f19869-4k1f: 1.26
+    gke-ocas-prototype-default-pool-c3f3a501-p72r: 0.0

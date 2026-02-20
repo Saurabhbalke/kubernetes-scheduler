@@ -1,0 +1,50 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: my-custom-scheduler
+  namespace: kube-system
+  labels:
+    component: my-custom-scheduler
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      component: my-custom-scheduler
+  template:
+    metadata:
+      labels:
+        component: my-custom-scheduler
+    spec:
+      serviceAccountName: my-custom-scheduler
+      tolerations:
+        - key: "dedicated"
+          operator: "Equal"
+          value: "control-plane"
+          effect: "NoSchedule"
+
+        # 2. New Node Selector: Forces the pod to land on the dedicated node
+      nodeSelector:
+          kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+          
+      containers:
+      - name: scheduler
+        image: registry.k8s.io/kube-scheduler:v1.33.5
+        command:
+        - /usr/local/bin/kube-scheduler
+        args:
+        - --config=/etc/kubernetes-config/my-scheduler-config.yaml
+        - --v=2
+        volumeMounts:
+        - name: config-volume
+          mountPath: /etc/kubernetes-config
+      volumes:
+      - name: config-volume
+        configMap:
+          #
+          # --- THIS WAS THE TYPO ---
+          # It must match the name in 2-scheduler-config.yaml
+          #
+          name: my-scheduler-config 
+          items:
+          - key: my-scheduler-config.yaml
+            path: my-scheduler-config.yaml

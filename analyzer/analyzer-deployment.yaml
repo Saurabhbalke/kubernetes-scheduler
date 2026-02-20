@@ -1,0 +1,52 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: coupling-analyzer
+  namespace: default
+  labels:
+    app: coupling-analyzer
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: coupling-analyzer
+  template:
+    metadata:
+      labels:
+        app: coupling-analyzer
+    spec:
+      # Use the Service Account we created in the RBAC file
+      serviceAccountName: coupling-analyzer-sa
+      tolerations:
+        - key: "dedicated"
+          operator: "Equal"
+          value: "control-plane"
+          effect: "NoSchedule"
+
+        # 2. New Node Selector: Forces the pod to land on the dedicated node
+      nodeSelector:
+          kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+          
+      containers:
+      - name: analyzer
+        #
+        # !! IMPORTANT !!
+        # Change this to your image path (e.g., saurabhbalke/coupling-analyzer:v1)
+        #
+        image: saurabhbalke/coupling-analyzer:v4
+        imagePullPolicy: Always
+        env:
+        - name: PROMETHEUS_URL
+          #
+          # !! IMPORTANT !!
+          # Change this to your cluster's Prometheus URL
+          # This is the default for a "monitoring" namespace install
+          #
+          # value: "http://prometheus.monitoring.svc.cluster.local:9090" 
+          value: "http://prometheus.istio-system.svc.cluster.local:9090"
+        - name: TARGET_NAMESPACE
+          value: "application"
+        - name: ANALYSIS_INTERVAL_MS
+          value: "60000" # 60 seconds
+        - name: COUPLING_LABEL_NAME
+          value: "coupling-group" # The label we will apply to nodes 

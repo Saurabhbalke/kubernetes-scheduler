@@ -1,0 +1,150 @@
+# ============================================================
+# OCAS Custom Resource Definitions
+# Apply first: kubectl apply -f crds/ocas-crds.yaml
+# ============================================================
+
+# --- CRD 1: NetworkTopology ----------------------------------
+# Stores the live node-to-node latency matrix.
+# Written by: topology-updater controller (periodic ping probes).
+# Read by:    webhook (node ranking) + descheduler (eviction decisions).
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: networktopologies.ocas.io
+spec:
+  group: ocas.io
+  scope: Cluster
+  names:
+    plural: networktopologies
+    singular: networktopology
+    kind: NetworkTopology
+  versions:
+  - name: v1alpha1
+    served: true
+    storage: true
+    schema:
+      openAPIV3Schema:
+        type: object
+        properties:
+          spec:
+            type: object
+            properties:
+              # ISO8601 timestamp of the last probe run
+              lastUpdated:
+                type: string
+              # Node-to-node latency matrix (ms). Structure:
+              # nodeLatencyMs:
+              #   node-a:
+              #     node-b: 1.2
+              #     node-c: 4.5
+              #   node-b:
+              #     node-a: 1.3
+              #     node-c: 4.4
+              nodeLatencyMs:
+                type: object
+                x-kubernetes-preserve-unknown-fields: true
+              # Flat list of node names for easy iteration
+              nodes:
+                type: array
+                items:
+                  type: string
+              # Cluster-wide mean inter-node latency (used as base threshold)
+              meanLatencyMs:
+                type: number
+              # Cluster-wide std deviation of inter-node latency
+              stdLatencyMs:
+                type: number
+    additionalPrinterColumns:
+    - name: Nodes
+      type: string
+      jsonPath: .spec.nodes
+    - name: MeanLatency
+      type: string
+      jsonPath: .spec.meanLatencyMs
+    - name: LastUpdated
+      type: string
+      jsonPath: .spec.lastUpdated
+
+---
+# --- CRD 2: CouplingMap -------------------------------------
+# Stores auto-detected service coupling pairs and their computed thresholds.
+# Written by: analyzer controller (Prometheus-based coupling detection).
+# Read by:    descheduler (to identify which pods need co-location).
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: couplingmaps.ocas.io
+spec:
+  group: ocas.io
+  scope: Cluster
+  names:
+    plural: couplingmaps
+    singular: couplingmap
+    kind: CouplingMap
+  versions:
+  - name: v1alpha1
+    served: true
+    storage: true
+    schema:
+      openAPIV3Schema:
+        type: object
+        properties:
+          spec:
+            type: object
+            properties:
+              lastUpdated:
+                type: string
+              # The coupling pairs detected from Prometheus traffic analysis.
+              # pairs:
+              # - serviceA: frontend
+              #   serviceB: cartservice
+              #   trafficRate: 15.2     # req/s between A and B
+              #   maxLatencyMs: 12.5   # auto-derived threshold (mean + 1*std)
+              pairs:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    serviceA:
+                      type: string
+                    serviceB:
+                      type: string
+                    trafficRate:
+                      type: number
+                    maxLatencyMs:
+                      type: number
+    additionalPrinterColumns:
+    - name: Pairs
+      type: string
+      jsonPath: .spec.pairs
+    - name: LastUpdated
+      type: string
+      jsonPath: .spec.lastUpdated
+
+---
+# ============================================================
+# ClusterRole: read-only access to both OCAS CRDs
+# Used by: webhook + descheduler
+# ============================================================
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: ocas-crd-reader
+rules:
+- apiGroups: ["ocas.io"]
+  resources: ["networktopologies", "couplingmaps"]
+  verbs: ["get", "list", "watch"]
+
+---
+# ============================================================
+# ClusterRole: read+write access to both OCAS CRDs
+# Used by: topology-updater + analyzer
+# ============================================================
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: ocas-crd-writer
+rules:
+- apiGroups: ["ocas.io"]
+  resources: ["networktopologies", "couplingmaps"]
+  verbs: ["get", "list", "watch", "create", "update", "patch"]
