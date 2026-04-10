@@ -1,0 +1,46 @@
+# Node Modules
+node_modules/
+**/node_modules/
+
+# Public Repositories / External Tools
+/test-v1/istio-1.29.0/
+/test-v1/microservices-demo/
+/scripts/chaos-mesh-2.6.2/
+**/istio-*/
+**/chaos-mesh-*/
+
+# Experiment Results & Logs
+/experiments/results/
+/experiments/results_*/
+/results/
+*.log
+experiments/*.log
+build.log
+push.log
+
+# Certificates and Keys
+/webhook/ca.crt
+/webhook/ca.key
+/webhook/tls.crt
+/webhook/tls.key
+/webhook/tls.csr
+/webhook/tls.pem
+*.crt
+*.key
+*.csr
+*.pem
+
+# Python & Environment
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Legacy / Large Files / Archives
+/MTP/
+/MTP2/
+*.pdf
+*.zip
+*.tgz
+*.tar.gz
+.ipynb_checkpoints/

@@ -29,19 +29,28 @@ const CACHE_TTL_MS = 90_000; // 90 seconds
 
 async function refreshCacheIfNeeded() {
   if (Date.now() - cacheRefreshedAt < CACHE_TTL_MS) return;
-  try {
-    const [topoRes, couplingRes] = await Promise.all([
-      customApi.getClusterCustomObject(OCAS_GROUP, OCAS_VERSION, 'networktopologies', 'cluster-topology'),
-      customApi.getClusterCustomObject(OCAS_GROUP, OCAS_VERSION, 'couplingmaps', 'live-coupling-map')
-    ]);
-    topologyCache = topoRes.body.spec;
-    couplingCache = couplingRes.body.spec?.pairs || [];
-    cacheRefreshedAt = Date.now();
-    console.log(`[WEBHOOK] CRD cache refreshed. Topology nodes: ${topologyCache?.nodes?.length}, Coupling pairs: ${couplingCache.length}`);
-  } catch (e) {
-    // CRDs may not exist yet during cold-start. Webhook still works, just skips topology ranking.
-    console.warn('[WEBHOOK] CRD cache refresh failed (cold-start?):', e.message);
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const [topoRes, couplingRes] = await Promise.all([
+        customApi.getClusterCustomObject(OCAS_GROUP, OCAS_VERSION, 'networktopologies', 'cluster-topology'),
+        customApi.getClusterCustomObject(OCAS_GROUP, OCAS_VERSION, 'couplingmaps', 'live-coupling-map')
+      ]);
+      topologyCache = topoRes.body.spec;
+      couplingCache = couplingRes.body.spec?.pairs || [];
+      cacheRefreshedAt = Date.now();
+      console.log(`[WEBHOOK] CRD cache refreshed (attempt ${attempt}/3). Topology nodes: ${topologyCache?.nodes?.length}, Coupling pairs: ${couplingCache.length}`);
+      return; // success — exit retry loop
+    } catch (e) {
+      console.warn(`[WEBHOOK] CRD cache refresh attempt ${attempt}/3 failed: ${e.message}`);
+      if (attempt < 3) {
+        const backoffMs = 2000 * attempt;
+        console.log(`[WEBHOOK] Retrying in ${backoffMs}ms...`);
+        await new Promise(r => setTimeout(r, backoffMs));
+      }
+    }
   }
+  // All 3 attempts failed — log clearly so we can diagnose from logs
+  console.error('[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.');
 }
 
 
@@ -49,8 +58,12 @@ async function refreshCacheIfNeeded() {
 
 /**
  * For a pod with `appLabel`, find which partner services it is coupled with,
- * and where their pods are currently running.
- * Returns: [ { partnerApp, partnerNode } ]
+ * and where ALL their replicas are currently running.
+ * Returns: [ { partnerApp, partnerNode } ]  — one entry PER replica.
+ *
+ * With HPA, a partner service may have multiple replicas across different
+ * nodes. We return ALL of them so buildTopologyRankedAffinity computes
+ * the total latency cost to every replica, not just the first one found.
  */
 async function getCoupledPartners(appLabel) {
   if (!couplingCache || couplingCache.length === 0) return [];
@@ -67,11 +80,15 @@ async function getCoupledPartners(appLabel) {
         TARGET_NAMESPACE,
         undefined, undefined, undefined, undefined, `app=${partnerApp}`
       );
-      const runningPod = res.body.items.find(
+      // Collect ALL running replicas, not just the first one
+      const runningPods = res.body.items.filter(
         p => p.status.phase === 'Running' && p.spec.nodeName
       );
-      if (runningPod) {
-        partners.push({ partnerApp, partnerNode: runningPod.spec.nodeName });
+      for (const pod of runningPods) {
+        partners.push({ partnerApp, partnerNode: pod.spec.nodeName });
+      }
+      if (runningPods.length > 1) {
+        console.log(`[WEBHOOK] Partner ${partnerApp}: ${runningPods.length} replicas across nodes`);
       }
     } catch (e) {
       console.warn(`[WEBHOOK] Could not get pods for partner ${partnerApp}:`, e.message);
@@ -201,7 +218,7 @@ async function buildPatch(pod) {
           }
         }
       });
-      console.log(`[WEBHOOK] Strategy: TOPOLOGY+COUPLING for pod ${pod.metadata.name} (${coupledPartners.length} partners)`);
+      console.log(`[WEBHOOK] Strategy: TOPOLOGY+COUPLING for pod ${pod.metadata.name || pod.metadata.generateName || 'unknown'} (${coupledPartners.length} partners)`);
 
     } else {
       // ── Strategy 3: Cold-start topology-only ranking ──────────────────────
@@ -239,7 +256,7 @@ async function buildPatch(pod) {
           }
         }
       });
-      console.log(`[WEBHOOK] Strategy: TOPOLOGY-ONLY (cold-start) for pod ${pod.metadata.name}`);
+      console.log(`[WEBHOOK] Strategy: TOPOLOGY-ONLY (cold-start) for pod ${pod.metadata.name || pod.metadata.generateName || 'unknown'}`);
     }
 
   } else if (podApp) {
@@ -261,11 +278,11 @@ async function buildPatch(pod) {
         }
       }
     });
-    console.log(`[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod ${pod.metadata.name}`);
+    console.log(`[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod ${pod.metadata.name || pod.metadata.generateName || 'unknown'}`);
 
   } else {
     // ── Strategy 4: Fallback ──────────────────────────────────────────────────
-    console.log(`[WEBHOOK] Strategy: SCHEDULER-ONLY (no app label) for pod ${pod.metadata.name}`);
+    console.log(`[WEBHOOK] Strategy: SCHEDULER-ONLY (no app label) for pod ${pod.metadata.name || pod.metadata.generateName || 'unknown'}`);
   }
 
   return patchOps;

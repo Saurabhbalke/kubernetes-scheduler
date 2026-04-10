@@ -1,0 +1,83 @@
+# --- DEPLOYMENT ---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pod-logger-webhook
+  namespace: default
+  labels:
+    app: pod-logger-webhook
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pod-logger-webhook
+  template:
+    metadata:
+      labels:
+        app: pod-logger-webhook
+    spec:
+      containers:
+      - name: webhook
+        # IMPORTANT: Use a new tag! e.g., v2
+        image: saurabhbalke/pod-logger-node:v4
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 8443
+        volumeMounts:
+        - name: webhook-certs
+          mountPath: /etc/webhook/certs
+          readOnly: true
+      volumes:
+      - name: webhook-certs
+        secret:
+          secretName: pod-logger-webhook-tls
+---
+# --- SERVICE ---
+apiVersion: v1
+kind: Service
+metadata:
+  name: pod-logger-webhook
+  namespace: default
+spec:
+  ports:
+  - port: 443
+    targetPort: 8443
+  selector:
+    app: pod-logger-webhook
+---
+# --- WEBHOOK REGISTRATION ---
+apiVersion: admissionregistration.k8s.io/v1
+kind: MutatingWebhookConfiguration
+metadata:
+  name: pod-logger-webhook-registration
+webhooks:
+- name: pod-logger.example.com
+  clientConfig:
+    service:
+      name: pod-logger-webhook
+      namespace: default
+      path: "/mutate"
+      port: 443
+    #
+    # !! IMPORTANT !!
+    # You MUST paste your caBundle string here
+    #
+    caBundle: "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURFVENDQWZtZ0F3SUJBZ0lVZlBUZ3p3Nk0zVmk1MWJHc3NZTkRKcklqOEhnd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0dERVdNQlFHQTFVRUF3d05UWGtnVjJWaWFHOXZheUJEUVRBZUZ3MHlOakF5TWpRd05UUXlNamxhRncweQpOekF5TWpRd05UUXlNamxhTUJneEZqQVVCZ05WQkFNTURVMTVJRmRsWW1odmIyc2dRMEV3Z2dFaU1BMEdDU3FHClNJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUURwS1RHUDdNTFphcDE1c1E1QUN6c3duQXhlOGNwNVVHajQKUnBxemtIS1JsdW9LL2VPSUdoSm1UdStGaGErT3FFamE4K0ZaUitFT2k1OTh4SDZkdmZOTjB0ZmFzSk1UbWVYcgpJdlBVdmJHd3UrOWhTQXRwWCtheTZkMzZ2eHRxUXFCaFN1bWJ2QmttU0xDY0duZDNJcGZSVURnUzJ5Q2hsUVhYCjRITEV0V3BScXM1TDZrK1FyejZGUGh5M3Z6NmZQY29COEFGTXRzc0FnN3pLMFdvdWZqREEvWi9NR290NFJWYnEKQVprTnpwNFNqM21uaENNcys4Rk5RbmxKSG1OYldFZDB4WEczZEZiUXpkZlFOb3pyZTFyeUxYTWRNNjdub1l2NApTcU1ua1AyT2tIallYMzJsTDEyQ0o5S2xZeitpbkZ3MStCQlJhWGFMRnkvaktCU1dkUjc1QWdNQkFBR2pVekJSCk1CMEdBMVVkRGdRV0JCU3hreUpSK2x1ODNDZWFrVC8vWU1VU3Jxa09HekFmQmdOVkhTTUVHREFXZ0JTeGt5SlIKK2x1ODNDZWFrVC8vWU1VU3Jxa09HekFQQmdOVkhSTUJBZjhFQlRBREFRSC9NQTBHQ1NxR1NJYjNEUUVCQ3dVQQpBNElCQVFCeEZ3c2NvK2x2bDk2N0FadUxxN255WTNybTJhcnZ2RXpmRkQvaVRjRzRiTjdjOXM3RzhNMEQwTHlhCmF6RHlVcWZkbHJqeU55akVjYktPSkFRMVcwSUlhQ1k0M1d5ZC8xcXBIN2ZVNDBFREo1UmtQL2QvUWwweUpFMjUKT1FQWDhiRENNb2IySGYzL3IxOFl2V2J3cURWaStoaEl5RzZtSzZFSWx3bWRRUDJ2b2J2UzZ3ZzlWd096OUdNegphYjROVnJubGJWZUVhcTBTRk85UXowNTVidEF6QUpEQ3p5YjlYZTU5U2ZoTGpTUlBXcncxWTV3TWo0OUhvMWZrCkQ4ME9NTU5XeUhiZEw4Ym1WYVgzT1dFQ2poMDVvUDU1TEE4czFKMk5OVHNkeUlDZU9qVktQK2ZreGtXLy96ZlQKUTBDUWNod0lxbDJvQ0tCN3FHTXNWeUxKTXY4RwotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg=="
+  rules:
+  - operations: [ "CREATE" ]
+    apiGroups: [""]
+    apiVersions: ["v1"]
+    resources: ["pods"]
+  
+  # This selector fixes the "no endpoints available" error
+  # It tells the webhook to ignore its own namespace and kube-system
+  namespaceSelector:
+    matchExpressions:
+    - key: kubernetes.io/metadata.name
+      operator: NotIn
+      values: ["kube-system", "default"]
+
+  # failurePolicy: Ignore
+  sideEffects: None
+  admissionReviewVersions: ["v1"]
+

@@ -1,0 +1,21 @@
+[req]
+distinguished_name = req_distinguished_name
+req_extensions = v3_req
+prompt = no
+
+[req_distinguished_name]
+C = US
+ST = California
+L = San Francisco
+O = MyOrg
+CN = pod-logger-webhook.default.svc
+
+[v3_req]
+keyUsage = digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = pod-logger-webhook
+DNS.2 = pod-logger-webhook.default
+DNS.3 = pod-logger-webhook.default.svc

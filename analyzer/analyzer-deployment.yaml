@@ -17,15 +17,13 @@ spec:
     spec:
       # Use the Service Account we created in the RBAC file
       serviceAccountName: coupling-analyzer-sa
-      tolerations:
-        - key: "dedicated"
-          operator: "Equal"
-          value: "control-plane"
-          effect: "NoSchedule"
-
-        # 2. New Node Selector: Forces the pod to land on the dedicated node
       nodeSelector:
-          kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+        role: infra
+      tolerations:
+      - key: "role"
+        operator: "Equal"
+        value: "infra"
+        effect: "NoSchedule"
           
       containers:
       - name: analyzer
@@ -33,7 +31,7 @@ spec:
         # !! IMPORTANT !!
         # Change this to your image path (e.g., saurabhbalke/coupling-analyzer:v1)
         #
-        image: saurabhbalke/coupling-analyzer:v4
+        image: saurabhbalke/coupling-analyzer:v7
         imagePullPolicy: Always
         env:
         - name: PROMETHEUS_URL
@@ -48,5 +46,7 @@ spec:
           value: "application"
         - name: ANALYSIS_INTERVAL_MS
           value: "60000" # 60 seconds
+        - name: THRESHOLD_MULTIPLIER
+          value: "1.0"   # T = mean + multiplier × std (sweep: 0.25, 0.5, 1.0, 1.5, 2.0)
         - name: COUPLING_LABEL_NAME
           value: "coupling-group" # The label we will apply to nodes 

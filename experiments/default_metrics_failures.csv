@@ -1,0 +1,11 @@
+Method,Name,Error,Occurrences
+GET,/product/L9ECAV7KIM,HTTPError('503 Server Error: Service Unavailable for url: /product/L9ECAV7KIM'),1
+GET,/,RemoteDisconnected('Remote end closed connection without response'),5
+GET,/product/0PUK6V6EV0,RemoteDisconnected('Remote end closed connection without response'),1
+POST,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),1
+GET,/,"ConnectionResetError(104, 'Connection reset by peer')",4
+GET,/product/1YMWWN1N4O,"ConnectionResetError(104, 'Connection reset by peer')",1
+GET,/product/2ZYFJ3GM2N,"ConnectionResetError(104, 'Connection reset by peer')",1
+GET,/cart,RemoteDisconnected('Remote end closed connection without response'),3
+POST,/cart/checkout,"ConnectionResetError(104, 'Connection reset by peer')",1
+POST,/cart/checkout,HTTPError('422 Client Error: Unprocessable Entity for url: /cart/checkout'),39

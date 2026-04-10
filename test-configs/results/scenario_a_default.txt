@@ -1,0 +1,55 @@
+=============================================
+OCAS Benchmark — scenario_a_default
+Timestamp: 2026-04-04T12:30:26+05:30
+=============================================
+
+=== INTER-SERVICE LATENCY (from Istio) ===
+frontend → productcatalogservice            P50: 2.999191576860098 ms   P99: 4.967678124031378 ms
+frontend → currencyservice                  P50: 3.0660059303811225 ms   P99: 9.119119570226843 ms
+frontend → cartservice                      P50: 3.04967457173217 ms   P99: 7.974704132769941 ms
+loadgenerator → frontend                    P50: 46.37630662020906 ms   P99: 145.86538461538473 ms
+
+=== POD-TO-NODE DISTRIBUTION ===
+frontend-95c5c868-d59g5                  gke-ocas-prototype-default-pool-e3550bcb-2n76
+recommendationservice-88dc45984-hfrqf    gke-ocas-prototype-default-pool-e3550bcb-2n76
+productcatalogservice-8485d7d86d-88lh4   gke-ocas-prototype-default-pool-e3550bcb-8qb1
+frontend-95c5c868-42ggb                  gke-ocas-prototype-default-pool-e3550bcb-8qb1
+redis-cart-c8ff86559-pt4rk               gke-ocas-prototype-default-pool-e3550bcb-8qb1
+currencyservice-7df8bcbf94-szn66         gke-ocas-prototype-default-pool-e3550bcb-8qb1
+cartservice-574cf68969-stfr5             gke-ocas-prototype-default-pool-e3550bcb-8qb1
+frontend-95c5c868-q5rrn                  gke-ocas-prototype-default-pool-e3550bcb-l68c
+checkoutservice-57dd9cf79b-8kxfv         gke-ocas-prototype-default-pool-e3550bcb-l68c
+frontend-95c5c868-lgnwm                  gke-ocas-prototype-default-pool-e3550bcb-l68c
+currencyservice-7df8bcbf94-5w9gk         gke-ocas-prototype-default-pool-e3550bcb-l68c
+productcatalogservice-8485d7d86d-4qmx6   gke-ocas-prototype-default-pool-e3550bcb-l68c
+emailservice-75c448cdc6-rm5jm            gke-ocas-prototype-default-pool-e3550bcb-l68c
+shippingservice-67768cd4c6-7p4b2         gke-ocas-prototype-default-pool-e3550bcb-l68c
+frontend-95c5c868-g8mnz                  gke-ocas-prototype-default-pool-e3550bcb-nvs6
+loadgenerator-69bc5cfb77-db69b           gke-ocas-prototype-default-pool-e3550bcb-nvs6
+paymentservice-549dc89756-d2d84          gke-ocas-prototype-default-pool-e3550bcb-nvs6
+adservice-76b9bdbf58-mfkzq               gke-ocas-prototype-default-pool-e3550bcb-nvs6
+productcatalogservice-8485d7d86d-bpc6j   gke-ocas-prototype-default-pool-e3550bcb-nvs6
+currencyservice-7df8bcbf94-bclgr         gke-ocas-prototype-default-pool-e3550bcb-nvs6
+
+=== COUPLED POD CO-LOCATION ===
+frontend: 4 unique node(s) — gke-ocas-prototype-default-pool-e3550bcb-2n76 gke-ocas-prototype-default-pool-e3550bcb-8qb1 gke-ocas-prototype-default-pool-e3550bcb-l68c gke-ocas-prototype-default-pool-e3550bcb-nvs6 
+productcatalogservice: 3 unique node(s) — gke-ocas-prototype-default-pool-e3550bcb-8qb1 gke-ocas-prototype-default-pool-e3550bcb-l68c gke-ocas-prototype-default-pool-e3550bcb-nvs6 
+currencyservice: 3 unique node(s) — gke-ocas-prototype-default-pool-e3550bcb-8qb1 gke-ocas-prototype-default-pool-e3550bcb-l68c gke-ocas-prototype-default-pool-e3550bcb-nvs6 
+cartservice: 1 unique node(s) — gke-ocas-prototype-default-pool-e3550bcb-8qb1 
+
+=== HPA STATUS ===
+cartservice-hpa             Deployment/cartservice             cpu: 17%/50%   1     3     1     66m
+currencyservice-hpa         Deployment/currencyservice         cpu: 43%/50%   1     3     3     66m
+frontend-hpa                Deployment/frontend                cpu: 58%/50%   1     5     5     66m
+productcatalogservice-hpa   Deployment/productcatalogservice   cpu: 49%/50%   1     3     3     66m
+
+=== TOTAL PODS ===
+Running pods: 20
+
+=== NODE RESOURCES ===
+gke-ocas-prototype-default-pool-e3550bcb-2n76   372m   9%    3242Mi   24%   
+gke-ocas-prototype-default-pool-e3550bcb-8qb1   398m   10%   1654Mi   12%   
+gke-ocas-prototype-default-pool-e3550bcb-l68c   568m   14%   1622Mi   12%   
+gke-ocas-prototype-default-pool-e3550bcb-nvs6   494m   12%   1779Mi   13%   
+
+=============================================

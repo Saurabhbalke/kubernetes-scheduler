@@ -15,8 +15,12 @@ data:
       
     profiles:
     - schedulerName: my-custom-scheduler
-      # Load all default plugins (Filter, Score, etc.)
-      # We rely on the default NodeAffinity score plugin to enforce the rule
-      # injected by the webhook.
-      plugins: {} 
-      pluginConfig: [] # NO custom configuration needed!
+      # Introduce Alpha and Beta weights to balance Topology against CPU
+      plugins:
+        score:
+          enabled:
+          - name: NodeAffinity
+            weight: 1 # Alpha
+          - name: NodeResourcesFit
+            weight: 5 # Beta
+      pluginConfig: []

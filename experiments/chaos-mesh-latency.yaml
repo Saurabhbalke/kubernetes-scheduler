@@ -1,0 +1,47 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: aws-to-gcp
+  namespace: application
+spec:
+  action: delay
+  mode: all
+  selector:
+    namespaces:
+      - "application"
+    labelSelectors:
+      "sim-region": "aws-us-east"
+  direction: to
+  target:
+    mode: all
+    selector:
+      namespaces:
+        - "application"
+      labelSelectors:
+        "sim-region": "gcp-eu-west"
+  delay:
+    latency: "100ms"
+---
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: gcp-to-aws
+  namespace: application
+spec:
+  action: delay
+  mode: all
+  selector:
+    namespaces:
+      - "application"
+    labelSelectors:
+      "sim-region": "gcp-eu-west"
+  direction: to
+  target:
+    mode: all
+    selector:
+      namespaces:
+        - "application"
+      labelSelectors:
+        "sim-region": "aws-us-east"
+  delay:
+    latency: "100ms"

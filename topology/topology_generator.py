@@ -150,6 +150,16 @@ def get_probe_pod_on_node(node_name):
     )
     return output.strip().strip("'")
 
+def get_probe_pod_ip_on_node(node_name):
+    """Find the pod IP of the probe pod running on a specific node"""
+    output = run(
+        f"kubectl get pods -n {PROBE_NAMESPACE} "
+        f"-l app=ocas-probe "
+        f"--field-selector spec.nodeName={node_name} "
+        f"-o jsonpath='{{.items[0].status.podIP}}'"
+    )
+    return output.strip().strip("'")
+
 
 def measure_latency(source_node, target_ip):
     """Ping from probe pod on source_node to target_ip, return avg RTT in ms"""
@@ -202,7 +212,8 @@ def build_latency_matrix(nodes):
 
             pair_num += 1
             print(f"  [{pair_num}/{total_pairs}] {node_a['name']} → {node_b['name']} ... ", end="", flush=True)
-            latency = measure_latency(node_a["name"], node_b["ip"])
+            target_pod_ip = get_probe_pod_ip_on_node(node_b["name"])
+            latency = measure_latency(node_a["name"], target_pod_ip if target_pod_ip else node_b["ip"])
             matrix[node_a["name"]][node_b["name"]] = latency
             print(f"{latency}ms")
 

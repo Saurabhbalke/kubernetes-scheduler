@@ -16,15 +16,13 @@ spec:
         component: my-custom-scheduler
     spec:
       serviceAccountName: my-custom-scheduler
-      tolerations:
-        - key: "dedicated"
-          operator: "Equal"
-          value: "control-plane"
-          effect: "NoSchedule"
-
-        # 2. New Node Selector: Forces the pod to land on the dedicated node
       nodeSelector:
-          kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+        role: infra
+      tolerations:
+      - key: "role"
+        operator: "Equal"
+        value: "infra"
+        effect: "NoSchedule"
           
       containers:
       - name: scheduler

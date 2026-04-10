@@ -64,16 +64,16 @@ spec:
         sidecar.istio.io/inject: "false"
     spec:
       serviceAccountName: ocas-descheduler-sa
-      tolerations:
-      - key: "dedicated"
-        operator: "Equal"
-        value: "control-plane"
-        effect: "NoSchedule"
       nodeSelector:
-        kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+        role: infra
+      tolerations:
+      - key: "role"
+        operator: "Equal"
+        value: "infra"
+        effect: "NoSchedule"
       containers:
       - name: descheduler
-        image: saurabhbalke/ocas-descheduler:v1
+        image: saurabhbalke/ocas-descheduler:v2
         imagePullPolicy: Always
         env:
         - name: DESCHEDULE_INTERVAL_MS

@@ -1,0 +1,14 @@
+Method,Name,Error,Occurrences
+POST,/cart/checkout,RemoteDisconnected('Remote end closed connection without response'),2
+GET,/,RemoteDisconnected('Remote end closed connection without response'),6
+GET,/product/2ZYFJ3GM2N,RemoteDisconnected('Remote end closed connection without response'),1
+POST,/cart/checkout,"ConnectionRefusedError(111, 'Connection refused')",1
+GET,/product/0PUK6V6EV0,HTTPError('503 Server Error: Service Unavailable for url: /product/0PUK6V6EV0'),1
+POST,/cart/checkout,HTTPError('503 Server Error: Service Unavailable for url: /cart/checkout'),1
+GET,/,HTTPError('503 Server Error: Service Unavailable for url: /'),3
+GET,/product/9SIQT8TOJO,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/,HTTPError('500 Server Error: Internal Server Error for url: /'),1
+GET,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),1
+GET,/cart,RemoteDisconnected('Remote end closed connection without response'),2
+POST,/cart,"ConnectionResetError(104, 'Connection reset by peer')",2
+POST,/cart/checkout,HTTPError('422 Client Error: Unprocessable Entity for url: /cart/checkout'),989

@@ -1,3 +1,28 @@
+# --- RBAC: allow webhook to list pods in application namespace ---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: webhook-pod-reader
+  namespace: application
+rules:
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: webhook-pod-reader-binding
+  namespace: application
+subjects:
+- kind: ServiceAccount
+  name: default
+  namespace: default
+roleRef:
+  kind: Role
+  name: webhook-pod-reader
+  apiGroup: rbac.authorization.k8s.io
+---
 # --- DEPLOYMENT ---
 apiVersion: apps/v1
 kind: Deployment
@@ -18,20 +43,18 @@ spec:
       annotations:
         sidecar.istio.io/inject: "false" 
     spec:
-      tolerations:
-        - key: "dedicated"
-          operator: "Equal"
-          value: "control-plane"
-          effect: "NoSchedule"
-
-        # 2. New Node Selector: Forces the pod to land on the dedicated node
       nodeSelector:
-          kubernetes.io/hostname: "gke-k8s-scheduler-default-pool-a9e01ff7-x2v4"
+        role: infra
+      tolerations:
+      - key: "role"
+        operator: "Equal"
+        value: "infra"
+        effect: "NoSchedule"
           
       containers:
       - name: webhook
         # IMPORTANT: Use a new tag! e.g., v2
-        image: saurabhbalke/pod-logger-node:v7
+        image: saurabhbalke/pod-logger-node:v12
         imagePullPolicy: Always
         ports:
         - containerPort: 8443
@@ -74,7 +97,7 @@ webhooks:
     # !! IMPORTANT !!
     # You MUST paste your caBundle string here
     #
-    caBundle: "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURFVENDQWZtZ0F3SUJBZ0lVTnlheUh2dmtnTGdCc1Y2OHdydkZCbUhRUnhZd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0dERVdNQlFHQTFVRUF3d05UWGtnVjJWaWFHOXZheUJEUVRBZUZ3MHlOVEV4TVRreE9UQXpOVEZhRncweQpOakV4TVRreE9UQXpOVEZhTUJneEZqQVVCZ05WQkFNTURVMTVJRmRsWW1odmIyc2dRMEV3Z2dFaU1BMEdDU3FHClNJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUUNqdE14VlBLc3BSbDM2VzFRM1ZtK2NMMWNyZEIrOHdNWFkKSmVmM2o0U1dGUUdvRXIrR0ZLOWg1YjNJUnBDOHhqQWNpaU1GdXJjamY0VCsycE1mMmxSZGdoTkdWQnB3Qlk0Mwp3cTNQNUp0MWNzWEVuUENVRDh0T2xrNmVpM01teTBGNE01d2RtTnR2TXJ5a1VXK3I5cXFjSS90aWRyT3ljUW9pCmxtalEvVlU5Y2V6V2QzMGZHQWJOcHNUWlNhK3QwM0pzNFlrSklaZmNKWDQ0VEVoTnpTQXJhTjNQekhGNEtIcUoKSEF1NVNyWUh3OE02MG5UdDJPUmgxOXI4aVZCcEZXeXdGYkVaRG9wM0htbEMvVDRlcy9yL00ydEsxZG15OHloUwp5TG95Y3ZVTWRzOUZtUi9UZnp1eWJqQnhtYW5CQklZTXdFWWlpL09hcVFxNTk4ZDVvTVVEQWdNQkFBR2pVekJSCk1CMEdBMVVkRGdRV0JCVDVqNUs1amEzRjJqaElsNHAzWlVhRStGbkZaREFmQmdOVkhTTUVHREFXZ0JUNWo1SzUKamEzRjJqaElsNHAzWlVhRStGbkZaREFQQmdOVkhSTUJBZjhFQlRBREFRSC9NQTBHQ1NxR1NJYjNEUUVCQ3dVQQpBNElCQVFCVGVnOTYweHRVclRPS0cvSEhyai9Sb0poUkVGOUR2ajlhVU50R3huOXByMWQ4dDJndktRc3ZVUVJhCkhOKzRlTXJVQ05EYkRyUi80dzhWVkZHbHFnVjRMMFZCVFp1TXR3eTZKWlYrbzJiV1Y1K2R6ZDNETmJIREcwOVkKL0xwa0cyQ0JQZmtiWWFEVElIRHhZRzJwUHZic0Jsdk5rWTI4L1EzZmFDcVVLc08wTWJnejJzeVgvWXF0STJ5cgo0YTk3VDRGdVMzeE9kS21MTXVSQkR4NW5XanhhYTd2TWc1Tmw1dG1TcDJnNlNpOUxIMERUYWI3Ym8zaVpuRE1TCndnYXY2Snpubnp3NXhjWGNtUFVsQTRKLzdZU1Z2Y1V0ZzY5R1A4UldLNWI4RjFRZ01hVVFhYUwxQzRWSzRTc1UKS2liWk9KVmVhZFh1Q3djRXNxNlM4Q0JIS0hwdAotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg=="
+    caBundle: "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURFVENDQWZtZ0F3SUJBZ0lVS0ZmeGo3NGp2ZTk3UXJRZ21Nd0VoVFJXcENjd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0dERVdNQlFHQTFVRUF3d05UWGtnVjJWaWFHOXZheUJEUVRBZUZ3MHlOakEwTURreE5EVXpORFJhRncweQpOekEwTURreE5EVXpORFJhTUJneEZqQVVCZ05WQkFNTURVMTVJRmRsWW1odmIyc2dRMEV3Z2dFaU1BMEdDU3FHClNJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUURCZDFHV3owb2JpVVRMdVZJbVM5TVQrUXQ2MFFXZ0RFQTkKMzJ5TCtUajFSWERSTnJFcEZzekNkdkxEU091R05YNVlyclFNQkFEWHlBbWNiV2w5dVlUczl6eDR2dS9tRlpNeQpFQTNXbUt5V0VXT29Nam5UaURtcWFmRSsyUSswcktaWVZOWmpNYjZSM2szUjhDYnh4VVI2RVJ4Vm9yQm5NbHhQCjJnOFFkNWQxYXhKK1ppZzN1Z21YN1J6NnhKYmhDMTI2eHcxSmZDNmp2N1F4TzNRL1M0QVlBSi9xTldxWXdMbjEKMWg1SjVXeURmYUVpM2Urclova0dYeW9KVllaU29SSmtNcm9JOTBxTnR6TVI3RDdYNk5QOHpMeExiVWNjd29ZQwovdjhXR011TkoyUjFhRWZ4NjNVSElzRHRTR2R6d1p2ZDJBMkloaFhoalhnTytvNm5QeEdQQWdNQkFBR2pVekJSCk1CMEdBMVVkRGdRV0JCVFVTZmxZcFhkbkRybmM3aGJVNkNLb1BZZmZRekFmQmdOVkhTTUVHREFXZ0JUVVNmbFkKcFhkbkRybmM3aGJVNkNLb1BZZmZRekFQQmdOVkhSTUJBZjhFQlRBREFRSC9NQTBHQ1NxR1NJYjNEUUVCQ3dVQQpBNElCQVFDQzJabTkxM3plY0E2eDRzTzFibkdqVjhqbHpNRU14Vjd3Q3BTMnIvelQrcUdSNlZlUmgxSW5OVVhRClRyTzJNc0ZJcjJuOHRmeEQyQWJFM2lWTFA1UU45WUpzQjVnbVFMZCtBMkxXZ1dqWVJ4bkRXYklFV1hYNU5zNWcKVVpTV2JtbVA5ejkydWVWL1JhRSsvU2doaUZ0eVVYRnArei9nVEpCazFzcnQxbWd3dlNjTjRUMnZnczdTRWhySwpEYjJUZTdjZkNBS3h3TXh2ME96cy83SU5iMWNEaE1SQVpDRlJlejY1SWdkVGIrVHhmWS9RZWFPekkrMlB2R0psCnlHMzdYbnhrcDR0NndPRzREWUNDZzBSWUxiWEhSdjdoQ0dpWnJlMUE4YUlXK0FPc3dPZjFCNWNBY3EzNXhuYVEKc0dNcjZ6dVBUVDd3NnFjYUpIL2RraWFaaGg0bAotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg=="
   rules:
   - operations: [ "CREATE" ]
     apiGroups: [""]
@@ -88,6 +111,11 @@ webhooks:
     - key: kubernetes.io/metadata.name
       operator: NotIn
       values: ["kube-system", "default"]
+  objectSelector:
+    matchExpressions:
+    - key: app
+      operator: NotIn
+      values: ["ocas-probe"]
 
   # failurePolicy: Ignore
   sideEffects: None

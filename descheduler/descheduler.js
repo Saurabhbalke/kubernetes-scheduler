@@ -88,22 +88,25 @@ function getDependencies(appName, couplingPairs) {
 }
 
 /**
- * Return the node name of the first Running pod for a given app label.
- * Returns null if no running pod found.
+ * Return ALL node names where a Running pod for a given app label exists.
+ * Returns [] if no running pods found.
+ *
+ * With HPA, a service may have replicas across multiple nodes.
+ * The descheduler must check latency to ALL of them.
  */
-async function getNodeOfService(appName) {
+async function getNodesOfService(appName) {
     try {
         const res = await coreV1.listNamespacedPod(
             TARGET_NAMESPACE,
             undefined, undefined, undefined, undefined,
             `app=${appName}`
         );
-        const runningPod = res.body.items.find(
+        const runningPods = res.body.items.filter(
             p => p.status.phase === 'Running' && p.spec.nodeName
         );
-        return runningPod?.spec.nodeName || null;
+        return runningPods.map(p => p.spec.nodeName);
     } catch (e) {
-        return null;
+        return [];
     }
 }
 
@@ -117,6 +120,10 @@ async function getNodeOfService(appName) {
  * Uses the Kinitos strict-majority rule + feasibility check:
  *   - evict only if violated > satisfied
  *   - AND at least one node in the cluster satisfies ALL dependencies
+ *
+ * Multi-replica aware: checks latency to ALL running replicas of each
+ * partner. A dependency is "satisfied" if the CLOSEST replica is within
+ * threshold; "violated" if ALL replicas exceed the threshold.
  */
 async function evaluatePod(pod, couplingPairs, topology) {
     const appName = pod.metadata?.labels?.app;
@@ -145,24 +152,33 @@ async function evaluatePod(pod, couplingPairs, topology) {
     const violationDetails = [];
 
     for (const dep of deps) {
-        const partnerNode = await getNodeOfService(dep.partner);
-        if (!partnerNode) {
+        const partnerNodes = await getNodesOfService(dep.partner);
+        if (partnerNodes.length === 0) {
             // Partner not running — treat as satisfied (can't compute latency)
             satisfied++;
             continue;
         }
 
-        // Same node → latency is 0, always satisfied
-        if (partnerNode === myNode) {
-            satisfied++;
-            continue;
+        // Find the CLOSEST replica of this partner
+        let minLatency = Infinity;
+        let closestNode = null;
+        for (const pNode of partnerNodes) {
+            if (pNode === myNode) {
+                minLatency = 0;
+                closestNode = pNode;
+                break; // co-located, best possible
+            }
+            const lat = latencyMatrix[myNode]?.[pNode] ?? 9999;
+            if (lat < minLatency) {
+                minLatency = lat;
+                closestNode = pNode;
+            }
         }
 
-        const latency = latencyMatrix[myNode]?.[partnerNode] ?? 9999;
-        if (latency > dep.maxLatencyMs) {
+        if (minLatency > dep.maxLatencyMs) {
             violated++;
             violationDetails.push(
-                `${dep.partner}@${partnerNode}: ${latency}ms > threshold ${dep.maxLatencyMs}ms`
+                `${dep.partner}@${closestNode}: ${minLatency}ms > threshold ${dep.maxLatencyMs}ms`
             );
         } else {
             satisfied++;
@@ -188,24 +204,32 @@ async function evaluatePod(pod, couplingPairs, topology) {
 
 /**
  * Check if any node in the cluster can host `appName` with all deps satisfied.
- * A node is feasible if latency to ALL partner nodes <= maxLatencyMs.
+ * Multi-replica aware: a dep is satisfied on a candidate node if the CLOSEST
+ * replica of that partner is within threshold.
  */
 async function hasFeasibleNode(appName, deps, latencyMatrix, allNodes) {
-    // Pre-fetch partner nodes once
-    const partnerNodes = {};
+    // Pre-fetch ALL partner nodes once (returns arrays now)
+    const partnerNodesMap = {};
     for (const dep of deps) {
-        partnerNodes[dep.partner] = await getNodeOfService(dep.partner);
+        partnerNodesMap[dep.partner] = await getNodesOfService(dep.partner);
     }
 
     for (const candidateNode of (allNodes || [])) {
         let allSatisfied = true;
 
         for (const dep of deps) {
-            const partnerNode = partnerNodes[dep.partner];
-            if (!partnerNode || partnerNode === candidateNode) continue; // 0ms, ok
+            const partnerNodes = partnerNodesMap[dep.partner];
+            if (!partnerNodes || partnerNodes.length === 0) continue; // no pods, skip
 
-            const latency = latencyMatrix[candidateNode]?.[partnerNode] ?? 9999;
-            if (latency > dep.maxLatencyMs) {
+            // Find closest replica to candidateNode
+            let minLatency = Infinity;
+            for (const pNode of partnerNodes) {
+                if (pNode === candidateNode) { minLatency = 0; break; }
+                const lat = latencyMatrix[candidateNode]?.[pNode] ?? 9999;
+                if (lat < minLatency) minLatency = lat;
+            }
+
+            if (minLatency > dep.maxLatencyMs) {
                 allSatisfied = false;
                 break;
             }

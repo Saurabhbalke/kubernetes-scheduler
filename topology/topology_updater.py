@@ -55,17 +55,18 @@ PROBE_DAEMONSET_MANIFEST = {
     "metadata": {
         "name": "ocas-topology-probe",
         "namespace": PROBE_NAMESPACE,
-        "labels": {"app": "ocas-probe", "managed-by": "ocas-topology-updater"}
+        "labels": {"app": "ocas-probe", "managed-by": "ocas-topology-updater", "chaos": "enabled"}
     },
     "spec": {
         "selector": {"matchLabels": {"app": "ocas-probe"}},
         "template": {
             "metadata": {
-                "labels": {"app": "ocas-probe"},
+                "labels": {"app": "ocas-probe", "chaos": "enabled"},
                 "annotations": {"sidecar.istio.io/inject": "false"}  # no Istio sidecar needed
             },
             "spec": {
-                "tolerations": [{"operator": "Exists"}],  # schedule on ALL nodes including tainted
+                "nodeSelector": {"role": "worker"},
+                "tolerations": [{"operator": "Exists"}],  # schedule on ALL worker nodes including tainted
                 "hostNetwork": False,
                 "containers": [{
                     "name": "probe",
@@ -112,6 +113,10 @@ def get_worker_nodes(core_v1: client.CoreV1Api) -> list:
         if "node-role.kubernetes.io/control-plane" in labels:
             continue
         if "node-role.kubernetes.io/master" in labels:
+            continue
+        # Skip infra nodes (these run OCAS components, not workloads)
+        if labels.get("role") == "infra":
+            log.info("  Skipping infra node: %s", node.metadata.name)
             continue
         # Must be Ready
         ready = any(
@@ -185,6 +190,20 @@ def get_probe_pod_on_node(core_v1: client.CoreV1Api, node_name: str) -> str | No
     return None
 
 
+def get_probe_pod_ip_on_node(core_v1: client.CoreV1Api, node_name: str) -> str | None:
+    """Find the Pod IP of the probe pod running on a specific node.
+    Using Pod IP instead of Node IP ensures that Chaos Mesh NetworkChaos
+    rules (which operate at the CNI/pod-network level) are properly captured."""
+    pods = core_v1.list_namespaced_pod(
+        PROBE_NAMESPACE,
+        label_selector="app=ocas-probe",
+        field_selector=f"spec.nodeName={node_name},status.phase=Running"
+    )
+    if pods.items and pods.items[0].status.pod_ip:
+        return pods.items[0].status.pod_ip
+    return None
+
+
 # ── Latency measurement ───────────────────────────────────────────────────────
 
 def measure_latency_ms(core_v1: client.CoreV1Api, source_node: str, target_ip: str) -> float:
@@ -238,9 +257,12 @@ def build_latency_matrix(core_v1: client.CoreV1Api, nodes: list) -> dict:
                 matrix[src["name"]][dst["name"]] = 0.0
                 continue
             done += 1
-            log.info("[%d/%d] Pinging %s → %s (%s) ...",
-                     done, total, src["name"], dst["name"], dst["ip"])
-            latency = measure_latency_ms(core_v1, src["name"], dst["ip"])
+            # Use Pod IP instead of Node IP to capture CNI-level latency
+            # injections (e.g. Chaos Mesh NetworkChaos)
+            target_ip = get_probe_pod_ip_on_node(core_v1, dst["name"]) or dst["ip"]
+            log.info("[%d/%d] Pinging %s → %s (pod IP: %s) ...",
+                     done, total, src["name"], dst["name"], target_ip)
+            latency = measure_latency_ms(core_v1, src["name"], target_ip)
             matrix[src["name"]][dst["name"]] = latency
             log.info("        RTT: %.3f ms", latency)
 
