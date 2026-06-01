@@ -9,14 +9,7 @@ node_modules/
 **/istio-*/
 **/chaos-mesh-*/
 
-# Experiment Results & Logs
-/experiments/results/
-/experiments/results_*/
-/results/
-*.log
-experiments/*.log
-build.log
-push.log
+
 
 # Certificates and Keys
 /webhook/ca.crt
@@ -44,3 +37,59 @@ __pycache__/
 *.tgz
 *.tar.gz
 .ipynb_checkpoints/
+
+/home/saurabh/Desktop/mtp1/artifacts
+
+# ── LaTeX (journal paper + thesis) ───────────────────────────
+/report/
+/thesis-report/
+/latex/
+main .tex
+springer_paper_draft.tex
+
+# ── Old result versions (keep only v4) ───────────────────────
+/experiments/results/v2/
+/experiments/results/v3/
+/experiments/results/application_*/
+/experiments/results/15m_*
+/experiments/results/scheduling_delay*
+/experiments/results/overhead_metrics.csv
+/experiments/results/overhead_summary.csv
+/experiments/results/pod_placement_*
+/experiments/results/ocas_topology.txt
+/experiments/results_backup_*/
+/experiments/results_baseline_backup/
+/experiments/results_hotspot_backup/
+
+# ── Scratch CSVs / logs at experiments root ───────────────────
+/experiments/default_metrics_*.csv
+/experiments/ocas_metrics_*.csv
+/experiments/ocas_topology.txt
+/experiments/run_15m.log
+/experiments/run_15m_hybrid.log
+/experiments/run_15m_multicloud.log
+/experiments/scripts/current_test.log
+/experiments/scripts/experiment.log
+
+# ── Chaos Mesh archives in scripts/ ──────────────────────────
+/scripts/chaos-mesh-2.6.2/
+/scripts/chaos-mesh-2.6.2.tgz
+/scripts/chaos-mesh-2.6.2.zip
+/scripts/v2.6.2.zip
+
+# ── Old/legacy directories ────────────────────────────────────
+/test-v1/
+/webhook-oldversion/
+/test-configs/results/
+
+# ── Root junk ─────────────────────────────────────────────────
+/temp.txt
+/cookies.txt
+Kinitos*.pdf
+sensors.pdf
+MTP .pdf
+
+# ── package-lock files (regenerable) ─────────────────────────
+analyzer/package-lock.json
+webhook/package-lock.json
+descheduler/package-lock.json
