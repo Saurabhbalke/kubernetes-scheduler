@@ -1,0 +1,466 @@
+[2026-04-13 10:22:50,707] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-04-13 10:22:50,708] saurabh-Aspire-A715-75G/WARNING/locust.main: --run-time, --users or --spawn-rate have no impact on LoadShapes unless the shape class explicitly reads them. See: docs.locust.io/en/stable/custom-load-shape.html#use-common-options
+[2026-04-13 10:22:50,708] saurabh-Aspire-A715-75G/WARNING/locust.main: The following option(s) will be ignored: --users, --spawn-rate, --run-time
+[2026-04-13 10:22:50,717] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test starting.
+[2026-04-13 10:22:50,718] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape worker starting
+[2026-04-13 10:22:50,718] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:22:50,718] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:22:50,718] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:22:51,797] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:23:05,759] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:23:05,760] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:23:09,789] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:23:50,916] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:23:50,917] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:23:50,917] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:23:50,974] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:24:05,978] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:24:05,979] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:24:10,021] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:24:51,283] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:24:51,283] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:24:51,284] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:24:51,330] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:25:06,375] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:25:06,376] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:25:10,421] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:25:51,655] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:25:51,655] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:25:51,657] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:25:51,699] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:26:05,801] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:26:05,803] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:26:09,874] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:26:51,179] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:26:51,180] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:26:51,182] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:26:51,233] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:27:06,341] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:27:06,344] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:27:10,372] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:27:51,654] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:27:51,655] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:27:51,655] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:27:51,694] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:28:05,808] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:28:05,817] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:28:09,834] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:28:51,196] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:28:51,196] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:28:51,197] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:28:51,242] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:29:06,300] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:29:06,301] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:29:10,331] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:29:51,658] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:29:51,658] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:29:51,659] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:29:51,692] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:30:05,807] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:30:05,807] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:30:09,836] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:30:51,163] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:30:51,164] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:30:51,164] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:30:51,198] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:31:06,255] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:31:06,255] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:31:10,304] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:31:32,712] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,713] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,714] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,718] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,721] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,722] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,723] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,725] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,725] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,726] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 35, in get_catalogue_page
+    self.client.get("/catalogue?page=1&size=6", name="/catalogue?page=1")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,727] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,729] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 35, in get_catalogue_page
+    self.client.get("/catalogue?page=1&size=6", name="/catalogue?page=1")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,729] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:32,731] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 35, in get_catalogue_page
+    self.client.get("/catalogue?page=1&size=6", name="/catalogue?page=1")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:31:51,657] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:31:51,658] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:31:51,658] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:31:51,723] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:32:05,823] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:32:05,823] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:32:09,869] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:32:51,177] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:32:51,177] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:32:51,178] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:32:51,229] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:33:06,358] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:33:06,360] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:33:10,393] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:33:50,722] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:33:50,722] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:33:50,724] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:33:50,768] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:34:05,841] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:34:05,842] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:34:09,894] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:34:51,361] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:34:51,361] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:34:51,362] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:34:51,394] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:35:06,513] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:35:06,513] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:35:10,559] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:35:50,953] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:35:50,954] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:35:50,954] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:35:51,013] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:36:06,078] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:36:06,079] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:36:10,115] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:36:51,498] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 600 users at 300.00 spawn rate
+[2026-04-13 10:36:51,498] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-13 10:36:51,499] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 600 users at a rate of 300.00 per second
+[2026-04-13 10:36:51,543] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 600} (600 total users)
+[2026-04-13 10:37:06,658] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-13 10:37:06,658] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-13 10:37:10,692] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-13 10:37:31,927] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,933] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,936] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,938] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,939] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,940] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,942] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:31,943] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 35, in get_catalogue_page
+    self.client.get("/catalogue?page=1&size=6", name="/catalogue?page=1")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-13 10:37:51,132] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test stopping
+[2026-04-13 10:37:51,209] saurabh-Aspire-A715-75G/INFO/locust.main: --run-time limit reached, shutting down
+[2026-04-13 10:37:51,209] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-04-13 10:37:51,209] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 1)

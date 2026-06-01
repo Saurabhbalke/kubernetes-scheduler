@@ -1,0 +1,13 @@
+NAME                              READY   STATUS    RESTARTS      AGE    IP            NODE                                            NOMINATED NODE   READINESS GATES
+details-v1-7bff9b6957-b7c5w       2/2     Running   0             3m8s   10.112.0.17   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ocas-topology-probe-4d99x         1/1     Running   1 (10h ago)   34h    10.112.4.10   gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+ocas-topology-probe-bg6fg         1/1     Running   1 (10h ago)   34h    10.112.2.10   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+ocas-topology-probe-fjssp         1/1     Running   1 (10h ago)   34h    10.112.0.10   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ocas-topology-probe-nbt7z         1/1     Running   1 (10h ago)   34h    10.112.5.7    gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+ocas-topology-probe-wlv6q         1/1     Running   1 (10h ago)   34h    10.112.3.15   gke-ocas-prototype-default-pool-97463abd-pjft   <none>           <none>
+productpage-v1-5bdf566cc7-fpgcn   2/2     Running   0             3m7s   10.112.0.18   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ratings-v1-69b75c6f4f-jc7c8       2/2     Running   0             3m7s   10.112.0.19   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+reviews-v1-79f7654f9-cj4dl        2/2     Running   0             3m7s   10.112.0.20   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+reviews-v2-595c454957-htfq4       2/2     Running   0             3m6s   10.112.0.21   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+reviews-v3-7959b68b6c-zn788       2/2     Running   0             3m1s   10.112.0.22   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+test-pod                          2/2     Running   0             34h    10.112.5.10   gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>

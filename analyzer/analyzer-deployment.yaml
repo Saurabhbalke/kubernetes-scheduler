@@ -31,7 +31,7 @@ spec:
         # !! IMPORTANT !!
         # Change this to your image path (e.g., saurabhbalke/coupling-analyzer:v1)
         #
-        image: saurabhbalke/coupling-analyzer:v7
+        image: saurabhbalke/coupling-analyzer:v8
         imagePullPolicy: Always
         env:
         - name: PROMETHEUS_URL

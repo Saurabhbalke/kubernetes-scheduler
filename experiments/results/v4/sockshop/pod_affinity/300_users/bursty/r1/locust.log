@@ -1,0 +1,114 @@
+[2026-05-19 00:43:02,397] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-05-19 00:43:02,397] saurabh-Aspire-A715-75G/WARNING/locust.main: --run-time, --users or --spawn-rate have no impact on LoadShapes unless the shape class explicitly reads them. See: docs.locust.io/en/stable/custom-load-shape.html#use-common-options
+[2026-05-19 00:43:02,397] saurabh-Aspire-A715-75G/WARNING/locust.main: The following option(s) will be ignored: --users, --spawn-rate, --run-time
+[2026-05-19 00:43:02,406] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test starting.
+[2026-05-19 00:43:02,407] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape worker starting
+[2026-05-19 00:43:02,407] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:43:02,407] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:43:02,407] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:43:03,503] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:43:17,425] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:43:17,426] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:43:31,463] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:44:02,504] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:44:02,505] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:44:02,505] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:44:03,601] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:44:17,580] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:44:17,581] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:44:31,658] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:45:02,771] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:45:02,771] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:45:02,771] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:45:03,894] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:45:17,860] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:45:17,860] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:45:32,002] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:46:03,187] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:46:03,187] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:46:03,188] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:46:04,250] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:46:18,283] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:46:18,283] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:46:32,392] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:47:02,529] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:47:02,529] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:47:02,530] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:47:03,588] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:47:17,623] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:47:17,624] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:47:31,731] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:48:02,904] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:48:02,904] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:48:02,904] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:48:04,027] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:48:18,034] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:48:18,034] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:48:32,182] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:49:03,364] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:49:03,365] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:49:03,365] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:49:04,472] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:49:17,458] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:49:17,459] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:49:31,579] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:50:02,780] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:50:02,780] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:50:02,781] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:50:03,817] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:50:17,875] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:50:17,876] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:50:31,995] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:51:03,195] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:51:03,195] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:51:03,195] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:51:04,258] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:51:18,314] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:51:18,315] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:51:32,459] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:52:02,664] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:52:02,664] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:52:02,665] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:52:03,773] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:52:17,784] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:52:17,784] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:52:31,938] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:53:03,191] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:53:03,191] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:53:03,192] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:53:04,251] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:53:18,324] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:53:18,324] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:53:32,454] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:54:02,713] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:54:02,713] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:54:02,713] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:54:03,840] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:54:17,864] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:54:17,865] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:54:32,017] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:55:03,309] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:55:03,310] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:55:03,310] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:55:04,345] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:55:17,433] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:55:17,435] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:55:31,604] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:56:02,916] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:56:02,916] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:56:02,917] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:56:03,975] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:56:18,100] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:56:18,101] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:56:32,245] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:57:02,494] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-05-19 00:57:02,494] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-05-19 00:57:02,495] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-05-19 00:57:03,551] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-05-19 00:57:17,728] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-05-19 00:57:17,728] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-05-19 00:57:31,867] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-05-19 00:58:03,152] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test stopping
+[2026-05-19 00:58:03,231] saurabh-Aspire-A715-75G/INFO/locust.main: --run-time limit reached, shutting down
+[2026-05-19 00:58:03,231] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-05-19 00:58:03,231] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 1)

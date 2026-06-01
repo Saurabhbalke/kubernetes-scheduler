@@ -12,12 +12,14 @@ PROJECT_ID="k8s-scheduling"
 REGION="us-central1"
 CLUSTER_NAME="ocas-prototype"
 MACHINE_TYPE="e2-standard-4"
-# For regional clusters, GKE spins up (NUM_NODES * 3 zones)
-# We use NUM_NODES=2 to get 6 nodes total.
+# For regional clusters, GKE spins up (NUM_NODES * 3 zones).
+# NUM_NODES=2 → 2×3 = 6 total nodes (1 infra + 2 aws + 3 gcp).
 NUM_NODES=2
 TARGET_NAMESPACE="application"
 WEBHOOK_DIR="/home/saurabh/Desktop/mtp1/webhook"
-ISTIO_BIN="/home/saurabh/istio-1.29.0/bin"
+SCRIPTS_DIR="/home/saurabh/Desktop/mtp1/scripts"
+ISTIO_VERSION="1.29.0"
+ISTIO_BIN="/home/saurabh/istio-${ISTIO_VERSION}/bin"
 
 # Add Istio to PATH for this script session
 export PATH="$ISTIO_BIN:$PATH"
@@ -63,14 +65,20 @@ echo "✅ Node $INFRA_NODE is now the dedicated Infra node."
 # 5. Setup Worker Regions (Simulated 2 vs 3 Split)
 echo "🌍 Labeling Worker regions (2 AWS nodes vs 3 GCP nodes)..."
 ALL_NODES=($(kubectl get nodes -o jsonpath='{.items[*].metadata.name}'))
-# node[0] = infra
+NODE_COUNT=${#ALL_NODES[@]}
+if [ "$NODE_COUNT" -lt 6 ]; then
+  echo "❌ ERROR: Expected 6 nodes (1 infra + 2 aws + 3 gcp) but found $NODE_COUNT."
+  echo "   GKE regional cluster with NUM_NODES=2 should produce 6. Check cluster creation."
+  exit 1
+fi
+# node[0] = infra (labeled above)
 kubectl label node ${ALL_NODES[1]} sim-region=aws-us-east role=worker --overwrite
 kubectl label node ${ALL_NODES[2]} sim-region=aws-us-east role=worker --overwrite
 kubectl label node ${ALL_NODES[3]} sim-region=gcp-eu-west role=worker --overwrite
 kubectl label node ${ALL_NODES[4]} sim-region=gcp-eu-west role=worker --overwrite
 kubectl label node ${ALL_NODES[5]} sim-region=gcp-eu-west role=worker --overwrite
 
-echo "✅ Node labeling complete (1 Infra, 2 AWS Workers, 3 GCP Workers)."
+echo "✅ Node labeling complete ($NODE_COUNT total: 1 Infra, 2 AWS Workers, 3 GCP Workers)."
 
 # 6. Install Istio (Demo Profile)
 echo "🌊 Installing Istio (Demo Profile)..."
@@ -78,7 +86,7 @@ istioctl install --set profile=demo -y
 
 # 6.1 Install Monitoring Addons (Prometheus, Grafana, Kiali)
 echo "📈 Deploying Monitoring Addons..."
-ISTIO_SAMPLES="/home/saurabh/istio-1.29.0/samples/addons"
+ISTIO_SAMPLES="/home/saurabh/istio-${ISTIO_VERSION}/samples/addons"
 kubectl apply -f "$ISTIO_SAMPLES/prometheus.yaml"
 kubectl apply -f "$ISTIO_SAMPLES/grafana.yaml"
 kubectl apply -f "$ISTIO_SAMPLES/kiali.yaml"
@@ -101,18 +109,19 @@ done
 
 
 # 6.3 Install Chaos Mesh.
-# Note: charts.chaos-mesh.org is blocked on some networks, downloading directly from GitHub source
+# Note: charts.chaos-mesh.org is blocked on some networks, downloading directly from GitHub source.
+# Always download to SCRIPTS_DIR so CWD changes don't break relative paths.
 echo "⬇️ Downloading Chaos Mesh helm chart from GitHub..."
-curl -sL https://github.com/chaos-mesh/chaos-mesh/archive/refs/tags/v2.6.2.zip -o chaos-mesh-2.6.2.zip
-unzip -q -o chaos-mesh-2.6.2.zip
+curl -sL https://github.com/chaos-mesh/chaos-mesh/archive/refs/tags/v2.6.2.zip -o "$SCRIPTS_DIR/chaos-mesh-2.6.2.zip"
+unzip -q -o "$SCRIPTS_DIR/chaos-mesh-2.6.2.zip" -d "$SCRIPTS_DIR"
 
-# 2. Install Chaos Mesh into its own namespace via local chart
-helm install chaos-mesh ./chaos-mesh-2.6.2/helm/chaos-mesh -n chaos-mesh --create-namespace \
+# Install Chaos Mesh into its own namespace via local chart (absolute path)
+helm install chaos-mesh "$SCRIPTS_DIR/chaos-mesh-2.6.2/helm/chaos-mesh" -n chaos-mesh --create-namespace \
   --set chaosDaemon.runtime=containerd \
   --set chaosDaemon.socketPath=/run/containerd/containerd.sock \
   --set chaosDaemon.privileged=true
 
-# 3. Wait for Chaos Mesh pods to be ready (latency rules applied AFTER app deployment)
+# Wait for Chaos Mesh pods to be ready (latency rules applied AFTER app deployment)
 echo "⏳ Waiting for Chaos Mesh pods to be ready..."
 kubectl wait --for=condition=ready pod -l app.kubernetes.io/instance=chaos-mesh -n chaos-mesh --timeout=120s
 echo "✅ Chaos Mesh installed. Latency rules will be applied after app pods are labeled."
@@ -250,4 +259,15 @@ else
     exit 1
 fi
 
-echo "✅ OCAS Setup Complete! Total nodes: $NUM_NODES (1 Infra, 4 Workers)"
+echo ""
+echo "✅ OCAS Setup Complete!"
+echo "   Cluster:      $CLUSTER_NAME ($REGION)"
+echo "   Total nodes:  6 (1 Infra + 2 aws-us-east + 3 gcp-eu-west)"
+echo "   Istio:        ${ISTIO_VERSION}"
+echo "   App:          Google Online Boutique → namespace '$TARGET_NAMESPACE'"
+echo "   Chaos Mesh:   200ms cross-region RTT (100ms each direction)"
+echo ""
+echo "   ⚠️  NOTE: Webhook caBundle in webhook_resources.yaml has been updated with fresh certs."
+echo "   To run tests: cd /home/saurabh/Desktop/mtp1/experiments/scripts"
+echo "   Health check:  bash /home/saurabh/Desktop/mtp1/scripts/verify_ocas.sh"
+

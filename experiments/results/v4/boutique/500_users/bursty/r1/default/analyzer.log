@@ -1,0 +1,200 @@
+[ANALYZE] Strongly coupled: frontend <-> adservice (6.0002 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] ADDING custom-scheduler.io/couples-with-adservice to gke-ocas-prototype-default-pool-cd1817c3-s3q6
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.541ms
+------------------------------------------------------------
+[2026-04-10T07:01:47.306Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.306ms + 0.25×std=97.481ms = 145.676ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 48.5343 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (221.3153 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (33.5751 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (32.1337 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (18.5038 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (67.5052 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (225.2089 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (15.4753 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (18.7009 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (7.7827 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (8.1977 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (8.2981 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (11.0375 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (8.9505 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.676ms
+------------------------------------------------------------
+[2026-04-10T07:02:47.324Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.306ms + 0.25×std=97.481ms = 145.676ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 51.1379 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (233.9090 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (36.2947 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (36.1672 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (19.5811 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (71.9052 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (231.9315 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (15.9319 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (19.4076 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (8.1889 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (8.8530 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (9.0259 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (11.6396 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (10.0332 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.676ms
+------------------------------------------------------------
+[2026-04-10T07:03:47.381Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.306ms + 0.25×std=97.481ms = 145.676ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 69.3685 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (309.6246 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (48.2596 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (47.1439 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (24.1684 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (86.1368 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (338.9461 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (22.2351 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (24.5965 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (10.7544 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (11.7725 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (11.7865 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (16.2035 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (15.0225 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.676ms
+------------------------------------------------------------
+[2026-04-10T07:04:47.439Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.306ms + 0.25×std=97.481ms = 145.676ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 58.1060 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (252.4246 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (39.8070 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (38.1930 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (18.2807 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (71.4105 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (298.6947 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (18.1614 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (18.8105 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (8.4386 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (9.3055 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (9.2632 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (13.5018 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (13.5088 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.676ms
+------------------------------------------------------------
+[2026-04-10T07:05:47.496Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.306ms + 0.25×std=97.481ms = 145.676ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 52.1923 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (228.1544 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (36.6386 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (37.2912 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (17.0491 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (66.0316 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (261.0035 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (16.1088 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (17.2386 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (7.6883 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (8.5930 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (7.6632 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (11.5298 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (12.2526 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.676ms
+------------------------------------------------------------
+[2026-04-10T07:06:47.554Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.608ms + 0.25×std=97.107ms = 145.885ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 39.8272 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (173.6702 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (28.3298 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (28.1263 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (13.1544 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (50.1719 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (198.6281 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (12.3158 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (13.1614 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (5.9100 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (6.5684 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (6.1965 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (9.4246 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (9.1298 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.885ms
+------------------------------------------------------------
+[2026-04-10T07:07:47.606Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.608ms + 0.25×std=97.107ms = 145.885ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 31.0655 req/s
+[ANALYZE] Strongly coupled: frontend <-> productcatalogservice (131.2211 req/s)
+[ANALYZE] Strongly coupled: frontend <-> recommendationservice (20.9754 req/s)
+[ANALYZE] Strongly coupled: recommendationservice <-> productcatalogservice (18.9614 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> cartservice (10.4912 req/s)
+[ANALYZE] Strongly coupled: frontend <-> cartservice (38.3263 req/s)
+[ANALYZE] Strongly coupled: frontend <-> currencyservice (162.1509 req/s)
+[ANALYZE] Strongly coupled: frontend <-> shippingservice (9.7965 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> shippingservice (10.8667 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> emailservice (4.8367 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> paymentservice (5.4140 req/s)
+[ANALYZE] Strongly coupled: frontend <-> checkoutservice (5.2982 req/s)
+[ANALYZE] Strongly coupled: checkoutservice <-> currencyservice (7.8947 req/s)
+[ANALYZE] Strongly coupled: frontend <-> adservice (6.5439 req/s)
+[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6: custom-scheduler.io/couples-with-productcatalogservice, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-cartservice, custom-scheduler.io/couples-with-currencyservice, custom-scheduler.io/couples-with-shippingservice, custom-scheduler.io/couples-with-emailservice, custom-scheduler.io/couples-with-paymentservice, custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-adservice
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-recommendationservice, custom-scheduler.io/couples-with-checkoutservice
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-frontend, custom-scheduler.io/couples-with-redis-cart
+  - gke-ocas-prototype-default-pool-97463abd-pjft: custom-scheduler.io/couples-with-checkoutservice, custom-scheduler.io/couples-with-cartservice
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 14 pairs, threshold=145.885ms

@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences
+GET,/,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/catalogue,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/catalogue?page=1,RemoteDisconnected('Remote end closed connection without response'),1

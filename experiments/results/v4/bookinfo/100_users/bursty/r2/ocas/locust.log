@@ -1,0 +1,114 @@
+[2026-04-11 06:25:27,144] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-04-11 06:25:27,144] saurabh-Aspire-A715-75G/WARNING/locust.main: --run-time, --users or --spawn-rate have no impact on LoadShapes unless the shape class explicitly reads them. See: docs.locust.io/en/stable/custom-load-shape.html#use-common-options
+[2026-04-11 06:25:27,144] saurabh-Aspire-A715-75G/WARNING/locust.main: The following option(s) will be ignored: --users, --spawn-rate, --run-time
+[2026-04-11 06:25:27,153] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test starting.
+[2026-04-11 06:25:27,154] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape worker starting
+[2026-04-11 06:25:27,154] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:25:27,154] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:25:27,154] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:25:28,202] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:25:42,188] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:25:42,189] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:25:56,308] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:26:27,482] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:26:27,483] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:26:27,483] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:26:28,528] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:26:42,562] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:26:42,562] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:26:56,629] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:27:27,845] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:27:27,845] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:27:27,845] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:27:28,906] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:27:42,944] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:27:42,944] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:27:57,016] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:28:27,220] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:28:27,220] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:28:27,221] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:28:28,246] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:28:42,327] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:28:42,328] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:28:56,394] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:29:27,562] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:29:27,563] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:29:27,563] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:29:28,596] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:29:42,709] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:29:42,712] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:29:56,783] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:30:28,085] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:30:28,085] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:30:28,085] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:30:29,149] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:30:42,226] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:30:42,229] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:30:56,320] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:31:27,491] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:31:27,491] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:31:27,492] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:31:28,523] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:31:42,618] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:31:42,619] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:31:56,696] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:32:27,975] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:32:27,975] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:32:27,976] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:32:29,003] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:32:43,090] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:32:43,091] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:32:57,154] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:33:27,379] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:33:27,380] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:33:27,380] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:33:28,413] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:33:42,458] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:33:42,459] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:33:56,584] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:34:27,785] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:34:27,786] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:34:27,787] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:34:28,819] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:34:42,869] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:34:42,869] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:34:56,967] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:35:27,154] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:35:27,154] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:35:27,155] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:35:28,192] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:35:42,288] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:35:42,288] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:35:56,405] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:36:27,657] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:36:27,657] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:36:27,658] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:36:28,679] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:36:42,776] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:36:42,778] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:36:56,859] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:37:28,159] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:37:28,159] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:37:28,160] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:37:29,198] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:37:42,324] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:37:42,325] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:37:56,404] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:38:27,656] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:38:27,657] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:38:27,657] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:38:28,693] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:38:42,739] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:38:42,740] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:38:56,864] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:39:28,125] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-04-11 06:39:28,126] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-11 06:39:28,128] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-04-11 06:39:29,183] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 400} (400 total users)
+[2026-04-11 06:39:42,211] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-04-11 06:39:42,212] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-04-11 06:39:56,307] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoBurstyUser": 100} (100 total users)
+[2026-04-11 06:40:27,523] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test stopping
+[2026-04-11 06:40:27,589] saurabh-Aspire-A715-75G/INFO/locust.main: --run-time limit reached, shutting down
+[2026-04-11 06:40:27,589] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-04-11 06:40:27,589] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 1)

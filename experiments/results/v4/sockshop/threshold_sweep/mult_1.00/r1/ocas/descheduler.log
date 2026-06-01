@@ -1,0 +1,200 @@
+------------------------------------------------------------
+[2026-04-12T11:50:34.231Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=112.074ms  threshold base=mean+std=210.325ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T11:52:34.331Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 5
+[DESCHEDULE] Cluster latency: mean=112.074ms  threshold base=mean+std=210.325ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=4
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: violated=0 satisfied=1
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T11:54:34.431Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.987ms  threshold base=mean+std=218.764ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T11:56:34.531Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.987ms  threshold base=mean+std=218.764ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T11:58:34.627Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.772ms  threshold base=mean+std=218.797ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T12:00:34.641Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.772ms  threshold base=mean+std=218.797ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T12:02:34.740Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.772ms  threshold base=mean+std=218.797ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19
+------------------------------------------------------------
+[2026-04-12T12:04:34.835Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.502ms  threshold base=mean+std=218.664ms
+[DESCHEDULE] Evaluating 19 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  carts-db-5f5684595b-gktlg: violated=0 satisfied=1
+[DESCHEDULE] KEEP  carts-fcbcc469d-gsqzl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  catalogue-6fcd479f95-nk4lq: violated=0 satisfied=1
+[DESCHEDULE] KEEP  catalogue-db-845f989d67-dgf4b: not in any coupling pair
+[DESCHEDULE] KEEP  front-end-859dff76c6-qgz94: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ocas-topology-probe-7bxqw: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-8gpkd: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-9l2dk: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-qcwpz: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-x45d7: not in any coupling pair
+[DESCHEDULE] KEEP  orders-776d67c79d-d6z6k: violated=0 satisfied=1
+[DESCHEDULE] KEEP  orders-db-566fffd9b-l9jpb: not in any coupling pair
+[DESCHEDULE] KEEP  payment-7f895564f5-65bll: not in any coupling pair
+[DESCHEDULE] KEEP  queue-master-7564fb9b4c-9zpnn: not in any coupling pair
+[DESCHEDULE] KEEP  rabbitmq-569db75d66-82jd5: not in any coupling pair
+[DESCHEDULE] KEEP  session-db-6fd668d566-x7mhg: not in any coupling pair
+[DESCHEDULE] KEEP  shipping-648b5c8d99-7lftz: not in any coupling pair
+[DESCHEDULE] KEEP  user-db-66c5dcfddb-xm7j9: not in any coupling pair
+[DESCHEDULE] KEEP  user-f46c7bd84-bttff: not in any coupling pair
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 19

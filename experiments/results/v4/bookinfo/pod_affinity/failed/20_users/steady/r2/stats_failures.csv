@@ -1,0 +1,19 @@
+Method,Name,Error,Occurrences
+GET,/productpage?u=test,"OSError(113, 'No route to host')",5
+GET,/productpage,"ConnectionRefusedError(111, 'Connection refused')",668
+GET,/api/v1/products/0/reviews,"OSError(113, 'No route to host')",7
+GET,/productpage?u=normal,"OSError(113, 'No route to host')",5
+GET,/health,"OSError(113, 'No route to host')",10
+GET,/api/v1/products/0/reviews,"OSError(101, 'Network is unreachable')",308
+GET,/api/v1/products/0/ratings,"ConnectionRefusedError(111, 'Connection refused')",135
+GET,/health,"OSError(101, 'Network is unreachable')",311
+GET,/api/v1/products/0/ratings,"OSError(101, 'Network is unreachable')",315
+GET,/api/v1/products/0/ratings,"OSError(113, 'No route to host')",3
+GET,/productpage?u=test,"OSError(101, 'Network is unreachable')",293
+GET,/health,"ConnectionRefusedError(111, 'Connection refused')",136
+GET,/productpage,"OSError(101, 'Network is unreachable')",1574
+GET,/api/v1/products/0/reviews,"ConnectionRefusedError(111, 'Connection refused')",138
+GET,/productpage?u=normal,"ConnectionRefusedError(111, 'Connection refused')",265
+GET,/productpage?u=normal,"OSError(101, 'Network is unreachable')",601
+GET,/productpage?u=test,"ConnectionRefusedError(111, 'Connection refused')",136
+GET,/productpage,"OSError(113, 'No route to host')",29

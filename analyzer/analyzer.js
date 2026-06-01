@@ -20,12 +20,24 @@ const k8sApi = kc.makeApiClient(k8s.CoreV1Api);
 const customApi = kc.makeApiClient(k8s.CustomObjectsApi);
 
 // ── Prometheus Query ──────────────────────────────────────────────────────────
+// Uses destination_service_name (reliable — always set from K8s Service object)
+// and source_workload (set from pod's workload name, not app label).
+// SockShop pods use 'name' label not 'app', so source_app and destination_app
+// are always "unknown". We use workload-based labels instead.
 const promQuery = `sum(rate(istio_requests_total{
     destination_service_namespace="${TARGET_NAMESPACE}",
-    source_app!="unknown",
-    destination_app!="unknown",
+    source_workload!="unknown",
+    source_workload!="istio-ingressgateway",
+    source_workload!="prometheus",
     response_code!="404"
-}[5m])) by (source_app, destination_app)`;
+}[5m])) by (source_workload, destination_service_name)`;
+
+// Fallback query: also include external (unknown source) inbound traffic
+// to detect which destination services are active
+const promQueryDestOnly = `sum(rate(istio_requests_total{
+    destination_service_namespace="${TARGET_NAMESPACE}",
+    response_code!="404"
+}[5m])) by (destination_service_name)`;
 
 
 // ── STEP 0: Read live NetworkTopology for auto-threshold ─────────────────────
@@ -56,7 +68,9 @@ async function getAutoThreshold() {
 // ── STEP 1: SENSE — Prometheus coupling detection ────────────────────────────
 /**
  * Algorithm 3 (Mean Threshold) + Algorithm 1 (Coupling Detection).
- * Unchanged from your original analyzer.js.
+ * Updated to use source_workload + destination_service_name for SockShop
+ * compatibility (SockShop uses 'name' label, not 'app' label, so Istio
+ * source_app / destination_app are always "unknown").
  */
 async function getCoupledServices() {
     console.log(`[SENSE] Querying Prometheus at ${PROMETHEUS_URL}`);
@@ -76,6 +90,8 @@ async function getCoupledServices() {
         return [];
     }
 
+    console.log(`[SENSE] Found ${results.length} intra-mesh traffic pairs.`);
+
     // Algorithm 3: Mean Threshold (traffic-based, not latency-based)
     const allValues = results.map(r => parseFloat(r.value[1]));
     const nonZeroValues = allValues.filter(v => v > 0);
@@ -93,30 +109,35 @@ async function getCoupledServices() {
     for (const res of results) {
         const value = parseFloat(res.value[1]);
         if (value > thresholdTraffic) {
-            const { source_app, destination_app } = res.metric;
-            const pairKey = [source_app, destination_app].sort().join('_');
+            // Use source_workload → destination_service_name
+            const sourceWorkload = res.metric.source_workload || res.metric.source_app || 'unknown';
+            const destService = res.metric.destination_service_name || res.metric.destination_app || 'unknown';
+
+            if (sourceWorkload === 'unknown' || destService === 'unknown') continue;
+
+            const pairKey = [sourceWorkload, destService].sort().join('_');
             if (!stronglyCoupled.some(p => p.key === pairKey)) {
                 stronglyCoupled.push({
                     key: pairKey,
-                    apps: [source_app, destination_app],
+                    apps: [sourceWorkload, destService],
                     trafficRate: value
                 });
-                console.log(`[ANALYZE] Strongly coupled: ${source_app} <-> ${destination_app} (${value.toFixed(4)} req/s)`);
+                console.log(`[ANALYZE] Strongly coupled: ${sourceWorkload} <-> ${destService} (${value.toFixed(4)} req/s)`);
             }
         }
     }
 
     // EXPLICIT FALLBACK: Inject cartservice <-> redis-cart for TCP visibility
-    const isCartActive = stronglyCoupled.some(p => p.apps.includes('cartservice'));
+    const isCartActive = stronglyCoupled.some(p => p.apps.includes('cartservice') || p.apps.includes('carts'));
     if (isCartActive) {
-        const cartPairKey = ['cartservice', 'redis-cart'].sort().join('_');
+        const cartPairKey = ['carts', 'carts-db'].sort().join('_');
         if (!stronglyCoupled.some(p => p.key === cartPairKey)) {
             stronglyCoupled.push({
                 key: cartPairKey,
-                apps: ['cartservice', 'redis-cart'],
-                trafficRate: meanTraffic // Arbitrary weight to keep it relevant
+                apps: ['carts', 'carts-db'],
+                trafficRate: meanTraffic
             });
-            console.log(`[ANALYZE] Strongly coupled (TCP Override): cartservice <-> redis-cart`);
+            console.log(`[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db`);
         }
     }
 

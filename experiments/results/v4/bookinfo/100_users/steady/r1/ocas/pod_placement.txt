@@ -1,0 +1,13 @@
+NAME                              READY   STATUS    RESTARTS        AGE     IP             NODE                                            NOMINATED NODE   READINESS GATES
+details-v1-799464d646-lp2gk       2/2     Running   0               3m14s   10.112.0.246   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ocas-topology-probe-4d99x         1/1     Running   1 (7h59m ago)   32h     10.112.4.10    gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+ocas-topology-probe-bg6fg         1/1     Running   1 (7h59m ago)   32h     10.112.2.10    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+ocas-topology-probe-fjssp         1/1     Running   1 (7h59m ago)   32h     10.112.0.10    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ocas-topology-probe-nbt7z         1/1     Running   1 (7h59m ago)   32h     10.112.5.7     gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+ocas-topology-probe-wlv6q         1/1     Running   1 (7h59m ago)   32h     10.112.3.15    gke-ocas-prototype-default-pool-97463abd-pjft   <none>           <none>
+productpage-v1-58c5bb868d-8w6p5   2/2     Running   0               3m14s   10.112.2.24    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+ratings-v1-5bf99b4586-8szfx       2/2     Running   0               3m13s   10.112.2.25    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+reviews-v1-789d7466fb-9hj4b       2/2     Running   0               3m13s   10.112.2.26    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+reviews-v2-55584fbd54-465rg       2/2     Running   0               3m13s   10.112.2.27    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+reviews-v3-7795555f48-shbh6       2/2     Running   0               3m8s    10.112.0.247   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+test-pod                          2/2     Running   0               31h     10.112.5.10    gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>

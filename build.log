@@ -1,0 +1,277 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 583B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/python:3.11-slim
+#4 DONE 0.0s
+
+#5 [2/6] WORKDIR /app
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 76B done
+#6 DONE 0.0s
+
+#7 [3/6] RUN apt-get update && apt-get install -y curl &&     curl -LO "https://dl.k8s.io/release/$(curl -sL https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl" &&     chmod +x kubectl && mv kubectl /usr/local/bin/ &&     apt-get clean && rm -rf /var/lib/apt/lists/*
+#7 0.265 Hit:1 http://deb.debian.org/debian trixie InRelease
+#7 0.265 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#7 0.273 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#7 0.289 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9671 kB]
+#7 0.515 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [5412 B]
+#7 0.515 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [119 kB]
+#7 1.352 Fetched 9886 kB in 1s (8418 kB/s)
+#7 1.352 Reading package lists...
+#7 1.938 Reading package lists...
+#7 2.520 Building dependency tree...
+#7 2.668 Reading state information...
+#7 2.966 The following additional packages will be installed:
+#7 2.967   bash-completion krb5-locales libbrotli1 libcom-err2 libcurl4t64
+#7 2.967   libgnutls30t64 libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1
+#7 2.967   libkrb5-3 libkrb5support0 libldap-common libldap2 libnghttp2-14 libnghttp3-9
+#7 2.968   libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules
+#7 2.968   libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5 publicsuffix
+#7 2.971 Suggested packages:
+#7 2.971   gnutls-bin krb5-doc krb5-user libsasl2-modules-gssapi-mit
+#7 2.971   | libsasl2-modules-gssapi-heimdal libsasl2-modules-ldap libsasl2-modules-otp
+#7 2.971   libsasl2-modules-sql
+#7 3.233 The following NEW packages will be installed:
+#7 3.234   bash-completion curl krb5-locales libbrotli1 libcom-err2 libcurl4t64
+#7 3.234   libgnutls30t64 libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1
+#7 3.234   libkrb5-3 libkrb5support0 libldap-common libldap2 libnghttp2-14 libnghttp3-9
+#7 3.235   libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules
+#7 3.236   libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5 publicsuffix
+#7 3.374 0 upgraded, 27 newly installed, 0 to remove and 0 not upgraded.
+#7 3.374 Need to get 5703 kB of archives.
+#7 3.374 After this operation, 18.3 MB of additional disk space will be used.
+#7 3.374 Get:1 http://deb.debian.org/debian trixie/main amd64 bash-completion all 1:2.16.0-7 [319 kB]
+#7 3.406 Get:2 http://deb.debian.org/debian trixie/main amd64 krb5-locales all 1.21.3-5 [101 kB]
+#7 3.415 Get:3 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+b7 [307 kB]
+#7 3.430 Get:4 http://deb.debian.org/debian trixie/main amd64 libkrb5support0 amd64 1.21.3-5 [33.0 kB]
+#7 3.433 Get:5 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b10 [25.0 kB]
+#7 3.434 Get:6 http://deb.debian.org/debian trixie/main amd64 libk5crypto3 amd64 1.21.3-5 [81.5 kB]
+#7 3.436 Get:7 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+#7 3.443 Get:8 http://deb.debian.org/debian trixie/main amd64 libkrb5-3 amd64 1.21.3-5 [326 kB]
+#7 3.454 Get:9 http://deb.debian.org/debian trixie/main amd64 libgssapi-krb5-2 amd64 1.21.3-5 [138 kB]
+#7 3.460 Get:10 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+#7 3.474 Get:11 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+#7 3.484 Get:12 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+#7 3.486 Get:13 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+#7 3.492 Get:14 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+#7 3.498 Get:15 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1 [76.0 kB]
+#7 3.501 Get:16 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+#7 3.507 Get:17 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+#7 3.509 Get:18 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+#7 3.521 Get:19 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2 [49.9 kB]
+#7 3.529 Get:20 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u2 [1468 kB]
+#7 3.599 Get:21 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+#7 3.601 Get:22 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1 [245 kB]
+#7 3.609 Get:23 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u2 [391 kB]
+#7 3.621 Get:24 http://deb.debian.org/debian trixie/main amd64 curl amd64 8.14.1-2+deb13u2 [270 kB]
+#7 3.631 Get:25 http://deb.debian.org/debian trixie/main amd64 libldap-common all 2.6.10+dfsg-1 [35.1 kB]
+#7 3.632 Get:26 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules amd64 2.1.28+dfsg1-9 [66.7 kB]
+#7 3.635 Get:27 http://deb.debian.org/debian trixie/main amd64 publicsuffix all 20250328.1952-0.1 [296 kB]
+#7 3.793 debconf: unable to initialize frontend: Dialog
+#7 3.793 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 3.793 debconf: falling back to frontend: Readline
+#7 3.794 debconf: unable to initialize frontend: Readline
+#7 3.794 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 27.)
+#7 3.794 debconf: falling back to frontend: Teletype
+#7 3.798 debconf: unable to initialize frontend: Teletype
+#7 3.798 debconf: (This frontend requires a controlling tty.)
+#7 3.798 debconf: falling back to frontend: Noninteractive
+#7 4.491 Fetched 5703 kB in 0s (15.0 MB/s)
+#7 4.539 Selecting previously unselected package bash-completion.
+#7 4.539 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5645 files and directories currently installed.)
+#7 4.563 Preparing to unpack .../00-bash-completion_1%3a2.16.0-7_all.deb ...
+#7 4.567 Unpacking bash-completion (1:2.16.0-7) ...
+#7 4.702 Selecting previously unselected package krb5-locales.
+#7 4.703 Preparing to unpack .../01-krb5-locales_1.21.3-5_all.deb ...
+#7 4.708 Unpacking krb5-locales (1.21.3-5) ...
+#7 4.747 Selecting previously unselected package libbrotli1:amd64.
+#7 4.748 Preparing to unpack .../02-libbrotli1_1.1.0-2+b7_amd64.deb ...
+#7 4.757 Unpacking libbrotli1:amd64 (1.1.0-2+b7) ...
+#7 4.810 Selecting previously unselected package libkrb5support0:amd64.
+#7 4.811 Preparing to unpack .../03-libkrb5support0_1.21.3-5_amd64.deb ...
+#7 4.816 Unpacking libkrb5support0:amd64 (1.21.3-5) ...
+#7 4.854 Selecting previously unselected package libcom-err2:amd64.
+#7 4.855 Preparing to unpack .../04-libcom-err2_1.47.2-3+b10_amd64.deb ...
+#7 4.859 Unpacking libcom-err2:amd64 (1.47.2-3+b10) ...
+#7 4.899 Selecting previously unselected package libk5crypto3:amd64.
+#7 4.900 Preparing to unpack .../05-libk5crypto3_1.21.3-5_amd64.deb ...
+#7 4.905 Unpacking libk5crypto3:amd64 (1.21.3-5) ...
+#7 4.957 Selecting previously unselected package libkeyutils1:amd64.
+#7 4.957 Preparing to unpack .../06-libkeyutils1_1.6.3-6_amd64.deb ...
+#7 4.961 Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+#7 4.995 Selecting previously unselected package libkrb5-3:amd64.
+#7 4.995 Preparing to unpack .../07-libkrb5-3_1.21.3-5_amd64.deb ...
+#7 4.999 Unpacking libkrb5-3:amd64 (1.21.3-5) ...
+#7 5.054 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#7 5.055 Preparing to unpack .../08-libgssapi-krb5-2_1.21.3-5_amd64.deb ...
+#7 5.059 Unpacking libgssapi-krb5-2:amd64 (1.21.3-5) ...
+#7 5.100 Selecting previously unselected package libunistring5:amd64.
+#7 5.101 Preparing to unpack .../09-libunistring5_1.3-2_amd64.deb ...
+#7 5.105 Unpacking libunistring5:amd64 (1.3-2) ...
+#7 5.169 Selecting previously unselected package libidn2-0:amd64.
+#7 5.170 Preparing to unpack .../10-libidn2-0_2.3.8-2_amd64.deb ...
+#7 5.174 Unpacking libidn2-0:amd64 (2.3.8-2) ...
+#7 5.212 Selecting previously unselected package libsasl2-modules-db:amd64.
+#7 5.213 Preparing to unpack .../11-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+#7 5.217 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#7 5.253 Selecting previously unselected package libsasl2-2:amd64.
+#7 5.254 Preparing to unpack .../12-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+#7 5.258 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#7 5.296 Selecting previously unselected package libldap2:amd64.
+#7 5.297 Preparing to unpack .../13-libldap2_2.6.10+dfsg-1_amd64.deb ...
+#7 5.301 Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+#7 5.344 Selecting previously unselected package libnghttp2-14:amd64.
+#7 5.345 Preparing to unpack .../14-libnghttp2-14_1.64.0-1.1_amd64.deb ...
+#7 5.350 Unpacking libnghttp2-14:amd64 (1.64.0-1.1) ...
+#7 5.387 Selecting previously unselected package libnghttp3-9:amd64.
+#7 5.388 Preparing to unpack .../15-libnghttp3-9_1.8.0-1_amd64.deb ...
+#7 5.392 Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+#7 5.429 Selecting previously unselected package libpsl5t64:amd64.
+#7 5.430 Preparing to unpack .../16-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+#7 5.435 Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#7 5.471 Selecting previously unselected package libp11-kit0:amd64.
+#7 5.472 Preparing to unpack .../17-libp11-kit0_0.25.5-3_amd64.deb ...
+#7 5.476 Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+#7 5.529 Selecting previously unselected package libtasn1-6:amd64.
+#7 5.530 Preparing to unpack .../18-libtasn1-6_4.20.0-2_amd64.deb ...
+#7 5.534 Unpacking libtasn1-6:amd64 (4.20.0-2) ...
+#7 5.576 Selecting previously unselected package libgnutls30t64:amd64.
+#7 5.577 Preparing to unpack .../19-libgnutls30t64_3.8.9-3+deb13u2_amd64.deb ...
+#7 5.581 Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u2) ...
+#7 5.661 Selecting previously unselected package librtmp1:amd64.
+#7 5.662 Preparing to unpack .../20-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+#7 5.667 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#7 5.706 Selecting previously unselected package libssh2-1t64:amd64.
+#7 5.706 Preparing to unpack .../21-libssh2-1t64_1.11.1-1_amd64.deb ...
+#7 5.711 Unpacking libssh2-1t64:amd64 (1.11.1-1) ...
+#7 5.756 Selecting previously unselected package libcurl4t64:amd64.
+#7 5.757 Preparing to unpack .../22-libcurl4t64_8.14.1-2+deb13u2_amd64.deb ...
+#7 5.761 Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u2) ...
+#7 5.803 Selecting previously unselected package curl.
+#7 5.804 Preparing to unpack .../23-curl_8.14.1-2+deb13u2_amd64.deb ...
+#7 5.808 Unpacking curl (8.14.1-2+deb13u2) ...
+#7 5.851 Selecting previously unselected package libldap-common.
+#7 5.853 Preparing to unpack .../24-libldap-common_2.6.10+dfsg-1_all.deb ...
+#7 5.857 Unpacking libldap-common (2.6.10+dfsg-1) ...
+#7 5.895 Selecting previously unselected package libsasl2-modules:amd64.
+#7 5.896 Preparing to unpack .../25-libsasl2-modules_2.1.28+dfsg1-9_amd64.deb ...
+#7 5.905 Unpacking libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+#7 5.942 Selecting previously unselected package publicsuffix.
+#7 5.943 Preparing to unpack .../26-publicsuffix_20250328.1952-0.1_all.deb ...
+#7 5.947 Unpacking publicsuffix (20250328.1952-0.1) ...
+#7 5.995 Setting up libkeyutils1:amd64 (1.6.3-6) ...
+#7 6.008 Setting up libbrotli1:amd64 (1.1.0-2+b7) ...
+#7 6.020 Setting up libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+#7 6.036 Setting up libnghttp2-14:amd64 (1.64.0-1.1) ...
+#7 6.049 Setting up krb5-locales (1.21.3-5) ...
+#7 6.061 Setting up libcom-err2:amd64 (1.47.2-3+b10) ...
+#7 6.073 Setting up libldap-common (2.6.10+dfsg-1) ...
+#7 6.090 Setting up libkrb5support0:amd64 (1.21.3-5) ...
+#7 6.102 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#7 6.114 Setting up bash-completion (1:2.16.0-7) ...
+#7 6.140 Setting up libp11-kit0:amd64 (0.25.5-3) ...
+#7 6.152 Setting up libunistring5:amd64 (1.3-2) ...
+#7 6.166 Setting up libk5crypto3:amd64 (1.21.3-5) ...
+#7 6.178 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#7 6.195 Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+#7 6.208 Setting up libtasn1-6:amd64 (4.20.0-2) ...
+#7 6.222 Setting up libkrb5-3:amd64 (1.21.3-5) ...
+#7 6.236 Setting up libssh2-1t64:amd64 (1.11.1-1) ...
+#7 6.249 Setting up publicsuffix (20250328.1952-0.1) ...
+#7 6.263 Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+#7 6.276 Setting up libidn2-0:amd64 (2.3.8-2) ...
+#7 6.290 Setting up libgssapi-krb5-2:amd64 (1.21.3-5) ...
+#7 6.305 Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u2) ...
+#7 6.318 Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#7 6.331 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#7 6.345 Setting up libcurl4t64:amd64 (8.14.1-2+deb13u2) ...
+#7 6.359 Setting up curl (8.14.1-2+deb13u2) ...
+#7 6.373 Processing triggers for libc-bin (2.41-12+deb13u2) ...
+#7 141.0   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+#7 141.0                                  Dload  Upload   Total   Spent    Left  Speed
+#7 141.0   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:16 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:17 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:18 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:19 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:20 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:21 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:22 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:23 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:24 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:25 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:26 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:27 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:28 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:29 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:30 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:31 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:32 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:33 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:34 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:35 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:36 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:37 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:38 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:39 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:40 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:41 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:42 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:43 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:44 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:45 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:46 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:47 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:48 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:49 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:50 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:51 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:52 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:53 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:54 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:55 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:56 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:57 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:58 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:59 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:00 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:16 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:17 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:18 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:19 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:20 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:21 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:22 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:23 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:24 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:25 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:26 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:27 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:28 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:29 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:30 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:31 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:32 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:33 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:34 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:35 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:36 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:37 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:38 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:39 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:40 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:41 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:42 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:43 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:44 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:45 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:46 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:47 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:48 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:49 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:50 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:51 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:52 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:53 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:54 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:55 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:56 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:57 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:58 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:01:59 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:00 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:16 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:17 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:18 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:19 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:20 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:21 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:22 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:23 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:24 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:25 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:26 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:27 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:28 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:29 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:30 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:31 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:32 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:33 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:34 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:35 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:36 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:37 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:38 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:39 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:40 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:41 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:42 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:43 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:44 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:45 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:46 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:47 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:48 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:49 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:50 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:51 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:52 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:53 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:54 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:55 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:56 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:57 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:58 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:02:59 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:00 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:16 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:17 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:18 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:19 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:20 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:21 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:22 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:23 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:24 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:25 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:26 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:27 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:28 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:29 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:30 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:31 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:32 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:33 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:34 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:35 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:36 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:37 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:38 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:39 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:40 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:41 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:42 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:43 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:44 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:45 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:46 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:47 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:48 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:49 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:50 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:51 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:52 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:53 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:54 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:55 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:56 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:57 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:58 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:03:59 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:00 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:15 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:16 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:17 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:18 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:04:18 --:--:--     0 11 55.8M   11 6301k    0     0  24840      0  0:39:19  0:04:19  0:35:00 1974k 18 55.8M   18 10.4M    0     0  41820      0  0:23:21  0:04:20  0:19:01 2542k 28 55.8M   28 15.6M    0     0  62753      0  0:15:33  0:04:21  0:11:12 3830k 41 55.8M   41 23.3M    0     0  93322      0  0:10:27  0:04:22  0:06:05 5719k 47 55.8M   47 26.7M    0     0   103k      0  0:09:11  0:04:23  0:04:48 5495k 53 55.8M   53 29.6M    0     0   114k      0  0:08:18  0:04:24  0:03:54 4821k 61 55.8M   61 34.2M    0     0   132k      0  0:07:13  0:04:25  0:02:48 4888k 74 55.8M   74 41.7M    0     0   160k      0  0:05:57  0:04:26  0:01:31 5341k 91 55.8M   91 51.3M    0     0   196k      0  0:04:51  0:04:27  0:00:24 5717k100 55.8M  100 55.8M    0     0   213k      0  0:04:28  0:04:28 --:--:-- 6362k
+#7 DONE 409.5s
+
+#8 [4/6] COPY requirements.txt .
+#8 DONE 0.0s
+
+#9 [5/6] RUN pip install --no-cache-dir -r requirements.txt
+#9 2.401 Collecting kubernetes>=28.1.0 (from -r requirements.txt (line 1))
+#9 2.525   Downloading kubernetes-35.0.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#9 2.591 Collecting certifi>=14.05.14 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.600   Downloading certifi-2026.2.25-py3-none-any.whl.metadata (2.5 kB)
+#9 2.625 Collecting six>=1.9.0 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.634   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#9 2.663 Collecting python-dateutil>=2.5.3 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.675   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#9 2.763 Collecting pyyaml>=5.4.1 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.772   Downloading pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+#9 2.823 Collecting websocket-client!=0.40.0,!=0.41.*,!=0.42.*,>=0.32.0 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.830   Downloading websocket_client-1.9.0-py3-none-any.whl.metadata (8.3 kB)
+#9 2.871 Collecting requests (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.922   Downloading requests-2.33.1-py3-none-any.whl.metadata (4.8 kB)
+#9 2.947 Collecting requests-oauthlib (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 2.954   Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl.metadata (11 kB)
+#9 3.012 Collecting urllib3!=2.6.0,>=1.24.2 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 3.019   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+#9 3.036 Collecting durationpy>=0.7 (from kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 3.044   Downloading durationpy-0.10-py3-none-any.whl.metadata (340 bytes)
+#9 3.212 Collecting charset_normalizer<4,>=2 (from requests->kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 3.224   Downloading charset_normalizer-3.4.7-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+#9 3.235      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.9/40.9 kB 9.3 MB/s eta 0:00:00
+#9 3.287 Collecting idna<4,>=2.5 (from requests->kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 3.299   Downloading idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+#9 3.375 Collecting oauthlib>=3.0.0 (from requests-oauthlib->kubernetes>=28.1.0->-r requirements.txt (line 1))
+#9 3.383   Downloading oauthlib-3.3.1-py3-none-any.whl.metadata (7.9 kB)
+#9 3.434 Downloading kubernetes-35.0.0-py2.py3-none-any.whl (2.0 MB)
+#9 3.483    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 43.4 MB/s eta 0:00:00
+#9 3.490 Downloading certifi-2026.2.25-py3-none-any.whl (153 kB)
+#9 3.494    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 153.7/153.7 kB 67.2 MB/s eta 0:00:00
+#9 3.501 Downloading durationpy-0.10-py3-none-any.whl (3.9 kB)
+#9 3.511 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#9 3.515    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 229.9/229.9 kB 96.7 MB/s eta 0:00:00
+#9 3.523 Downloading pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (806 kB)
+#9 3.537    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 806.6/806.6 kB 65.8 MB/s eta 0:00:00
+#9 3.546 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#9 3.555 Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+#9 3.559    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 131.6/131.6 kB 84.0 MB/s eta 0:00:00
+#9 3.567 Downloading websocket_client-1.9.0-py3-none-any.whl (82 kB)
+#9 3.570    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 82.6/82.6 kB 46.0 MB/s eta 0:00:00
+#9 3.577 Downloading requests-2.33.1-py3-none-any.whl (64 kB)
+#9 3.579    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.9/64.9 kB 231.3 MB/s eta 0:00:00
+#9 3.586 Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+#9 3.594 Downloading charset_normalizer-3.4.7-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (214 kB)
+#9 3.598    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 214.1/214.1 kB 82.8 MB/s eta 0:00:00
+#9 3.606 Downloading idna-3.11-py3-none-any.whl (71 kB)
+#9 3.646    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.0/71.0 kB 1.6 MB/s eta 0:00:00
+#9 3.654 Downloading oauthlib-3.3.1-py3-none-any.whl (160 kB)
+#9 3.658    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 160.1/160.1 kB 86.3 MB/s eta 0:00:00
+#9 3.800 Installing collected packages: durationpy, websocket-client, urllib3, six, pyyaml, oauthlib, idna, charset_normalizer, certifi, requests, python-dateutil, requests-oauthlib, kubernetes
+#9 5.701 Successfully installed certifi-2026.2.25 charset_normalizer-3.4.7 durationpy-0.10 idna-3.11 kubernetes-35.0.0 oauthlib-3.3.1 python-dateutil-2.9.0.post0 pyyaml-6.0.3 requests-2.33.1 requests-oauthlib-2.0.0 six-1.17.0 urllib3-2.6.3 websocket-client-1.9.0
+#9 5.701 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#9 5.857 
+#9 5.857 [notice] A new release of pip is available: 24.0 -> 26.0.1
+#9 5.857 [notice] To update, run: pip install --upgrade pip
+#9 DONE 6.1s
+
+#10 [6/6] COPY topology_updater.py .
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.5s done
+#11 writing image sha256:3c3c43f65ab3a1905461ee114fa2cd5f0a50258efe22b954dccb94f6f01db978 done
+#11 naming to docker.io/saurabhbalke/topology-updater:v2 done
+#11 DONE 0.5s

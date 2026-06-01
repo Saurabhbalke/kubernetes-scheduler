@@ -1,0 +1,22 @@
+Method,Name,Error,Occurrences
+GET,/catalogue/{id},"ConnectionRefusedError(111, 'Connection refused')",287
+GET,/orders,"ConnectionResetError(104, 'Connection reset by peer')",94
+POST,/cart [POST],"ConnectionRefusedError(111, 'Connection refused')",293
+GET,/,RemoteDisconnected('Remote end closed connection without response'),1366
+GET,/,"ConnectionRefusedError(111, 'Connection refused')",706
+POST,/cart [POST],"ConnectionResetError(104, 'Connection reset by peer')",189
+GET,/catalogue?page=1,"ConnectionRefusedError(111, 'Connection refused')",428
+GET,/catalogue,"ConnectionResetError(104, 'Connection reset by peer')",451
+POST,/cart [POST],RemoteDisconnected('Remote end closed connection without response'),629
+GET,/,"ConnectionResetError(104, 'Connection reset by peer')",449
+GET,/catalogue/{id},RemoteDisconnected('Remote end closed connection without response'),522
+GET,/orders,RemoteDisconnected('Remote end closed connection without response'),258
+GET,/cart,"ConnectionRefusedError(111, 'Connection refused')",436
+GET,/catalogue,RemoteDisconnected('Remote end closed connection without response'),1374
+GET,/catalogue/{id},"ConnectionResetError(104, 'Connection reset by peer')",168
+GET,/catalogue?page=1,"ConnectionResetError(104, 'Connection reset by peer')",253
+GET,/cart,RemoteDisconnected('Remote end closed connection without response'),842
+GET,/orders,"ConnectionRefusedError(111, 'Connection refused')",148
+GET,/catalogue?page=1,RemoteDisconnected('Remote end closed connection without response'),876
+GET,/cart,"ConnectionResetError(104, 'Connection reset by peer')",254
+GET,/catalogue,"ConnectionRefusedError(111, 'Connection refused')",693

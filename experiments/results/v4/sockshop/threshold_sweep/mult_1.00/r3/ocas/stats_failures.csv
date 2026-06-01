@@ -1,0 +1,8 @@
+Method,Name,Error,Occurrences
+GET,/orders,HTTPError('503 Server Error: Service Unavailable for url: /orders'),7
+GET,/catalogue?page=1,HTTPError('503 Server Error: Service Unavailable for url: /catalogue?page=1'),46
+GET,/,HTTPError('503 Server Error: Service Unavailable for url: /'),59
+GET,/catalogue/{id},HTTPError('503 Server Error: Service Unavailable for url: /catalogue/{id}'),26
+GET,/catalogue,HTTPError('503 Server Error: Service Unavailable for url: /catalogue'),85
+GET,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),45
+POST,/cart [POST],HTTPError('503 Server Error: Service Unavailable for url: /cart [POST]'),26

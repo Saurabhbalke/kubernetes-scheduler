@@ -1,0 +1,147 @@
+[WEBHOOK] Server listening on :8443
+[WEBHOOK] Target namespace: application
+[WEBHOOK] CRD cache TTL: 90000ms
+[WEBHOOK] Starting CRD cache warm-up (polling every 10s, max 5min)...
+[WEBHOOK] CRD warm-up poll (0s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (10s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (20s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (30s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (40s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (50s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (60s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (70s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (80s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (90s): not ready yet — HTTP request failed
+[WEBHOOK] /mutate — Pod: front-end-5d55ccc888-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] /mutate — Pod: catalogue-74f9654d44-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] /mutate — Pod: carts-7df8f48b77-, NS: application
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] /mutate — Pod: carts-db-79899546f7-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] /mutate — Pod: catalogue-db-5494c59bcc-, NS: application
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod front-end-5d55ccc888-
+[WEBHOOK] /mutate — Pod: orders-5897d4b7c5-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod catalogue-74f9654d44-
+[WEBHOOK] /mutate — Pod: orders-db-b4865b748-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD warm-up poll (100s): not ready yet — HTTP request failed
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod carts-7df8f48b77-
+[WEBHOOK] /mutate — Pod: payment-656c5bcd7d-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod carts-db-79899546f7-
+[WEBHOOK] /mutate — Pod: queue-master-764c98965c-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod catalogue-db-5494c59bcc-
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] /mutate — Pod: rabbitmq-5b856454c5-, NS: application
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod orders-5897d4b7c5-
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] /mutate — Pod: session-db-55bbc58f68-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod orders-db-b4865b748-
+[WEBHOOK] /mutate — Pod: shipping-5cb98cc6b8-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod payment-656c5bcd7d-
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] /mutate — Pod: user-794dc5456d-, NS: application
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod queue-master-764c98965c-
+[WEBHOOK] /mutate — Pod: user-db-744bb5744c-, NS: application
+[WEBHOOK] CRD cache refresh attempt 1/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 2000ms...
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod rabbitmq-5b856454c5-
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] Retrying in 4000ms...
+[WEBHOOK] CRD cache refresh attempt 2/3 failed: HTTP request failed
+[WEBHOOK] CRD warm-up poll (110s): not ready yet — HTTP request failed
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod session-db-55bbc58f68-
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod shipping-5cb98cc6b8-
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod user-794dc5456d-
+[WEBHOOK] CRD cache refresh attempt 3/3 failed: HTTP request failed
+[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.
+[WEBHOOK] Strategy: COUPLING-LABEL-ONLY for pod user-db-744bb5744c-
+[WEBHOOK] CRD warm-up poll (120s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (130s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (140s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (150s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (160s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (170s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (180s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (190s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (200s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (210s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (220s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (231s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (241s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (251s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (261s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (271s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (281s): not ready yet — HTTP request failed
+[WEBHOOK] CRD warm-up poll (291s): not ready yet — HTTP request failed
+[WEBHOOK] ⚠️ CRD warm-up timed out after 5min. Will use fallback strategies until CRDs appear.

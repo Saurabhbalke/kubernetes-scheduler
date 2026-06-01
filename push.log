@@ -1,0 +1,24 @@
+The push refers to repository [docker.io/saurabhbalke/topology-updater]
+5c413de7aa9a: Preparing
+d2c3f0060489: Preparing
+e85e830fa5c6: Preparing
+8e640d90a012: Preparing
+1a73cf23173c: Preparing
+8347a0657a00: Preparing
+34b037810a00: Preparing
+188695d9eb1d: Preparing
+188c9b34dfbe: Preparing
+34b037810a00: Waiting
+188c9b34dfbe: Waiting
+188695d9eb1d: Waiting
+8347a0657a00: Waiting
+5c413de7aa9a: Pushed
+e85e830fa5c6: Pushed
+1a73cf23173c: Pushed
+8347a0657a00: Mounted from library/python
+188695d9eb1d: Mounted from library/python
+34b037810a00: Mounted from library/python
+188c9b34dfbe: Mounted from library/python
+d2c3f0060489: Pushed
+8e640d90a012: Pushed
+v2: digest: sha256:84e98fec639cfb922c2f57fb6b297928817a81a9c2b7d0ba921f3026a4fdf937 size: 2203

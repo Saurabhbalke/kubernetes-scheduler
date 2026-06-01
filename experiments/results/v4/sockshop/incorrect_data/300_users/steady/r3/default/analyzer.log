@@ -1,0 +1,200 @@
+------------------------------------------------------------
+[2026-04-11T23:13:27.761Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.474ms + 1.5×std=97.321ms = 267.455ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.455ms
+------------------------------------------------------------
+[2026-04-11T23:14:27.808Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.474ms + 1.5×std=97.321ms = 267.455ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.455ms
+------------------------------------------------------------
+[2026-04-11T23:15:27.867Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.062ms + 1.5×std=97.766ms = 267.711ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.711ms
+------------------------------------------------------------
+[2026-04-11T23:16:27.914Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.062ms + 1.5×std=97.766ms = 267.711ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.711ms
+------------------------------------------------------------
+[2026-04-11T23:17:27.968Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.062ms + 1.5×std=97.766ms = 267.711ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.711ms
+------------------------------------------------------------
+[2026-04-11T23:18:28.028Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.062ms + 1.5×std=97.766ms = 267.711ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.711ms
+------------------------------------------------------------
+[2026-04-11T23:19:28.089Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.062ms + 1.5×std=97.766ms = 267.711ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.711ms
+------------------------------------------------------------
+[2026-04-11T23:20:28.148Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.062ms + 1.5×std=97.766ms = 267.711ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.711ms
+------------------------------------------------------------
+[2026-04-11T23:21:28.197Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.912ms + 1.5×std=97.943ms = 267.827ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.827ms
+------------------------------------------------------------
+[2026-04-11T23:22:28.258Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.912ms + 1.5×std=97.943ms = 267.827ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.827ms
+------------------------------------------------------------
+[2026-04-11T23:23:28.317Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.912ms + 1.5×std=97.943ms = 267.827ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.827ms
+------------------------------------------------------------
+[2026-04-11T23:24:28.367Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.912ms + 1.5×std=97.943ms = 267.827ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.827ms
+------------------------------------------------------------
+[2026-04-11T23:25:28.402Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.912ms + 1.5×std=97.943ms = 267.827ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.827ms
+------------------------------------------------------------
+[2026-04-11T23:26:28.462Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.403ms + 1.5×std=96.109ms = 266.567ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=266.567ms
+------------------------------------------------------------
+[2026-04-11T23:27:28.522Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.403ms + 1.5×std=96.109ms = 266.567ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=266.567ms
+------------------------------------------------------------
+[2026-04-11T23:28:28.582Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.403ms + 1.5×std=96.109ms = 266.567ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=266.567ms
+------------------------------------------------------------
+[2026-04-11T23:29:28.642Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.403ms + 1.5×std=96.109ms = 266.567ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=266.567ms
+------------------------------------------------------------
+[2026-04-11T23:30:28.702Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.403ms + 1.5×std=96.109ms = 266.567ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=266.567ms
+------------------------------------------------------------
+[2026-04-11T23:31:28.762Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.403ms + 1.5×std=96.109ms = 266.567ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=266.567ms
+------------------------------------------------------------
+[2026-04-11T23:32:28.804Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.853ms + 1.5×std=97.970ms = 267.808ms (multiplier=1.5)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] No service-to-service traffic data found.
+[ANALYZE] Desired node label state:
+  - (No nodes to label)
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 0 pairs, threshold=267.808ms

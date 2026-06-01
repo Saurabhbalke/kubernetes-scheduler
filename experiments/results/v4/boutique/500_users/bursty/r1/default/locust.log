@@ -1,0 +1,1822 @@
+[2026-04-10 12:28:25,225] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-04-10 12:28:25,225] saurabh-Aspire-A715-75G/WARNING/locust.main: --run-time, --users or --spawn-rate have no impact on LoadShapes unless the shape class explicitly reads them. See: docs.locust.io/en/stable/custom-load-shape.html#use-common-options
+[2026-04-10 12:28:25,225] saurabh-Aspire-A715-75G/WARNING/locust.main: The following option(s) will be ignored: --users, --spawn-rate, --run-time
+[2026-04-10 12:28:25,226] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test starting.
+[2026-04-10 12:28:25,226] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape worker starting
+[2026-04-10 12:28:25,227] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:28:25,227] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:28:25,227] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:28:26,411] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:28:40,264] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:28:40,265] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:28:54,504] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:29:25,580] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:29:25,580] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:29:25,580] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:29:26,772] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:29:38,138] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,340] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,340] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,341] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,341] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,341] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,342] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,342] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,343] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,343] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,344] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,344] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,344] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,345] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,345] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,346] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,346] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:38,346] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:29:40,826] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:29:40,826] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:29:54,928] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:30:26,089] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:30:26,090] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:30:26,090] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:30:27,165] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:30:37,186] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,186] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,187] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,187] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,188] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,188] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,189] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,189] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,189] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,190] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,190] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,191] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,191] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,191] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,200] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,200] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,201] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,201] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,202] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,202] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,202] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,203] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,203] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,204] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,204] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,204] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,205] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,205] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,206] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,206] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,207] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,207] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,207] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,208] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,208] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,208] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,209] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,209] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,210] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,210] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,210] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,211] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,211] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,212] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,212] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,212] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,213] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,213] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,214] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,214] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,215] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,215] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,215] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,216] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,216] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,216] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,217] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,217] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,217] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,218] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,218] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:37,218] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:30:40,233] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:30:40,234] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:30:54,327] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:31:25,600] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:31:25,600] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:31:25,601] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:31:26,675] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:31:36,899] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:36,900] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:36,970] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:36,974] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:36,978] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:36,980] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:36,987] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:31:40,725] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:31:40,726] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:31:54,955] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:32:26,164] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:32:26,164] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:32:26,164] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:32:27,209] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:32:40,545] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:32:40,546] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:32:54,701] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:33:26,076] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:33:26,076] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:33:26,076] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:33:27,145] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:33:37,522] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,529] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,530] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 26, in view_cart
+    self.client.get("/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,531] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,535] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,539] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,545] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,548] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,774] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,774] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,775] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 38, in checkout
+    self.client.post("/cart/checkout", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:37,775] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 31, in add_to_cart
+    self.client.post("/cart", data={
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 286, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:33:40,272] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:33:40,272] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:33:54,377] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:34:25,623] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:34:25,624] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:34:25,624] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:34:26,667] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:34:40,701] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:34:40,701] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:34:54,851] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:35:26,187] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:35:26,188] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:35:26,188] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:35:27,385] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:35:39,472] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,472] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,473] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,473] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,474] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,474] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,474] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,482] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,482] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 17, in index
+    self.client.get("/")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:39,483] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py", line 22, in browse_product
+    self.client.get(f"/product/{product_id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-10 12:35:40,471] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:35:40,471] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:35:54,541] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:36:25,802] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:36:25,802] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:36:25,802] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:36:26,967] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:36:40,968] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:36:40,968] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:36:55,103] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 500} (500 total users)
+[2026-04-10 12:37:25,370] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 2000 users at 1000.00 spawn rate
+[2026-04-10 12:37:25,370] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-10 12:37:25,371] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 2000 users at a rate of 1000.00 per second
+[2026-04-10 12:37:26,422] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"OnlineBoutiqueUser": 2000} (2000 total users)
+[2026-04-10 12:37:40,494] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 500 users at 100.00 spawn rate
+[2026-04-10 12:37:40,494] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 500 users at a rate of 100.00 per second
+[2026-04-10 12:37:54,332] saurabh-Aspire-A715-75G/INFO/root: Exiting due to CTRL+C interruption
+[2026-04-10 12:37:54,332] saurabh-Aspire-A715-75G/INFO/locust.main: --run-time limit reached, shutting down
+[2026-04-10 12:37:54,601] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-04-10 12:37:54,602] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 1)

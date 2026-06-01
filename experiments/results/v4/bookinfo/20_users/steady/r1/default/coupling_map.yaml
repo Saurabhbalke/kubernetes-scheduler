@@ -1,0 +1,27 @@
+apiVersion: ocas.io/v1alpha1
+kind: CouplingMap
+metadata:
+  creationTimestamp: "2026-04-09T14:54:42Z"
+  generation: 1695
+  name: live-coupling-map
+  resourceVersion: "1775847745535519016"
+  uid: f6b3aef9-b662-4b3b-8bd5-effa33856d0d
+spec:
+  lastUpdated: "2026-04-10T19:02:25.484Z"
+  pairs:
+  - maxLatencyMs: 145.47
+    serviceA: productpage
+    serviceB: details
+    trafficRate: 7.8246
+  - maxLatencyMs: 145.47
+    serviceA: reviews
+    serviceB: ratings
+    trafficRate: 5.3158
+  - maxLatencyMs: 145.47
+    serviceA: productpage
+    serviceB: reviews
+    trafficRate: 8.8
+  - maxLatencyMs: 145.47
+    serviceA: productpage
+    serviceB: ratings
+    trafficRate: 0.9614

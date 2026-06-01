@@ -1,0 +1,49 @@
+apiVersion: ocas.io/v1alpha1
+kind: NetworkTopology
+metadata:
+  creationTimestamp: "2026-04-09T14:58:43Z"
+  generation: 318
+  name: cluster-topology
+  resourceVersion: "1775850058943439020"
+  uid: a7dc3758-d816-455f-acde-2f55a281407b
+spec:
+  lastUpdated: "2026-04-10T19:40:58.884417+00:00"
+  meanLatencyMs: 121.311
+  nodeLatencyMs:
+    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg:
+      gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: 0
+      gke-ocas-prototype-default-pool-97463abd-pfh4: 0.726
+      gke-ocas-prototype-default-pool-97463abd-pjft: 200.859
+      gke-ocas-prototype-default-pool-cd1817c3-s3q6: 200.748
+      gke-ocas-prototype-default-pool-cd1817c3-tcgg: 200.849
+    gke-ocas-prototype-default-pool-97463abd-pfh4:
+      gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: 0.829
+      gke-ocas-prototype-default-pool-97463abd-pfh4: 0
+      gke-ocas-prototype-default-pool-97463abd-pjft: 200.697
+      gke-ocas-prototype-default-pool-cd1817c3-s3q6: 201.05
+      gke-ocas-prototype-default-pool-cd1817c3-tcgg: 201.066
+    gke-ocas-prototype-default-pool-97463abd-pjft:
+      gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: 200.866
+      gke-ocas-prototype-default-pool-97463abd-pfh4: 200.643
+      gke-ocas-prototype-default-pool-97463abd-pjft: 0
+      gke-ocas-prototype-default-pool-cd1817c3-s3q6: 0.787
+      gke-ocas-prototype-default-pool-cd1817c3-tcgg: 9.74
+    gke-ocas-prototype-default-pool-cd1817c3-s3q6:
+      gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: 200.827
+      gke-ocas-prototype-default-pool-97463abd-pfh4: 201.045
+      gke-ocas-prototype-default-pool-97463abd-pjft: 0.918
+      gke-ocas-prototype-default-pool-cd1817c3-s3q6: 0
+      gke-ocas-prototype-default-pool-cd1817c3-tcgg: 0.664
+    gke-ocas-prototype-default-pool-cd1817c3-tcgg:
+      gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: 200.957
+      gke-ocas-prototype-default-pool-97463abd-pfh4: 201.126
+      gke-ocas-prototype-default-pool-97463abd-pjft: 1.009
+      gke-ocas-prototype-default-pool-cd1817c3-s3q6: 0.807
+      gke-ocas-prototype-default-pool-cd1817c3-tcgg: 0
+  nodes:
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg
+  - gke-ocas-prototype-default-pool-97463abd-pfh4
+  - gke-ocas-prototype-default-pool-97463abd-pjft
+  - gke-ocas-prototype-default-pool-cd1817c3-s3q6
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg
+  stdLatencyMs: 97.488

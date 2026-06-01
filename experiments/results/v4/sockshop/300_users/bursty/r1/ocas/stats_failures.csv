@@ -1,0 +1,18 @@
+Method,Name,Error,Occurrences
+GET,/catalogue/{id},"ConnectionRefusedError(111, 'Connection refused')",10
+POST,/cart [POST],"ConnectionRefusedError(111, 'Connection refused')",18
+GET,/,"ConnectionRefusedError(111, 'Connection refused')",38
+GET,/orders,HTTPError('500 Server Error: Internal Server Error for url: /orders'),20
+GET,/catalogue?page=1,"ConnectionRefusedError(111, 'Connection refused')",19
+GET,/login,CatchResponseError('Login failed: 503'),41
+GET,/orders,HTTPError('503 Server Error: Service Unavailable for url: /orders'),746
+GET,/catalogue?page=1,HTTPError('503 Server Error: Service Unavailable for url: /catalogue?page=1'),2263
+GET,/,HTTPError('503 Server Error: Service Unavailable for url: /'),3678
+GET,/cart,"ConnectionRefusedError(111, 'Connection refused')",21
+GET,/catalogue/{id},HTTPError('503 Server Error: Service Unavailable for url: /catalogue/{id}'),1474
+GET,/catalogue,HTTPError('503 Server Error: Service Unavailable for url: /catalogue'),3781
+GET,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),2243
+GET,/login,CatchResponseError('Login failed: 0'),69
+GET,/orders,"ConnectionRefusedError(111, 'Connection refused')",9
+POST,/cart [POST],HTTPError('503 Server Error: Service Unavailable for url: /cart [POST]'),1501
+GET,/catalogue,"ConnectionRefusedError(111, 'Connection refused')",43

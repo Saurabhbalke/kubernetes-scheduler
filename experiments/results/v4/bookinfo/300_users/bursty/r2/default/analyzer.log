@@ -1,0 +1,200 @@
+[ANALYZE] Strongly coupled: reviews <-> ratings (35.9992 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.897ms
+------------------------------------------------------------
+[2026-04-11T05:01:56.785Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.634ms + 0.25×std=97.051ms = 145.897ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 79.9777 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (14.5642 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (131.0014 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (117.2137 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (57.1314 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.897ms
+------------------------------------------------------------
+[2026-04-11T05:02:56.830Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.634ms + 0.25×std=97.051ms = 145.897ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 109.2480 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (19.7503 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (178.9246 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (159.8976 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (78.4195 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.897ms
+------------------------------------------------------------
+[2026-04-11T05:03:56.888Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.634ms + 0.25×std=97.051ms = 145.897ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 136.2466 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (24.1404 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (222.7757 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (198.5158 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (99.5544 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.897ms
+------------------------------------------------------------
+[2026-04-11T05:04:56.924Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.634ms + 0.25×std=97.051ms = 145.897ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 137.2719 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (24.5895 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (226.9649 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (198.7088 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (98.8246 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.897ms
+------------------------------------------------------------
+[2026-04-11T05:05:56.983Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.813ms + 0.25×std=98.012ms = 145.316ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 136.3395 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (24.4877 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (225.3018 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (197.0211 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (98.5474 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.316ms
+------------------------------------------------------------
+[2026-04-11T05:06:57.031Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.813ms + 0.25×std=98.012ms = 145.316ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 137.0684 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (24.5544 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (226.4105 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (198.1614 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (99.1474 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.316ms
+------------------------------------------------------------
+[2026-04-11T05:07:57.090Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.813ms + 0.25×std=98.012ms = 145.316ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 140.2158 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (25.2842 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (231.6772 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (202.2632 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (101.6386 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.316ms
+------------------------------------------------------------
+[2026-04-11T05:08:57.151Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.813ms + 0.25×std=98.012ms = 145.316ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 142.9684 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (26.0281 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (236.0947 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (206.6807 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (103.0702 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.316ms
+------------------------------------------------------------
+[2026-04-11T05:09:57.210Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.813ms + 0.25×std=98.012ms = 145.316ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 146.7053 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (26.2035 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (242.4596 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (212.1965 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (105.9614 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.316ms
+------------------------------------------------------------
+[2026-04-11T05:10:57.269Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.813ms + 0.25×std=98.012ms = 145.316ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 147.5956 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (26.3123 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (244.1193 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (214.0912 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (105.8596 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.316ms
+------------------------------------------------------------
+[2026-04-11T05:11:57.328Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.071ms + 0.25×std=96.496ms = 146.195ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 147.8535 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (26.4456 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (244.3614 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (214.2772 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (106.3298 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=146.195ms
+------------------------------------------------------------
+[2026-04-11T05:12:57.386Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=122.071ms + 0.25×std=96.496ms = 146.195ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[ANALYZE] Traffic mean threshold (Algorithm 3): 147.3561 req/s
+[ANALYZE] Strongly coupled: productpage <-> ratings (25.7439 req/s)
+[ANALYZE] Strongly coupled: productpage <-> reviews (243.7825 req/s)
+[ANALYZE] Strongly coupled: productpage <-> details (213.8737 req/s)
+[ANALYZE] Strongly coupled: reviews <-> ratings (106.0246 req/s)
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-ratings, custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-reviews, custom-scheduler.io/couples-with-details
+  - gke-ocas-prototype-default-pool-97463abd-pfh4: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+  - gke-ocas-prototype-default-pool-7ec5fe4b-d8mg: custom-scheduler.io/couples-with-productpage, custom-scheduler.io/couples-with-ratings
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=146.195ms

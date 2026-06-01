@@ -1,0 +1,6 @@
+Method,Name,Error,Occurrences
+GET,/health,HTTPError('503 Server Error: Service Unavailable for url: /health'),1
+GET,/api/v1/products/0/ratings,HTTPError('503 Server Error: Service Unavailable for url: /api/v1/products/0/ratings'),5
+GET,/api/v1/products/0/reviews,HTTPError('503 Server Error: Service Unavailable for url: /api/v1/products/0/reviews'),2
+GET,/productpage?u=normal,HTTPError('503 Server Error: Service Unavailable for url: /productpage?u=normal'),5
+GET,/productpage,HTTPError('503 Server Error: Service Unavailable for url: /productpage'),16

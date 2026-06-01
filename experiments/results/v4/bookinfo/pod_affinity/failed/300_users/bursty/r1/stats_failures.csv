@@ -1,0 +1,7 @@
+Method,Name,Error,Occurrences
+GET,/productpage,"ConnectionRefusedError(111, 'Connection refused')",87849
+GET,/api/v1/products/0/ratings,"ConnectionRefusedError(111, 'Connection refused')",17511
+GET,/health,"ConnectionRefusedError(111, 'Connection refused')",17455
+GET,/api/v1/products/0/reviews,"ConnectionRefusedError(111, 'Connection refused')",17753
+GET,/productpage?u=normal,"ConnectionRefusedError(111, 'Connection refused')",34957
+GET,/productpage?u=test,"ConnectionRefusedError(111, 'Connection refused')",17549

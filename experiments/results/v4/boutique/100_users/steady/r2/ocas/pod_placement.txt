@@ -1,0 +1,18 @@
+NAME                                     READY   STATUS    RESTARTS   AGE     IP             NODE                                            NOMINATED NODE   READINESS GATES
+adservice-5c7d8f8c9c-w49lf               2/2     Running   0          3m51s   10.112.5.91    gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+cartservice-76d974b7d-zq8mp              2/2     Running   0          3m51s   10.112.2.206   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+checkoutservice-59d8f89b4f-tp45n         2/2     Running   0          3m50s   10.112.0.185   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+currencyservice-745b48c6b5-nzdxk         2/2     Running   0          3m50s   10.112.2.208   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+emailservice-68d68bd769-4vf74            2/2     Running   0          3m50s   10.112.2.207   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+frontend-859f447c5-57jzh                 1/2     Running   0          6s      10.112.4.170   gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+ocas-topology-probe-4d99x                1/1     Running   0          21h     10.112.4.10    gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+ocas-topology-probe-bg6fg                1/1     Running   0          21h     10.112.2.10    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+ocas-topology-probe-fjssp                1/1     Running   0          21h     10.112.0.10    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ocas-topology-probe-nbt7z                1/1     Running   0          21h     10.112.5.7     gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+ocas-topology-probe-wlv6q                1/1     Running   0          21h     10.112.3.15    gke-ocas-prototype-default-pool-97463abd-pjft   <none>           <none>
+paymentservice-f557c8db9-tjkrg           2/2     Running   0          3m44s   10.112.2.209   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+productcatalogservice-6b6697ffb9-rm2x9   2/2     Running   0          3m44s   10.112.4.169   gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+recommendationservice-7d885fbf6c-4nm5x   2/2     Running   0          3m43s   10.112.5.92    gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+redis-cart-7f9744949d-pjmtz              2/2     Running   0          3m43s   10.112.0.186   gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+shippingservice-5fdddb5f49-nvhrr         2/2     Running   0          3m38s   10.112.2.210   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+test-pod                                 2/2     Running   0          20h     10.112.5.10    gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>

@@ -1,0 +1,24 @@
+=== Pod-to-Node Distribution ===
+carts-5d8ccc87c7-2zmn2,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+carts-db-7b786557dd-zrc9b,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+catalogue-57cdcbd5fc-fqjnh,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+catalogue-db-6c8476bfcc-w6rqp,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+front-end-d9c46864-bn2n9,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+ocas-topology-probe-7bxqw,gke-ocas-prototype-default-pool-cd1817c3-s3q6,gcp-eu-west
+ocas-topology-probe-8gpkd,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+ocas-topology-probe-9l2dk,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+ocas-topology-probe-qcwpz,gke-ocas-prototype-default-pool-97463abd-pjft,gcp-eu-west
+ocas-topology-probe-x45d7,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+orders-7ccf9f54cf-rd58l,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+orders-db-ddb995648-ssnrf,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+payment-695c8c8565-mjzrt,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+queue-master-747bf66c8-mb9ft,gke-ocas-prototype-default-pool-cd1817c3-s3q6,gcp-eu-west
+rabbitmq-54d6746466-hph5s,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+session-db-55d58bc96d-vnpwz,gke-ocas-prototype-default-pool-97463abd-pjft,gcp-eu-west
+shipping-865cf5888-8sjp7,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+user-76cdb5cb8-tgh8k,gke-ocas-prototype-default-pool-cd1817c3-s3q6,gcp-eu-west
+user-db-6cccb88bc-8n6xh,gke-ocas-prototype-default-pool-cd1817c3-s3q6,gcp-eu-west
+
+=== Pods per Region ===
+  aws-us-east: 7 pods
+  gcp-eu-west: 12 pods

@@ -1,0 +1,71 @@
+apiVersion: ocas.io/v1alpha1
+kind: CouplingMap
+metadata:
+  creationTimestamp: "2026-04-09T14:54:42Z"
+  generation: 1284
+  name: live-coupling-map
+  resourceVersion: "1775823065538303016"
+  uid: f6b3aef9-b662-4b3b-8bd5-effa33856d0d
+spec:
+  lastUpdated: "2026-04-10T12:11:05.478Z"
+  pairs:
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: productcatalogservice
+    trafficRate: 231.4456
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: cartservice
+    trafficRate: 53.1509
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: adservice
+    trafficRate: 29.3088
+  - maxLatencyMs: 145.345
+    serviceA: checkoutservice
+    serviceB: paymentservice
+    trafficRate: 5.5404
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: checkoutservice
+    trafficRate: 5.5404
+  - maxLatencyMs: 145.345
+    serviceA: checkoutservice
+    serviceB: cartservice
+    trafficRate: 11.1439
+  - maxLatencyMs: 145.345
+    serviceA: checkoutservice
+    serviceB: currencyservice
+    trafficRate: 10.8737
+  - maxLatencyMs: 145.345
+    serviceA: checkoutservice
+    serviceB: emailservice
+    trafficRate: 5.5333
+  - maxLatencyMs: 145.345
+    serviceA: checkoutservice
+    serviceB: shippingservice
+    trafficRate: 11.1298
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: recommendationservice
+    trafficRate: 34.9895
+  - maxLatencyMs: 145.345
+    serviceA: recommendationservice
+    serviceB: productcatalogservice
+    trafficRate: 34.9684
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: shippingservice
+    trafficRate: 17.9018
+  - maxLatencyMs: 145.345
+    serviceA: checkoutservice
+    serviceB: productcatalogservice
+    trafficRate: 5.3018
+  - maxLatencyMs: 145.345
+    serviceA: frontend
+    serviceB: currencyservice
+    trafficRate: 264.0351
+  - maxLatencyMs: 145.345
+    serviceA: cartservice
+    serviceB: redis-cart
+    trafficRate: 51.4902

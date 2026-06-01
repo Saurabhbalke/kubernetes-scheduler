@@ -1,0 +1,7 @@
+Method,Name,Error,Occurrences
+GET,/,RemoteDisconnected('Remote end closed connection without response'),9
+POST,/cart [POST],RemoteDisconnected('Remote end closed connection without response'),1
+GET,/catalogue/{id},RemoteDisconnected('Remote end closed connection without response'),5
+GET,/catalogue,RemoteDisconnected('Remote end closed connection without response'),11
+GET,/cart,RemoteDisconnected('Remote end closed connection without response'),7
+GET,/catalogue?page=1,RemoteDisconnected('Remote end closed connection without response'),6

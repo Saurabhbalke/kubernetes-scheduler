@@ -1,0 +1,189 @@
+---
+# ============================================================
+# SockShop Istio PERMISSIVE mTLS Configuration (Fixed v2)
+#
+# Problem: The original DestinationRule used ISTIO_MUTUAL for all
+# services (*.application.svc.cluster.local). This does NOT
+# auto-detect whether the destination has a sidecar — it always
+# tries mTLS, which breaks connections to non-sidecar DB pods.
+#
+# Fix: Use a namespace-wide PERMISSIVE PeerAuthentication (so
+# inbound traffic to sidecar-injected pods accepts both mTLS and
+# plain), and then split DestinationRules into:
+#   1. ISTIO_MUTUAL for the 8 HTTP microservices (have side-car)
+#   2. DISABLE for the 6 DB/queue pods (no side-car, plain TCP)
+#
+# Effect on OCAS:
+#   - Prometheus sees istio_requests_total for all HTTP pairs
+#   - OCAS Analyzer can populate the CouplingMap correctly
+#   - DB pods receive plain TCP as expected → no crashes
+# ============================================================
+
+# ── Namespace-wide inbound policy ────────────────────────────
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: sockshop-permissive
+  namespace: application
+spec:
+  mtls:
+    mode: PERMISSIVE
+
+---
+# ── HTTP microservices: use mTLS (outbound) ───────────────────
+# These 8 services all have Istio sidecars.
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-http-mtls
+  namespace: application
+spec:
+  host: "front-end.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-carts-mtls
+  namespace: application
+spec:
+  host: "carts.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-catalogue-mtls
+  namespace: application
+spec:
+  host: "catalogue.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-orders-mtls
+  namespace: application
+spec:
+  host: "orders.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-payment-mtls
+  namespace: application
+spec:
+  host: "payment.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-shipping-mtls
+  namespace: application
+spec:
+  host: "shipping.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-user-mtls
+  namespace: application
+spec:
+  host: "user.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-queue-master-mtls
+  namespace: application
+spec:
+  host: "queue-master.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+
+---
+# ── Databases / queues: DISABLE mTLS (no sidecar ─► plain TCP) ─
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-cartsdb-notls
+  namespace: application
+spec:
+  host: "carts-db.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: DISABLE
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-cataloguedb-notls
+  namespace: application
+spec:
+  host: "catalogue-db.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: DISABLE
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-ordersdb-notls
+  namespace: application
+spec:
+  host: "orders-db.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: DISABLE
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-rabbitmq-notls
+  namespace: application
+spec:
+  host: "rabbitmq.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: DISABLE
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-sessiondb-notls
+  namespace: application
+spec:
+  host: "session-db.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: DISABLE
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: sockshop-userdb-notls
+  namespace: application
+spec:
+  host: "user-db.application.svc.cluster.local"
+  trafficPolicy:
+    tls:
+      mode: DISABLE

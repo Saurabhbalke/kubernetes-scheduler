@@ -53,6 +53,46 @@ async function refreshCacheIfNeeded() {
   console.error('[WEBHOOK] All 3 CRD cache refresh attempts failed. Will use fallback strategy for this pod.');
 }
 
+// ── Startup CRD Warm-Up ──────────────────────────────────────────────────────
+/**
+ * Proactively polls CRDs on startup so the cache is warm BEFORE any pod
+ * admission requests arrive. This fixes the cold-start problem where all pods
+ * fell back to COUPLING-LABEL-ONLY because CRDs weren't populated yet.
+ *
+ * Polls every 10s for up to 5 minutes. Once both CRDs are available, the
+ * cache is populated and subsequent refreshCacheIfNeeded() calls hit the TTL.
+ */
+async function warmupCache() {
+  const MAX_WARMUP_MS = 5 * 60 * 1000; // 5 minutes
+  const POLL_INTERVAL_MS = 10_000;      // 10 seconds
+  const startTime = Date.now();
+
+  console.log('[WEBHOOK] Starting CRD cache warm-up (polling every 10s, max 5min)...');
+
+  while (Date.now() - startTime < MAX_WARMUP_MS) {
+    try {
+      const [topoRes, couplingRes] = await Promise.all([
+        customApi.getClusterCustomObject(OCAS_GROUP, OCAS_VERSION, 'networktopologies', 'cluster-topology'),
+        customApi.getClusterCustomObject(OCAS_GROUP, OCAS_VERSION, 'couplingmaps', 'live-coupling-map')
+      ]);
+      topologyCache = topoRes.body.spec;
+      couplingCache = couplingRes.body.spec?.pairs || [];
+      cacheRefreshedAt = Date.now();
+
+      const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
+      console.log(`[WEBHOOK] ✅ CRD cache warm-up complete in ${elapsed}s. ` +
+        `Topology nodes: ${topologyCache?.nodes?.length}, Coupling pairs: ${couplingCache.length}`);
+      return; // success
+    } catch (e) {
+      const elapsed = ((Date.now() - startTime) / 1000).toFixed(0);
+      console.log(`[WEBHOOK] CRD warm-up poll (${elapsed}s): not ready yet — ${e.message}`);
+    }
+    await new Promise(r => setTimeout(r, POLL_INTERVAL_MS));
+  }
+
+  console.warn('[WEBHOOK] ⚠️ CRD warm-up timed out after 5min. Will use fallback strategies until CRDs appear.');
+}
+
 
 // ── Core Helpers ──────────────────────────────────────────────────────────────
 
@@ -362,6 +402,9 @@ server.listen(PORT, () => {
   console.log(`[WEBHOOK] Server listening on :${PORT}`);
   console.log(`[WEBHOOK] Target namespace: ${TARGET_NAMESPACE}`);
   console.log(`[WEBHOOK] CRD cache TTL: ${CACHE_TTL_MS}ms`);
+
+  // Start background CRD warm-up immediately — fixes cold-start issue
+  warmupCache().catch(err => console.error('[WEBHOOK] Warm-up error:', err));
 });
 
 server.on('error', err => console.error('[WEBHOOK] Server error:', err));

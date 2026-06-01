@@ -1,0 +1,31 @@
+Method,Name,Error,Occurrences
+GET,/cart,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to 34.16.60.74 timed out. (connect timeout=None)')",5
+GET,/catalogue/{id},"ConnectionRefusedError(111, 'Connection refused')",207
+GET,/orders,"ConnectionResetError(104, 'Connection reset by peer')",1
+POST,/cart [POST],"ConnectionRefusedError(111, 'Connection refused')",235
+GET,/,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/,"ConnectionRefusedError(111, 'Connection refused')",574
+POST,/cart [POST],"ConnectionResetError(104, 'Connection reset by peer')",2
+GET,/catalogue?page=1,"ConnectionRefusedError(111, 'Connection refused')",373
+GET,/catalogue,"ConnectionResetError(104, 'Connection reset by peer')",1
+POST,/cart [POST],RemoteDisconnected('Remote end closed connection without response'),1
+GET,/,"ConnectionResetError(104, 'Connection reset by peer')",4
+GET,/orders,HTTPError('503 Server Error: Service Unavailable for url: /orders'),471
+GET,/catalogue?page=1,HTTPError('503 Server Error: Service Unavailable for url: /catalogue?page=1'),1352
+GET,/,HTTPError('503 Server Error: Service Unavailable for url: /'),2364
+GET,/cart,"ConnectionRefusedError(111, 'Connection refused')",355
+GET,/catalogue/{id},HTTPError('503 Server Error: Service Unavailable for url: /catalogue/{id}'),897
+GET,/catalogue,HTTPError('503 Server Error: Service Unavailable for url: /catalogue'),2287
+GET,/catalogue,RemoteDisconnected('Remote end closed connection without response'),3
+GET,/catalogue/{id},"ConnectionResetError(104, 'Connection reset by peer')",2
+POST,/cart [POST],"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to 34.16.60.74 timed out. (connect timeout=None)')",1
+GET,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),1356
+GET,/cart,RemoteDisconnected('Remote end closed connection without response'),2
+GET,/catalogue?page=1,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to 34.16.60.74 timed out. (connect timeout=None)')",2
+GET,/,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to 34.16.60.74 timed out. (connect timeout=None)')",5
+GET,/orders,"ConnectionRefusedError(111, 'Connection refused')",110
+POST,/cart [POST],HTTPError('503 Server Error: Service Unavailable for url: /cart [POST]'),898
+GET,/catalogue?page=1,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/catalogue,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to 34.16.60.74 timed out. (connect timeout=None)')",4
+GET,/cart,"ConnectionResetError(104, 'Connection reset by peer')",7
+GET,/catalogue,"ConnectionRefusedError(111, 'Connection refused')",557

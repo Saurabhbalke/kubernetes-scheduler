@@ -1,0 +1,12 @@
+[2026-05-19 15:03:19,607] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-05-19 15:03:19,617] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-05-19 15:03:19,618] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 20 users at a rate of 5.00 per second
+[2026-05-19 15:03:22,626] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoSteadyUser": 20} (20 total users)
+[2026-05-19 15:13:03,428] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 1)
+[2026-05-19 16:16:29,517] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-05-19 16:16:29,526] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-05-19 16:16:29,527] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 20 users at a rate of 5.00 per second
+[2026-05-19 16:16:32,532] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"BookinfoSteadyUser": 20} (20 total users)
+[2026-05-19 16:26:18,638] saurabh-Aspire-A715-75G/WARNING/root: Exception in keyboard input poller: free variable 'url' referenced before assignment in enclosing scope
+[2026-05-19 16:31:29,327] saurabh-Aspire-A715-75G/INFO/locust.main: --run-time limit reached, shutting down
+[2026-05-19 16:31:29,378] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 0)

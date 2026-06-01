@@ -1,0 +1,200 @@
+[2026-04-10T23:28:52.564Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.326ms  threshold base=mean+std=218.769ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-575978dbfd-v5j25: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-59bbdf5b8d-t7zqj: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-5dcd99787d-c6kj6: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-779c8fd8bd-xh6pc: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-68d8c9f798-zd7xx: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-75478fb496-d548x: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:30:52.664Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.329ms  threshold base=mean+std=218.800ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-575978dbfd-v5j25: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-59bbdf5b8d-t7zqj: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-5dcd99787d-c6kj6: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-779c8fd8bd-xh6pc: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-68d8c9f798-zd7xx: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-75478fb496-d548x: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:32:52.733Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.329ms  threshold base=mean+std=218.800ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-575978dbfd-v5j25: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-59bbdf5b8d-t7zqj: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-5dcd99787d-c6kj6: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-779c8fd8bd-xh6pc: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-68d8c9f798-zd7xx: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-75478fb496-d548x: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:34:52.833Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=114.238ms  threshold base=mean+std=210.854ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:36:52.934Z] OCAS Descheduler — pass start
+[DESCHEDULE] No coupling pairs yet. Skipping pass.
+------------------------------------------------------------
+[2026-04-10T23:38:53.033Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=114.238ms  threshold base=mean+std=210.854ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:40:53.131Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.359ms  threshold base=mean+std=218.806ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:42:53.227Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.359ms  threshold base=mean+std=218.806ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:44:53.326Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.359ms  threshold base=mean+std=218.806ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:46:53.423Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.953ms  threshold base=mean+std=218.826ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:48:53.518Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=120.953ms  threshold base=mean+std=218.826ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12
+------------------------------------------------------------
+[2026-04-10T23:50:53.608Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 4
+[DESCHEDULE] Cluster latency: mean=121.788ms  threshold base=mean+std=218.710ms
+[DESCHEDULE] Evaluating 12 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  details-v1-5dcd99d669-k7jxf: violated=0 satisfied=1
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  productpage-v1-cf978b97c-z4v85: violated=0 satisfied=3
+[DESCHEDULE] KEEP  ratings-v1-85b9c7875c-xjp4s: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v1-547c48fd95-zw2b4: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v2-7b5676f997-jsfz2: violated=0 satisfied=2
+[DESCHEDULE] KEEP  reviews-v3-7d4b7496f5-76bb7: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 12

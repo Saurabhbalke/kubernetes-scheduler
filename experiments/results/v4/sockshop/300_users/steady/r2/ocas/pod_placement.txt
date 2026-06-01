@@ -1,0 +1,20 @@
+NAME                            READY   STATUS    RESTARTS      AGE     IP             NODE                                            NOMINATED NODE   READINESS GATES
+carts-79d8c7cc57-t7brw          2/2     Running   0             6m50s   10.112.2.134   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+carts-db-56f5f7c6cc-tgd9d       1/1     Running   0             6m49s   10.112.2.135   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+catalogue-98f6467b5-ps5g9       2/2     Running   0             6m51s   10.112.2.133   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+catalogue-db-6f87d856d9-h9cf6   1/1     Running   0             6m48s   10.112.5.110   gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+front-end-7f5654665c-qxg8z      2/2     Running   0             6m52s   10.112.2.132   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+ocas-topology-probe-7bxqw       1/1     Running   1 (16h ago)   40h     10.112.5.112   gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+ocas-topology-probe-8gpkd       1/1     Running   1 (16h ago)   40h     10.112.0.61    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+ocas-topology-probe-9l2dk       1/1     Running   1 (16h ago)   40h     10.112.4.53    gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+ocas-topology-probe-qcwpz       1/1     Running   1 (16h ago)   40h     10.112.3.46    gke-ocas-prototype-default-pool-97463abd-pjft   <none>           <none>
+ocas-topology-probe-x45d7       1/1     Running   1 (16h ago)   40h     10.112.2.83    gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+orders-59d6665695-2rkvj         2/2     Running   0             6m46s   10.112.2.136   gke-ocas-prototype-default-pool-97463abd-pfh4   <none>           <none>
+orders-db-5b4b4ff976-j4d4m      1/1     Running   0             6m45s   10.112.5.111   gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+payment-98d4b9989-xv4nt         2/2     Running   0             6m44s   10.112.5.113   gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+queue-master-86cc84bfdc-5px6w   2/2     Running   0             6m43s   10.112.4.107   gke-ocas-prototype-default-pool-cd1817c3-tcgg   <none>           <none>
+rabbitmq-cf5459667-v8mtg        2/2     Running   0             6m42s   10.112.5.114   gke-ocas-prototype-default-pool-cd1817c3-s3q6   <none>           <none>
+session-db-77f5959fb8-grmb6     1/1     Running   0             6m40s   10.112.3.174   gke-ocas-prototype-default-pool-97463abd-pjft   <none>           <none>
+shipping-54bd65fd84-jq24p       2/2     Running   0             6m39s   10.112.0.91    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+user-8478fd8b84-gjkpp           2/2     Running   0             6m37s   10.112.0.92    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>
+user-db-79bfdc46d7-ftb8q        1/1     Running   0             6m36s   10.112.0.93    gke-ocas-prototype-default-pool-7ec5fe4b-d8mg   <none>           <none>

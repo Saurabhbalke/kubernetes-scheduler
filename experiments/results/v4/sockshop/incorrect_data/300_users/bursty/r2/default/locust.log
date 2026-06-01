@@ -1,0 +1,1266 @@
+[2026-04-12 06:22:30,537] saurabh-Aspire-A715-75G/INFO/locust.main: Starting Locust 2.34.1
+[2026-04-12 06:22:30,538] saurabh-Aspire-A715-75G/WARNING/locust.main: --run-time, --users or --spawn-rate have no impact on LoadShapes unless the shape class explicitly reads them. See: docs.locust.io/en/stable/custom-load-shape.html#use-common-options
+[2026-04-12 06:22:30,538] saurabh-Aspire-A715-75G/WARNING/locust.main: The following option(s) will be ignored: --users, --spawn-rate, --run-time
+[2026-04-12 06:22:30,547] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test starting.
+[2026-04-12 06:22:30,548] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape worker starting
+[2026-04-12 06:22:30,548] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:22:30,548] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:22:30,548] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:22:31,698] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:22:45,588] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:22:45,588] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:22:59,720] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:23:30,982] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:23:30,982] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:23:30,983] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:23:32,067] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:23:46,181] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:23:46,181] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:24:00,363] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:24:10,020] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:24:10,075] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:24:10,077] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 35, in get_catalogue_page
+    self.client.get("/catalogue?page=1&size=6", name="/catalogue?page=1")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:24:30,802] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:24:30,802] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:24:30,802] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:24:31,857] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:24:43,572] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:24:46,030] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:24:46,030] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:24:51,256] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:24:51,763] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:24:51,767] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:24:51,770] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:24:51,774] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:25:00,241] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:25:30,625] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:25:30,626] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:25:30,626] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:25:31,680] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:25:45,823] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:25:45,830] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:26:00,021] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:26:31,450] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:26:31,451] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:26:31,451] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:26:32,497] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:26:45,736] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:26:45,737] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:26:59,953] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:27:31,463] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:27:31,463] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:27:31,463] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:27:32,519] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:27:45,699] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:27:45,699] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:27:59,984] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:28:31,515] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:28:31,515] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:28:31,516] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:28:32,655] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:28:45,841] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:28:45,842] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:29:00,084] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:29:30,624] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:29:30,625] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:29:30,625] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:29:31,750] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:29:45,947] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:29:45,951] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:30:00,182] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:30:10,078] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:30:10,087] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:30:10,088] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:30:10,106] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:30:10,109] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 44, in view_cart
+    self.client.get("/cart", name="/cart")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:30:30,696] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:30:30,697] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:30:30,697] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:30:31,840] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:30:32,236] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:32,238] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:32,242] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:32,245] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:32,372] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:33,268] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:33,271] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:33,273] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:33,275] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:34,293] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:34,295] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:34,297] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:34,299] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:34,301] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:35,318] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:35,320] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:35,322] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:35,324] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:35,326] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:36,340] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:36,342] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:37,366] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:37,367] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:37,369] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:38,516] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:38,518] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:38,520] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:39,413] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:39,415] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:39,417] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:39,419] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:39,423] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:30:45,992] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:30:45,992] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:31:00,185] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:31:30,569] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:31:30,569] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:31:30,569] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:31:31,629] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:31:45,781] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:31:45,781] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:32:00,146] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:32:30,559] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:32:30,560] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:32:30,560] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:32:31,635] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:32:45,858] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:32:45,858] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:33:00,139] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:33:30,673] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:33:30,673] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:33:30,673] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:33:31,794] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:33:46,022] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:33:46,025] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:34:00,281] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:34:30,831] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:34:30,831] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:34:30,831] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:34:31,888] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:34:46,082] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:34:46,082] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:35:00,364] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:35:30,722] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:35:30,722] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:35:30,723] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:35:31,758] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:35:46,022] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:35:46,027] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:36:00,393] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:36:10,042] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 39, in get_item_detail
+    self.client.get(f"/catalogue/{ITEM_ID}", name="/catalogue/{id}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:36:10,049] saurabh-Aspire-A715-75G/ERROR/locust.user.task: 'NoneType' object has no attribute 'url'
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 340, in run
+    self.execute_next_task()
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py", line 490, in execute_task
+    task(self.user)
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 31, in browse_catalogue
+    self.client.get("/catalogue", name="/catalogue")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 252, in get
+    return self.request("GET", url, data=data, json=json, **kwargs)
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+AttributeError: 'NoneType' object has no attribute 'url'
+
+[2026-04-12 06:36:31,040] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 1200 users at 600.00 spawn rate
+[2026-04-12 06:36:31,040] saurabh-Aspire-A715-75G/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-04-12 06:36:31,040] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 1200 users at a rate of 600.00 per second
+[2026-04-12 06:36:31,730] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:31,732] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:31,734] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:31,735] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:31,737] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:31,753] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:32,108] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 1200} (1200 total users)
+[2026-04-12 06:36:32,759] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:33,780] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:34,808] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:35,828] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:35,830] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:36,597] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:36,599] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:36,853] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:36,855] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:37,621] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:37,622] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:37,623] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:38,901] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:38,903] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:38,905] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:39,668] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:39,668] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:39,669] saurabh-Aspire-A715-75G/ERROR/locust.user.users: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+Traceback (most recent call last):
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/user/users.py", line 149, in run
+    self.on_start()
+  File "/home/saurabh/Desktop/mtp1/experiments/locust/sockshop_locustfile_bursty.py", line 26, in on_start
+    resp.failure(f"Login failed: {resp.status_code}")
+  File "/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py", line 424, in failure
+    raise LocustError(
+locust.exception.LocustError: Tried to set status on a request that has not yet been made. Make sure you use a with-block, like this:
+
+with self.client.request(..., catch_response=True) as response:
+    response.failure(...)
+
+[2026-04-12 06:36:46,344] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test updating to 300 users at 60.00 spawn rate
+[2026-04-12 06:36:46,344] saurabh-Aspire-A715-75G/INFO/locust.runners: Ramping to 300 users at a rate of 60.00 per second
+[2026-04-12 06:37:00,622] saurabh-Aspire-A715-75G/INFO/locust.runners: All users spawned: {"SockShopBurstyUser": 300} (300 total users)
+[2026-04-12 06:37:31,243] saurabh-Aspire-A715-75G/INFO/locust.runners: Shape test stopping
+[2026-04-12 06:37:31,309] saurabh-Aspire-A715-75G/INFO/locust.main: --run-time limit reached, shutting down
+[2026-04-12 06:37:31,309] saurabh-Aspire-A715-75G/INFO/locust.main: Run time limit set to 900 seconds
+[2026-04-12 06:37:31,310] saurabh-Aspire-A715-75G/INFO/locust.main: Shutting down (exit code 1)

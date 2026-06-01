@@ -1,0 +1,200 @@
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=1 satisfied=1 [recommendationservice@gke-ocas-prototype-default-pool-cd1817c3-tcgg: 201.111ms > threshold 146.302ms]
+[DESCHEDULE] EVICT recommendationservice-5c58b58676-dxq8r: violated=2 satisfied=0 [productcatalogservice@gke-ocas-prototype-default-pool-97463abd-pfh4: 201.22ms > threshold 146.302ms, frontend@gke-ocas-prototype-default-pool-97463abd-pfh4: 201.22ms > threshold 146.302ms]
+[DESCHEDULE] Evicted: application/recommendationservice-5c58b58676-dxq8r
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 2  Kept: 15
+------------------------------------------------------------
+[2026-04-10T04:32:08.502Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=122.17ms  threshold base=mean+std=218.697ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: not in any coupling pair
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=3
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:34:08.600Z] OCAS Descheduler — pass start
+[DESCHEDULE] No coupling pairs yet. Skipping pass.
+------------------------------------------------------------
+[2026-04-10T04:36:08.700Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=121.23ms  threshold base=mean+std=218.845ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:38:08.800Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=121.23ms  threshold base=mean+std=218.845ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:40:08.900Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=121.566ms  threshold base=mean+std=218.735ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:42:08.995Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=121.566ms  threshold base=mean+std=218.735ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:44:09.095Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=121.566ms  threshold base=mean+std=218.735ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:46:09.195Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=120.903ms  threshold base=mean+std=218.889ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17
+------------------------------------------------------------
+[2026-04-10T04:48:09.293Z] OCAS Descheduler — pass start
+[DESCHEDULE] Topology nodes: 5  |  Coupling pairs: 14
+[DESCHEDULE] Cluster latency: mean=120.903ms  threshold base=mean+std=218.889ms
+[DESCHEDULE] Evaluating 17 running pods in namespace 'application'...
+[DESCHEDULE] KEEP  adservice-9dfbdf6d4-k44lv: violated=0 satisfied=1
+[DESCHEDULE] KEEP  cartservice-568cd8f9dc-xkqns: violated=0 satisfied=3
+[DESCHEDULE] KEEP  checkoutservice-7795488bb-hg6tv: violated=0 satisfied=6
+[DESCHEDULE] KEEP  currencyservice-6b74cb6658-7nd6l: violated=0 satisfied=2
+[DESCHEDULE] KEEP  emailservice-56676c6dd8-h7fp9: violated=0 satisfied=1
+[DESCHEDULE] KEEP  frontend-66c5cdd4c4-4r686: violated=0 satisfied=7
+[DESCHEDULE] KEEP  ocas-topology-probe-4d99x: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-bg6fg: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-fjssp: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-nbt7z: not in any coupling pair
+[DESCHEDULE] KEEP  ocas-topology-probe-wlv6q: not in any coupling pair
+[DESCHEDULE] KEEP  paymentservice-67b774b564-kbcdd: violated=0 satisfied=1
+[DESCHEDULE] KEEP  productcatalogservice-65f66c6b6-9xp7v: violated=0 satisfied=2
+[DESCHEDULE] KEEP  recommendationservice-5c58b58676-6whtv: violated=0 satisfied=2
+[DESCHEDULE] KEEP  redis-cart-54d875dcc7-dqrd6: violated=0 satisfied=1
+[DESCHEDULE] KEEP  shippingservice-5db5ddb658-cfzgl: violated=0 satisfied=2
+[DESCHEDULE] KEEP  test-pod: no app label
+[DESCHEDULE] Pass complete. Evicted: 0  Kept: 17

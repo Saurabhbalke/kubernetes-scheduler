@@ -1,0 +1,7 @@
+Method,Name,Error,Occurrences
+GET,/productpage?u=test,"OSError(113, 'No route to host')",6
+GET,/api/v1/products/0/reviews,"OSError(113, 'No route to host')",5
+GET,/productpage?u=normal,"OSError(113, 'No route to host')",11
+GET,/api/v1/products/0/ratings,"OSError(113, 'No route to host')",4
+GET,/productpage?u=normal,HTTPError('503 Server Error: Service Unavailable for url: /productpage?u=normal'),1
+GET,/productpage,"OSError(113, 'No route to host')",23

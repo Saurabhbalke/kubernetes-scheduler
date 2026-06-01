@@ -1,0 +1,12 @@
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE                                            NOMINATED NODE   READINESS GATES
+details-v1-cd5558cdc-xsbqt        2/2     Running   0          4m43s   10.16.5.248   gke-ocas-prototype-default-pool-e06ace0b-k3rz   <none>           <none>
+ocas-topology-probe-2p5zm         1/1     Running   0          3m17s   10.16.5.250   gke-ocas-prototype-default-pool-e06ace0b-k3rz   <none>           <none>
+ocas-topology-probe-54p44         1/1     Running   0          3m17s   10.16.2.118   gke-ocas-prototype-default-pool-c2752f8a-v902   <none>           <none>
+ocas-topology-probe-7r9ds         1/1     Running   0          3m16s   10.16.3.209   gke-ocas-prototype-default-pool-c2752f8a-9j0z   <none>           <none>
+ocas-topology-probe-dn44t         1/1     Running   0          3m16s   10.16.0.211   gke-ocas-prototype-default-pool-43be4222-sskm   <none>           <none>
+ocas-topology-probe-htmfz         1/1     Running   0          3m17s   10.16.4.29    gke-ocas-prototype-default-pool-e06ace0b-0tj8   <none>           <none>
+productpage-v1-54d7b7fffb-25m69   2/2     Running   0          4m31s   10.16.4.28    gke-ocas-prototype-default-pool-e06ace0b-0tj8   <none>           <none>
+ratings-v1-7b5f94dc64-4szt4       2/2     Running   0          4m41s   10.16.4.27    gke-ocas-prototype-default-pool-e06ace0b-0tj8   <none>           <none>
+reviews-v1-6878dddd47-9h67f       2/2     Running   0          4m37s   10.16.3.208   gke-ocas-prototype-default-pool-c2752f8a-9j0z   <none>           <none>
+reviews-v2-86d74986f-smcwb        2/2     Running   0          4m36s   10.16.0.210   gke-ocas-prototype-default-pool-43be4222-sskm   <none>           <none>
+reviews-v3-59d5c5dc7c-dj6wc       2/2     Running   0          4m35s   10.16.5.249   gke-ocas-prototype-default-pool-e06ace0b-k3rz   <none>           <none>

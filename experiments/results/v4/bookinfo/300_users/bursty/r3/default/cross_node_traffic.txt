@@ -1,0 +1,16 @@
+=== Pod-to-Node Distribution ===
+details-v1-5b5865785b-pfxp4,gke-ocas-prototype-default-pool-c2752f8a-9j0z,aws-us-east
+ocas-topology-probe-2r7ds,gke-ocas-prototype-default-pool-e06ace0b-0tj8,gcp-eu-west
+ocas-topology-probe-bk7nd,gke-ocas-prototype-default-pool-c2752f8a-v902,gcp-eu-west
+ocas-topology-probe-j7d4f,gke-ocas-prototype-default-pool-e06ace0b-k3rz,gcp-eu-west
+ocas-topology-probe-mdg6q,gke-ocas-prototype-default-pool-c2752f8a-9j0z,aws-us-east
+ocas-topology-probe-xklmr,gke-ocas-prototype-default-pool-43be4222-sskm,aws-us-east
+productpage-v1-b866d55d4-jpctv,gke-ocas-prototype-default-pool-c2752f8a-v902,gcp-eu-west
+ratings-v1-dbb76dcf7-mgk9v,gke-ocas-prototype-default-pool-e06ace0b-0tj8,gcp-eu-west
+reviews-v1-69dc8fd86b-k5gqc,gke-ocas-prototype-default-pool-43be4222-sskm,aws-us-east
+reviews-v2-5b598897cb-zvcz4,gke-ocas-prototype-default-pool-e06ace0b-k3rz,gcp-eu-west
+reviews-v3-68cdcdffb6-lppj2,gke-ocas-prototype-default-pool-c2752f8a-v902,gcp-eu-west
+
+=== Pods per Region ===
+  aws-us-east: 4 pods
+  gcp-eu-west: 7 pods

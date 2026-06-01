@@ -1,0 +1,26 @@
+Method,Name,Error,Occurrences
+GET,/product/L9ECAV7KIM,HTTPError('503 Server Error: Service Unavailable for url: /product/L9ECAV7KIM'),8
+GET,/product/2ZYFJ3GM2N,"ConnectionRefusedError(111, 'Connection refused')",4
+GET,/product/0PUK6V6EV0,"ConnectionRefusedError(111, 'Connection refused')",2
+GET,/product/1YMWWN1N4O,"ConnectionRefusedError(111, 'Connection refused')",5
+POST,/cart,"ConnectionRefusedError(111, 'Connection refused')",11
+GET,/,"ConnectionRefusedError(111, 'Connection refused')",42
+GET,/product/1YMWWN1N4O,HTTPError('503 Server Error: Service Unavailable for url: /product/1YMWWN1N4O'),6
+GET,/product/66VCHSJNUP,HTTPError('503 Server Error: Service Unavailable for url: /product/66VCHSJNUP'),10
+POST,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),45
+GET,/product/LS4PSXUNUM,HTTPError('503 Server Error: Service Unavailable for url: /product/LS4PSXUNUM'),4
+POST,/cart/checkout,"ConnectionRefusedError(111, 'Connection refused')",16
+GET,/product/9SIQT8TOJO,HTTPError('503 Server Error: Service Unavailable for url: /product/9SIQT8TOJO'),3
+GET,/product/66VCHSJNUP,"ConnectionRefusedError(111, 'Connection refused')",4
+GET,/product/0PUK6V6EV0,HTTPError('503 Server Error: Service Unavailable for url: /product/0PUK6V6EV0'),5
+POST,/cart/checkout,HTTPError('503 Server Error: Service Unavailable for url: /cart/checkout'),25
+GET,/,HTTPError('503 Server Error: Service Unavailable for url: /'),120
+GET,/cart,"ConnectionRefusedError(111, 'Connection refused')",23
+GET,/product/2ZYFJ3GM2N,HTTPError('503 Server Error: Service Unavailable for url: /product/2ZYFJ3GM2N'),4
+GET,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),57
+GET,/product/9SIQT8TOJO,"ConnectionRefusedError(111, 'Connection refused')",3
+GET,/product/6E92ZMYYFZ,HTTPError('503 Server Error: Service Unavailable for url: /product/6E92ZMYYFZ'),3
+POST,/cart/checkout,HTTPError('500 Server Error: Internal Server Error for url: /cart/checkout'),27
+GET,/product/6E92ZMYYFZ,"ConnectionRefusedError(111, 'Connection refused')",3
+GET,/product/L9ECAV7KIM,"ConnectionRefusedError(111, 'Connection refused')",2
+GET,/product/LS4PSXUNUM,"ConnectionRefusedError(111, 'Connection refused')",6

@@ -1,0 +1,15 @@
+PodName,Node,CreationTimestamp,ScheduledTimestamp,DelayMs
+carts-6bd89b7bfc-2x6d7,gke-ocas-prototype-default-pool-cd1817c3-tcgg,2026-04-11T18:53:08Z,2026-04-11T18:53:08Z,0
+carts-db-696f98c79f-2zlzd,gke-ocas-prototype-default-pool-cd1817c3-tcgg,2026-04-11T18:53:08Z,2026-04-11T18:53:09Z,1000
+catalogue-6f547f5dcd-7wpn2,gke-ocas-prototype-default-pool-cd1817c3-tcgg,2026-04-11T18:53:09Z,2026-04-11T18:53:09Z,0
+catalogue-db-567f8f9b-q2zsc,gke-ocas-prototype-default-pool-97463abd-pfh4,2026-04-11T18:53:09Z,2026-04-11T18:53:09Z,0
+front-end-7cbb5b4fd7-zhrb7,gke-ocas-prototype-default-pool-cd1817c3-tcgg,2026-04-11T18:53:10Z,2026-04-11T18:53:10Z,0
+orders-6f598c6897-55v26,gke-ocas-prototype-default-pool-97463abd-pfh4,2026-04-11T18:53:10Z,2026-04-11T18:53:10Z,0
+orders-db-6cc85b47df-97grf,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,2026-04-11T18:53:10Z,2026-04-11T18:53:11Z,1000
+payment-6bcb4b6f45-f95sl,gke-ocas-prototype-default-pool-cd1817c3-tcgg,2026-04-11T18:53:11Z,2026-04-11T18:53:12Z,1000
+queue-master-f8cf8d949-7nlm4,gke-ocas-prototype-default-pool-97463abd-pfh4,2026-04-11T18:53:11Z,2026-04-11T18:53:12Z,1000
+rabbitmq-5987fff647-b7np6,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,2026-04-11T18:53:12Z,2026-04-11T18:53:12Z,0
+session-db-587fbb849d-5w9bj,gke-ocas-prototype-default-pool-97463abd-pjft,2026-04-11T18:53:12Z,2026-04-11T18:53:12Z,0
+shipping-d6dc4d9f9-ljcd5,gke-ocas-prototype-default-pool-cd1817c3-tcgg,2026-04-11T18:53:12Z,2026-04-11T18:53:13Z,1000
+user-5c96b56497-gch6d,gke-ocas-prototype-default-pool-97463abd-pfh4,2026-04-11T18:53:13Z,2026-04-11T18:53:13Z,0
+user-db-5c649d8b9f-ttw6f,gke-ocas-prototype-default-pool-cd1817c3-s3q6,2026-04-11T18:53:14Z,2026-04-11T18:53:14Z,0

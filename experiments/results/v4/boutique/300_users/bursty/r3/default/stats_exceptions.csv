@@ -1,0 +1,66 @@
+Count,Message,Traceback,Nodes
+11,'NoneType' object has no attribute 'url',"  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 490, in execute_task
+    task(self.user)
+  File ""/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py"", line 17, in index
+    self.client.get(""/"")
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 252, in get
+    return self.request(""GET"", url, data=data, json=json, **kwargs)
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+",local
+3,'NoneType' object has no attribute 'url',"  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 490, in execute_task
+    task(self.user)
+  File ""/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py"", line 26, in view_cart
+    self.client.get(""/cart"")
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 252, in get
+    return self.request(""GET"", url, data=data, json=json, **kwargs)
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+",local
+3,'NoneType' object has no attribute 'url',"  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 490, in execute_task
+    task(self.user)
+  File ""/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py"", line 31, in add_to_cart
+    self.client.post(""/cart"", data={
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 286, in post
+    return self.request(""POST"", url, data=data, json=json, **kwargs)
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+",local
+1,'NoneType' object has no attribute 'url',"  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 490, in execute_task
+    task(self.user)
+  File ""/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py"", line 38, in checkout
+    self.client.post(""/cart/checkout"", data={
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 286, in post
+    return self.request(""POST"", url, data=data, json=json, **kwargs)
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+",local
+1,'NoneType' object has no attribute 'url',"  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/user/task.py"", line 490, in execute_task
+    task(self.user)
+  File ""/home/saurabh/Desktop/mtp1/experiments/locust/locustfile_bursty.py"", line 22, in browse_product
+    self.client.get(f""/product/{product_id}"")
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 252, in get
+    return self.request(""GET"", url, data=data, json=json, **kwargs)
+  File ""/home/saurabh/.local/lib/python3.10/site-packages/locust/clients.py"", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+",local

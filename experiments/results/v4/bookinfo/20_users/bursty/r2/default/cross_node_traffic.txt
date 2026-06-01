@@ -1,0 +1,24 @@
+=== Pod-to-Node Distribution ===
+details-v1-6cc657df95-g8wgp,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+ocas-topology-probe-4d99x,gke-ocas-prototype-default-pool-cd1817c3-tcgg,gcp-eu-west
+ocas-topology-probe-bg6fg,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+ocas-topology-probe-fjssp,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+ocas-topology-probe-nbt7z,gke-ocas-prototype-default-pool-cd1817c3-s3q6,gcp-eu-west
+ocas-topology-probe-wlv6q,gke-ocas-prototype-default-pool-97463abd-pjft,gcp-eu-west
+productpage-v1-74968c5995-9rkrx,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+ratings-v1-65f4946767-czg74,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+reviews-v1-7c76b59669-mzksm,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+reviews-v2-7585f7bd5f-f9bfg,gke-ocas-prototype-default-pool-97463abd-pfh4,aws-us-east
+reviews-v3-5797f754df-xvxjp,gke-ocas-prototype-default-pool-7ec5fe4b-d8mg,aws-us-east
+test-pod,gke-ocas-prototype-default-pool-cd1817c3-s3q6,gcp-eu-west
+
+=== Pods per Node ===
+      5 gke-ocas-prototype-default-pool-7ec5fe4b-d8mg
+      3 gke-ocas-prototype-default-pool-97463abd-pfh4
+      2 gke-ocas-prototype-default-pool-cd1817c3-s3q6
+      1 gke-ocas-prototype-default-pool-cd1817c3-tcgg
+      1 gke-ocas-prototype-default-pool-97463abd-pjft
+
+=== Pods per Region ===
+  aws-us-east: 8 pods
+  gcp-eu-west: 4 pods

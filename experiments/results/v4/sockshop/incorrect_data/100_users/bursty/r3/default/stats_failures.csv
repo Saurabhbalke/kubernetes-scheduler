@@ -1,0 +1,15 @@
+Method,Name,Error,Occurrences
+GET,/orders,"ConnectionResetError(104, 'Connection reset by peer')",18
+GET,/,RemoteDisconnected('Remote end closed connection without response'),686
+POST,/cart [POST],"ConnectionResetError(104, 'Connection reset by peer')",40
+GET,/catalogue,"ConnectionResetError(104, 'Connection reset by peer')",94
+POST,/cart [POST],RemoteDisconnected('Remote end closed connection without response'),231
+GET,/,"ConnectionResetError(104, 'Connection reset by peer')",89
+GET,/catalogue/{id},RemoteDisconnected('Remote end closed connection without response'),265
+GET,/orders,RemoteDisconnected('Remote end closed connection without response'),130
+GET,/catalogue,RemoteDisconnected('Remote end closed connection without response'),685
+GET,/catalogue/{id},"ConnectionResetError(104, 'Connection reset by peer')",43
+GET,/catalogue?page=1,"ConnectionResetError(104, 'Connection reset by peer')",43
+GET,/cart,RemoteDisconnected('Remote end closed connection without response'),408
+GET,/catalogue?page=1,RemoteDisconnected('Remote end closed connection without response'),415
+GET,/cart,"ConnectionResetError(104, 'Connection reset by peer')",45

@@ -1,0 +1,11 @@
+Method,Name,Error,Occurrences
+POST,/cart [POST],HTTPError('500 Server Error: Internal Server Error for url: /cart [POST]'),1
+GET,/orders,HTTPError('500 Server Error: Internal Server Error for url: /orders'),1
+GET,/login,CatchResponseError('Login failed: 503'),11
+GET,/orders,HTTPError('503 Server Error: Service Unavailable for url: /orders'),212
+GET,/catalogue?page=1,HTTPError('503 Server Error: Service Unavailable for url: /catalogue?page=1'),570
+GET,/,HTTPError('503 Server Error: Service Unavailable for url: /'),1025
+GET,/catalogue/{id},HTTPError('503 Server Error: Service Unavailable for url: /catalogue/{id}'),398
+GET,/catalogue,HTTPError('503 Server Error: Service Unavailable for url: /catalogue'),984
+GET,/cart,HTTPError('503 Server Error: Service Unavailable for url: /cart'),598
+POST,/cart [POST],HTTPError('503 Server Error: Service Unavailable for url: /cart [POST]'),443

@@ -1,0 +1,200 @@
+[PUBLISH] ADDING custom-scheduler.io/couples-with-catalogue to gke-ocas-prototype-default-pool-cd1817c3-tcgg
+[PUBLISH] ADDING custom-scheduler.io/couples-with-orders to gke-ocas-prototype-default-pool-cd1817c3-tcgg
+[PUBLISH] ADDING custom-scheduler.io/couples-with-carts-db to gke-ocas-prototype-default-pool-cd1817c3-tcgg
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=133.917ms
+------------------------------------------------------------
+[2026-04-12T21:39:14.144Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=109.893ms + 0.25×std=96.098ms = 133.917ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 6.4705 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (6.9264 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (17.3745 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (1.4360 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=133.917ms
+------------------------------------------------------------
+[2026-04-12T21:40:14.203Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.854ms + 0.25×std=98.020ms = 145.359ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 9.6596 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (10.4742 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (25.9339 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (2.0886 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.359ms
+------------------------------------------------------------
+[2026-04-12T21:41:14.243Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.854ms + 0.25×std=98.020ms = 145.359ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 12.8496 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (13.7075 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (34.7676 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (2.7836 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.359ms
+------------------------------------------------------------
+[2026-04-12T21:42:14.298Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.854ms + 0.25×std=98.020ms = 145.359ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 20.6905 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (16.9803 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.7544 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.3368 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.359ms
+------------------------------------------------------------
+[2026-04-12T21:43:14.354Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.854ms + 0.25×std=98.020ms = 145.359ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 21.0058 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.0947 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (42.5333 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.3895 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.359ms
+------------------------------------------------------------
+[2026-04-12T21:44:14.409Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.854ms + 0.25×std=98.020ms = 145.359ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 21.0094 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.4386 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (42.1193 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.4702 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.359ms
+------------------------------------------------------------
+[2026-04-12T21:45:14.469Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.854ms + 0.25×std=98.020ms = 145.359ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 20.8702 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.3474 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.6772 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.5860 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.359ms
+------------------------------------------------------------
+[2026-04-12T21:46:14.528Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.833ms + 0.25×std=98.038ms = 145.343ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 20.8152 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.5018 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.3193 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.6246 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.343ms
+------------------------------------------------------------
+[2026-04-12T21:47:14.588Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.833ms + 0.25×std=98.038ms = 145.343ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 20.9205 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.4281 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.7123 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.6211 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.343ms
+------------------------------------------------------------
+[2026-04-12T21:48:14.614Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.833ms + 0.25×std=98.038ms = 145.343ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 20.9567 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.6175 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.6596 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.5930 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.343ms
+------------------------------------------------------------
+[2026-04-12T21:49:14.663Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.833ms + 0.25×std=98.038ms = 145.343ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 21.0702 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.6807 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.9439 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.5860 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.343ms
+------------------------------------------------------------
+[2026-04-12T21:50:14.717Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=120.833ms + 0.25×std=98.038ms = 145.343ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 21.0994 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.7895 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (42.0526 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.4561 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=145.343ms
+------------------------------------------------------------
+[2026-04-12T21:51:14.776Z] Running Analyzer...
+[THRESHOLD] Auto-computed: mean=121.780ms + 0.25×std=96.905ms = 146.006ms (multiplier=0.25)
+[SENSE] Querying Prometheus at http://prometheus.istio-system.svc.cluster.local:9090
+[SENSE] Found 4 intra-mesh traffic pairs.
+[ANALYZE] Traffic mean threshold (Algorithm 3): 21.0269 req/s
+[ANALYZE] Strongly coupled: front-end <-> carts (17.6070 req/s)
+[ANALYZE] Strongly coupled: front-end <-> catalogue (41.9404 req/s)
+[ANALYZE] Strongly coupled: front-end <-> orders (3.5333 req/s)
+[ANALYZE] Strongly coupled (TCP Override): carts <-> carts-db
+[ANALYZE] Desired node label state:
+  - gke-ocas-prototype-default-pool-cd1817c3-tcgg: custom-scheduler.io/couples-with-carts, custom-scheduler.io/couples-with-front-end, custom-scheduler.io/couples-with-catalogue, custom-scheduler.io/couples-with-orders, custom-scheduler.io/couples-with-carts-db
+[PUBLISH] Reconciling node labels...
+[PUBLISH] Node label reconciliation complete.
+[COUPLINGMAP] Updated: 4 pairs, threshold=146.006ms
